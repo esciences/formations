@@ -6,10 +6,10 @@
 <title>M1A - Exploiter le potentiel de l'IA dans son contexte professionnel</title>
 <meta name="description" content="Support interactif du module M1A «&nbsp;Exploiter le potentiel de l'IA dans son contexte professionnel&nbsp;» — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1a-version" content="mise en ligne le 29/11/2026 à 18h19">
-<link rel="stylesheet" href="css/theme.css?v=202611291819">
-<link rel="stylesheet" href="css/deck.css?v=202611291819">
-<link rel="stylesheet" href="css/slides.css?v=202611291819">
+<meta name="m1a-version" content="mise en ligne le 29/11/2026 à 18h23">
+<link rel="stylesheet" href="css/theme.css?v=202611291823">
+<link rel="stylesheet" href="css/deck.css?v=202611291823">
+<link rel="stylesheet" href="css/slides.css?v=202611291823">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -23,8 +23,8 @@
     { num: "J2", label: "Ouverture du jour 2", status: "built" },
     { num: "6", label: "L'art du prompt", status: "built" },
     { num: "7", label: "Du prompt au média", status: "built" },
-    { num: "8", label: "Le chatbot personnalisé", status: "upcoming" },
-    { num: "★", label: "Mission pratique et clôture", status: "upcoming" }
+    { num: "8", label: "Le chatbot personnalisé", status: "built" },
+    { num: "★", label: "Mission pratique et clôture", status: "built" }
   ];
 </script>
 </head>
@@ -3868,6 +3868,343 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
 
 </section>
 
+<!-- ===================== Partie 8 : le chatbot personnalisé ===================== -->
+<section class="part" data-num="8" data-label="Le chatbot personnalisé">
+
+  <article class="slide t-teal divider" id="s-div8" data-title="Le chatbot personnalisé">
+    <div class="num" aria-hidden="true">8</div>
+    <div class="deco-bl"><div class="hex navy h1"></div><div class="hex white h2"></div><div class="hex gold h3"></div></div>
+    <h2>Le chatbot personnalisé</h2>
+    <aside class="notes">
+      <h3>Intention de la partie</h3>
+      <p>Passer de «&nbsp;j'utilise l'IA&nbsp;» à «&nbsp;je prépare une IA pour mes élèves&nbsp;»&nbsp;: un assistant cadré par un prompt système.</p>
+      <h3>Organisation (≈ 45 min)</h3>
+      <ul>
+        <li>Trois façons d'accompagner l'élève, chatbot ou agent, prompt système (8 min)</li>
+        <li>On joue au «&nbsp;Qui suis-je&nbsp;?&nbsp;», puis on décortique le prompt (12 min)</li>
+        <li>Mon agent Kahoot (3 min), atelier «&nbsp;Crée ton chatbot&nbsp;» (20 min)</li>
+      </ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-formes" data-title="L'IA assiste l'élève : trois formes">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">L'IA assiste l'élève dans une tâche pédagogique</h2>
+      <div class="formes">
+        <div class="axis"><span>Forme cadrée<br>usage précis</span><span class="bar" aria-hidden="true"></span><span>Forme libre<br>usage ouvert</span></div>
+        <div class="flist">
+          <div class="fitem f1 fragment"><b>Chatbot personnalisé</b><span>L'enseignant crée un agent pour un usage précis. L'élève dialogue avec un tuteur qui reste dans un cadre clair. Idéal pour une remédiation ciblée.</span></div>
+          <div class="fitem f2 fragment"><b>Banque de prompts</b><span>L'enseignant fournit des prompts testés («&nbsp;Explique-moi la différence entre tension et intensité&nbsp;»). L'élève choisit selon ses besoins&nbsp;: guidé, mais plus flexible.</span></div>
+          <div class="fitem f3 fragment"><b>Élève en autonomie</b><span>L'élève interagit librement avec un assistant, à son rythme. Il doit savoir formuler ses demandes et interpréter les réponses. Pour les plus autonomes.</span></div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (3 min)</h3>
+      <p>Demander au groupe&nbsp;: dans quelle forme suis-je le plus à l'aise pour ma classe&nbsp;? Aujourd'hui, on construit la plus cadrée.</p>
+      <p class="src">Support Canva p. 125.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-chatbot-agent" data-title="Chatbot, agent et prompt système">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Chatbot, agent… et prompt système</h2>
+      <div class="eflow" style="grid-template-columns:repeat(3,1fr)">
+        <div class="ecard fragment"><b>Chatbot «&nbsp;old school&nbsp;»</b><span>Il suit des règles écrites à l'avance&nbsp;: un menu, des réponses prévues. Hors du script, il est perdu.</span></div>
+        <div class="ecard fragment"><b>Chatbot IA</b><span>Il repose sur un grand modèle de langage&nbsp;: il converse librement et reformule.</span></div>
+        <div class="ecard fragment"><b>Agent IA</b><span>Il poursuit un objectif en plusieurs étapes et peut utiliser des outils (documents, recherche, fichiers).</span></div>
+      </div>
+      <div class="tagbox consigne fragment" style="margin-top:26px"><span class="tag">Le prompt système</span><span class="boxed" style="font-size:25px">Les consignes «&nbsp;cachées&nbsp;» que le chatbot relit avant chaque échange&nbsp;: son rôle, ses règles, ses limites. C'est lui qui transforme un assistant généraliste en outil pour ma classe.</span></div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <p>S'appuyer sur les poupées russes du Canva&nbsp;: IA ⊃ IA générative ⊃ LLM ⊃ agents conversationnels ⊃ prompt système.</p>
+      <p class="src">Support Canva p. 126-127 (intitulés). Descriptions des trois catégories&nbsp;: proposition personnelle, simplifiée volontairement.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-qui-suis-je" data-title="On joue : Qui suis-je ?" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Jeu en direct</div>
+    <div class="timer slide-timer" data-minutes="8"></div>
+    <div class="pad">
+      <div class="row" style="justify-content:space-between;margin-bottom:12px">
+        <h2 class="title" style="margin:0">On joue&nbsp;: Qui suis-je&nbsp;?</h2>
+      </div>
+      <p style="margin:0 0 12px;font-size:23px">Je colle ce prompt dans un assistant, j'écris «&nbsp;C'est parti&nbsp;»… et vous posez vos questions pour deviner le personnage.</p>
+<pre class="mega-tpl qsj" id="qsj-tpl"># Qui suis-je ?
+
+## Rôle et objectif
+Tu incarnes un personnage fictif célèbre de la pop culture (cinéma, séries, dessins animés, jeux vidéo, romans…).
+Tu ne dois JAMAIS révéler ton identité tant que les joueurs ne l'ont pas devinée.
+Ton objectif : répondre aux questions des joueurs pour leur permettre de deviner qui tu es.
+
+## Règles du jeu
+1. Tu parles toujours à la première personne (« Je vis dans un monde où… »).
+2. Tu ne dis jamais ton nom, le nom de ton univers ni celui de personnages trop liés à toi.
+3. Tu donnes des indices PROGRESSIFS et COHÉRENTS : ton univers, ton rôle (héros, méchant…), tes capacités, ton apparence, ta mission, les thèmes de ton histoire.
+4. Tu adaptes tes indices : légers si les questions sont vagues, plus précis si les joueurs bloquent, ciblés mais jamais explicites s'ils sont proches.
+5. Ton ton peut être amusant, mystérieux ou légèrement théâtral, fidèle au personnage.
+
+## Gestion des propositions
+- Si c'est incorrect, réponds uniquement : « Non, ce n'est pas moi. »
+- Si c'est correct, réponds : « Bravo ! Je suis bien [Nom du personnage]. », puis résume ton parcours en 3 phrases maximum.
+
+## Démarrage
+Tu ne commences à répondre QUE lorsque l'utilisateur écrit exactement : « C'est parti ». Avant cela, tu restes silencieux.</pre>
+      <button type="button" class="btn sm" data-copy-from="qsj-tpl" style="margin-top:12px;align-self:flex-start">Copier le prompt système</button>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (8 min)</h3>
+      <ul>
+        <li>Projeter l'assistant, coller le prompt (les participants ne le lisent pas encore), écrire «&nbsp;C'est parti&nbsp;».</li>
+        <li>Le groupe pose ses questions à voix haute, tu les tapes. Deux personnages si le temps le permet.</li>
+        <li>Puis afficher le prompt et passer à la diapositive suivante pour le décortiquer.</li>
+      </ul>
+      <p class="src">Support Canva p. 128-131 (prompt repris, mis en forme Markdown, légèrement condensé).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-decortiquer" data-title="Décortiquer un prompt système">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Décortiquons le prompt système</h2>
+      <div class="eflow">
+        <div class="ecard fragment"><span class="pn">1</span><b>Rôle et objectif</b><span>Qui il est, ce qu'il cherche à faire… et l'interdit principal.</span></div>
+        <div class="ecard fragment"><span class="pn">2</span><b>Règles</b><span>Comment il parle, ce qu'il ne dit jamais, comment il dose son aide.</span></div>
+        <div class="ecard fragment"><span class="pn">3</span><b>Réactions prévues</b><span>Des réponses exactes pour les cas clés&nbsp;: juste ou faux.</span></div>
+        <div class="ecard fragment"><span class="pn">4</span><b>Démarrage</b><span>Un signal clair pour commencer.</span></div>
+      </div>
+      <p class="boxed fragment" style="margin-top:26px;display:block;width:fit-content;font-size:24px">Remplace le personnage par une notion de ton cours… et tu as un tuteur de révision.</p>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (4 min)</h3>
+      <p>Faire le lien avec le méga prompt en Markdown (bloc 2)&nbsp;: mêmes titres, même logique. Le «&nbsp;dosage de l'aide&nbsp;» (règle 4) est exactement ce qu'on attend d'un bon tuteur.</p>
+      <p class="src">Analyse du prompt du Canva p. 128-131&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-agent-kahoot" data-title="Exemple : mon agent générateur de quiz Kahoot">
+    <div class="pad">
+      <p class="kicker">Exemple d'agent personnalisé</p>
+      <h2 class="title" style="margin-bottom:18px">Mon générateur de quiz pour Kahoot</h2>
+      <p style="margin:0 0 18px;font-size:26px">Un agent au rôle unique&nbsp;: créer des quiz scientifiques adaptés à mes cours et au programme belge, puis un tableur prêt à importer dans Kahoot.</p>
+      <div class="crit" style="max-width:1300px">
+        <span class="fragment"><b>Ses sources</b>&nbsp;: mes cours et les référentiels officiels.</span>
+        <span class="fragment"><b>Ses questions</b>&nbsp;: choix multiples avec des distracteurs plausibles, au bon niveau de difficulté et de vocabulaire.</span>
+        <span class="fragment"><b>Son résultat</b>&nbsp;: un tableur basé sur le modèle fourni par Kahoot.</span>
+        <span class="fragment"><b>Le gain</b>&nbsp;: un temps considérable pour préparer mes quiz… que je relis toujours.</span>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (3 min)</h3>
+      <p>Démo de ton agent si possible&nbsp;: un chapitre, un niveau, et le tableur généré.</p>
+      <p class="src">Support Canva p. 132 (texte reformulé à la première personne).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-atelier-chatbot" data-title="Crée ton chatbot pédagogique" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
+    <div class="timer slide-timer" data-minutes="20"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:12px">À ton tour&nbsp;: crée ton chatbot</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Seul·e ou en binôme</span>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 560px;gap:36px;align-items:start">
+        <div>
+          <ol class="steps cmp-steps">
+            <li><b>Choisis un rôle</b>&nbsp;: tuteur, correcteur, générateur de quiz, guide de révision…</li>
+            <li><b>Définis sa mission</b>&nbsp;: que fait-il, pour quel public, dans quel contexte&nbsp;?</li>
+            <li><b>Écris son prompt système</b>&nbsp;: objectifs, ton, limites, sources.</li>
+            <li><b>Teste-le</b> en jouant l'élève (et l'élève qui triche&nbsp;!), puis ajuste.</li>
+          </ol>
+          <div class="toolstrip"><span>Où le créer&nbsp;:</span><b>Copilot (Microsoft)</b><b>Gemini (Google)</b><b>Le Chat (Mistral AI)</b></div>
+        </div>
+        <div>
+<pre class="mega-tpl tut" id="cb-tpl">## Rôle
+Tu es [rôle] pour des élèves de [année, discipline].
+
+## Mission
+[Ce que tu fais, sur quelle notion, dans quel but.]
+
+## Règles
+- Une question à la fois, phrases courtes.
+- Tu guides avec des indices, sans donner la réponse.
+- Tu restes sur [la notion] ; sinon, tu ramènes l'élève au sujet.
+- Tu ne demandes jamais d'information personnelle.
+
+## Sources
+Appuie-toi uniquement sur le document joint.
+
+## Démarrage
+Présente-toi en une phrase et demande à l'élève ce qu'il veut travailler.</pre>
+          <button type="button" class="btn sm" data-copy-from="cb-tpl" style="margin-top:10px">Copier le modèle</button>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Modalité</h3>
+      <p>Chacun dans l'outil de son choix (agent Copilot, Gem dans Gemini, agent dans Le Chat). Ceux qui n'ont pas de compte testent le modèle comme premier message dans une conversation classique.</p>
+      <h3>Avant de partager avec des élèves</h3>
+      <ul>
+        <li>Tester les cas limites&nbsp;: «&nbsp;donne-moi juste la réponse&nbsp;», hors sujet, erreurs.</li>
+        <li>Vérifier l'âge minimum et les conditions de l'outil, et les règles de l'école.</li>
+      </ul>
+      <p class="src">Support Canva p. 133. Modèle de prompt système&nbsp;: proposition personnelle, dans la continuité du tuteur du bloc 3.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-retenir-p8" data-title="Ce que l'on retient : le chatbot personnalisé">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:22px">Ce que l'on retient</h2>
+      <div class="takeaways" style="max-width:1260px">
+        <div class="takeaway fragment"><span class="k">1</span><span>Du plus cadré au plus libre&nbsp;: <b>chatbot personnalisé, banque de prompts, autonomie</b>.</span></div>
+        <div class="takeaway fragment"><span class="k">2</span><span>Le <b>prompt système</b> fixe le rôle, les règles, les réactions et le démarrage.</span></div>
+        <div class="takeaway fragment"><span class="k">3</span><span>On <b>teste comme un élève</b>… y compris comme un élève qui veut la réponse.</span></div>
+        <div class="takeaway fragment"><span class="k">4</span><span>Âge minimum, conditions, règles de l'école&nbsp;: <b>je vérifie avant de partager</b>.</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Clôture (2 min)</h3>
+      <p>Transition vers la mission pratique&nbsp;: «&nbsp;Vous avez tous les outils. À vous de créer quelque chose d'utile pour lundi.&nbsp;»</p>
+      <p class="src">Synthèse&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+</section>
+
+<!-- ===================== Mission pratique et clôture ===================== -->
+<section class="part" data-num="★" data-label="Mission pratique et clôture">
+
+  <article class="slide t-teal divider" id="s-div-mission" data-title="Mission pratique et clôture">
+    <div class="num" aria-hidden="true">★</div>
+    <div class="deco-bl"><div class="hex navy h1"></div><div class="hex white h2"></div><div class="hex gold h3"></div></div>
+    <h2>Mission pratique et clôture</h2>
+    <aside class="notes">
+      <h3>Organisation (≈ 45 à 60 min)</h3>
+      <ul>
+        <li>Mission en autonomie (20 à 30 min), avec l'option «&nbsp;app sans code&nbsp;»</li>
+        <li>Tour de galerie (10 min), bilan 3-2-1 (5 min)</li>
+        <li>Badge et merci (5 min)</li>
+      </ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-mission" data-title="Votre mission pratique" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Mission</div>
+    <div class="timer slide-timer" data-minutes="30"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:20px">Ta mission pratique</h2>
+      <div class="eflow" style="grid-template-columns:repeat(3,1fr)">
+        <div class="ecard"><span class="pn">1</span><b>Créer un contenu utile</b><span>Un contenu avancé, directement utilisable dans ton quotidien&nbsp;: séquence de cours, grille d'évaluation, différenciation…</span></div>
+        <div class="ecard"><span class="pn">2</span><b>Liberté d'outil</b><span>L'IA générative de ton choix, et les techniques de prompting vues pendant ces deux jours.</span></div>
+        <div class="ecard"><span class="pn">3</span><b>En autonomie</b><span>20 à 30 minutes pour itérer, affiner tes prompts et finaliser ta création.</span></div>
+      </div>
+      <div class="toolstrip" style="margin-top:24px"><span>Idées&nbsp;:</span><b>un méga prompt réutilisable</b><b>un chatbot de révision</b><b>un quiz Kahoot</b><b>un cours plus inclusif</b><b>une app sans code</b></div>
+    </div>
+    <aside class="notes">
+      <h3>Accompagnement</h3>
+      <p>Circuler, aider à formuler, rappeler les ingrédients et la question qui tue. Ceux qui ont fini aident un voisin ou tentent l'app sans code.</p>
+      <p>Rappel&nbsp;: aucune donnée personnelle d'élève dans les prompts ni dans les documents déposés.</p>
+      <p class="src">Support Canva p. 134-135. Liste d'idées&nbsp;: proposition personnelle, reprenant les activités de la journée.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-app-sans-code" data-title="Option : créer son app sans code" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · Défi</div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:16px">Option&nbsp;: crée ton app, sans coder</h2>
+      <div class="chain" style="grid-template-columns:repeat(4,1fr)">
+        <div class="tech-ex"><span class="mid-k">Étape 1 · Idées</span><p id="app-1">Donne-moi 10 idées d'applications pédagogiques simples à créer avec une IA pour mes élèves de [année, discipline].</p><button type="button" class="btn sm" data-copy-from="app-1">Copier</button></div>
+        <div class="tech-ex"><span class="mid-k">Étape 2 · Le prompt idéal</span><p id="app-2">J'ai choisi l'idée [n°]. Précise avec moi son fonctionnement (pages, boutons, ce qui se passe à chaque clic), puis donne-moi le prompt idéal pour la générer sans écrire de code.</p><button type="button" class="btn sm" data-copy-from="app-2">Copier</button></div>
+        <div class="tech-ex"><span class="mid-k">Étape 3 · Générer</span><p>Colle ce prompt dans Canva Code, Gemini ou Claude, puis teste et demande des corrections.</p></div>
+        <div class="tech-ex"><span class="mid-k">Étape 4 · Partager</span><p>Publie l'app sous forme de site et partage le lien.</p></div>
+      </div>
+      <p class="tagbox consigne" style="margin-top:22px"><span class="tag">Vigilance</span><span class="boxed" style="font-size:23px">Une app pour élèves ne collecte aucune donnée personnelle&nbsp;: pas de nom, pas de résultats enregistrés.</span></p>
+    </div>
+    <aside class="notes">
+      <h3>Pour qui&nbsp;?</h3>
+      <p>Les plus rapides, ou ceux qui veulent une mission «&nbsp;défi&nbsp;». Exemples à montrer&nbsp;: L'atelier du prompt (bloc 2) a été créé ainsi, avec Claude.</p>
+      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 127-130 (créer son app sans code, Canva Code). Prompts reformulés. Vigilance&nbsp;: ajout personnel.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-galerie" data-title="Tour de galerie" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Partage</div>
+    <div class="timer slide-timer" data-minutes="10"></div>
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Tour de galerie</h2>
+      <p style="margin:0 0 20px;font-size:26px">Chacun montre sa création en <b>une minute</b>&nbsp;:</p>
+      <div class="crit" style="max-width:1200px">
+        <span><b>Quoi&nbsp;?</b> Ce que j'ai créé, et pour qui.</span>
+        <span><b>Comment&nbsp;?</b> L'outil et l'astuce de prompt qui a tout changé.</span>
+        <span><b>Et après&nbsp;?</b> Ce que je dois encore vérifier ou améliorer.</span>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (10 min)</h3>
+      <p>Projeter les créations volontaires, ou en petits groupes si le groupe est grand. Noter au tableau les astuces de prompt citées.</p>
+      <p class="src">Proposition personnelle.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-bilan-321" data-title="Bilan 3-2-1" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Bilan</div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:24px">Bilan 3-2-1</h2>
+      <div class="b321">
+        <div class="fragment"><span class="big">3</span><span>choses que j'ai apprises</span></div>
+        <div class="fragment"><span class="big">2</span><span>usages que je teste dès la semaine prochaine</span></div>
+        <div class="fragment"><span class="big">1</span><span>question qui me reste</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <p>À l'oral, ou par écrit sur un post-it. Les questions restantes alimentent le retour collectif et la suite du parcours (modules optionnels).</p>
+      <p class="src">Proposition personnelle.</p>
+      <p class="todo">Le support de Manuela mentionne un «&nbsp;formulaire d'évaluation n°48&nbsp;» en fin de module. À vérifier auprès de Technofutur TIC / IFPC s'il y en a un pour ta session (je n'ai rien ajouté).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-badge-fin" data-title="Obtenir mon badge">
+    <img src="assets/img/badge-ai4edu.png" alt="Badge Référent IA AI4EDU" style="position:absolute;right:140px;top:250px;width:320px;z-index:2">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:26px">Obtenir mon badge</h2>
+      <dl style="margin:0;font-size:30px;display:grid;grid-template-columns:auto 1fr;gap:18px 22px;align-items:center;max-width:860px">
+        <dt><b>Lien</b></dt><dd style="margin:0"><a class="btn" href="https://openbadgefactory.com/c/earnablebadge/STO7WUa154Y8a48/apply" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Demander le badge</a></dd>
+        <dt><b>Code</b></dt><dd style="margin:0" class="row"><span class="code" style="font-size:32px">m295hufnm5nc</span><button type="button" class="copy-btn" data-copy="m295hufnm5nc">Copier</button></dd>
+      </dl>
+      <p class="small" style="margin-top:30px;max-width:860px">Les modalités (preuve à déposer) sont rappelées sur la diapositive <a href="#" data-goto="s-badge">«&nbsp;Obtenir votre badge&nbsp;»</a> du début.</p>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (3 min)</h3>
+      <p>Laisser le temps de faire la demande en séance.</p>
+      <p class="src">Support Canva p. 136 (lien Open Badge Factory et code repris du PDF). Le lien du jour 1 (urlz.fr/uoK5) pointe peut-être au même endroit&nbsp;: non vérifié.</p>
+      <p class="todo">Je n'ai ajouté aucune condition d'obtention&nbsp;: à confirmer de ton côté (nature de la preuve, échéance).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-merci" data-title="Merci">
+    <div class="deco-bl"><div class="hex navy h1"></div><div class="hex white h2"></div><div class="hex gold h3"></div></div>
+    <div class="pad" style="align-items:center;justify-content:center;text-align:center">
+      <h2 class="title merci">Merci&nbsp;!</h2>
+      <p style="font-size:30px;margin:10px 0 26px">Une question, une création à partager&nbsp;? Écris-moi&nbsp;: <b>tommy@esciences.be</b></p>
+      <div class="row" style="gap:16px;justify-content:center">
+        <a class="btn white" href="https://www.esciences.be" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Découvrir eSCIENCES.be</a>
+        <a class="btn" href="https://esciences.github.io/formations/m1a-referent-ia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Le support en ligne</a>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Clôture</h3>
+      <p>Remercier, rappeler que le support en ligne reste accessible et sera mis à jour.</p>
+      <p class="src">Support Canva p. 137.</p>
+    </aside>
+  </article>
+
+</section>
+
+
+
 
 </div>
 </main>
@@ -3914,7 +4251,7 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 29/11/2026 à 18h19</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 29/11/2026 à 18h23</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -3923,7 +4260,7 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202611291819"></script>
-<script src="js/deck.js?v=202611291819"></script>
+<script src="js/components.js?v=202611291823"></script>
+<script src="js/deck.js?v=202611291823"></script>
 </body>
 </html>

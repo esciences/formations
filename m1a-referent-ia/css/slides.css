@@ -883,6 +883,29 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 .crit span { font-size: 26px; padding: 18px 22px; }
 #s-derives .md-why { font-size: 27px; }
 
+/* ---------- Partie 8 et clôture ---------- */
+.formes { display: grid; grid-template-columns: 150px 1fr; gap: 26px; max-width: 1440px; }
+.formes .axis { display: flex; flex-direction: column; align-items: center; gap: 10px; font: 800 18px var(--font-title); color: var(--teal); text-align: center; }
+.formes .axis .bar { flex: 1; width: 8px; border-radius: 4px; background: linear-gradient(180deg, #e2557a, #14a89a, #e5b52b); }
+.flist { display: grid; gap: 16px; }
+.fitem { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: center; background: var(--white); border-radius: 16px; padding: 22px 26px; box-shadow: 0 3px 10px rgba(31,52,64,.10); font-size: 24px; line-height: 1.35; }
+.fitem b { font: 800 27px var(--font-title); padding: 14px 18px; border-radius: 12px; color: var(--ink); }
+.fitem.f1 b { background: #f9c7c2; } .fitem.f2 b { background: #b9eadf; } .fitem.f3 b { background: #fbe7a6; }
+.mega-tpl.qsj { column-count: 2; font-size: 16px; line-height: 1.32; max-height: 640px; }
+#s-chatbot-agent .ecard { min-height: 250px; font-size: 25px; }
+#s-decortiquer .ecard { min-height: 330px; font-size: 25px; }
+#s-agent-kahoot .crit span { font-size: 25px; }
+#s-mission .ecard { min-height: 340px; font-size: 26px; } #s-mission .ecard b { font-size: 30px; }
+#s-galerie .crit span { font-size: 30px; padding: 24px 28px; }
+.b321 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; max-width: 1440px; }
+.b321 div { background: var(--white); color: var(--ink); border-radius: 22px; padding: 34px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; font: 700 30px/1.25 var(--font-body); min-height: 380px; justify-content: center; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+.b321 .big { font: 900 140px/1 var(--font-title); color: var(--gold); }
+.title.merci { font-size: 120px; }
+.ecard { color: var(--ink); }
+.mega-tpl.qsj { font-size: 17.5px; max-height: 600px; }
+#s-atelier-chatbot .mega-tpl.tut { max-height: 600px; font-size: 17px; }
+.t-navy .toolstrip b, .t-teal .toolstrip b { background: var(--gold); color: var(--navy); }
+
 /* Version publique : ressources tierces retirées provisoirement */
 .tiers-note { font: 600 16px var(--font-body); opacity: .75; }
 .histgrid.noimg .histcard .ev { padding-top: 70px; font-size: 22px; }
