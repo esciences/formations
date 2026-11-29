@@ -1,7 +1,7 @@
 # M1A · Exploiter le potentiel de l'IA dans son contexte professionnel
 
 Support interactif du module M1A (parcours Référent·e IA, Technofutur TIC / eduLAB), refondu à partir du support Canva « V2 - M1A ».
-Contenu réalisé : introduction, administratif, partie 2 « Se découvrir… et découvrir l'IA », partie 3 « Aux origines de l'IA », partie 4 « Les coulisses de l'IA », partie 5 « Réfléchir avant d'utiliser », ouverture du jour 2 et partie 6 « L'art du prompt » (blocs 1 à 3 : choisir son outil, écrire un bon prompt avec Markdown et MarkItDown, usages en éducation), partie 7 « Du prompt au média », partie 8 « Le chatbot personnalisé » et mission pratique / clôture : support complet (137 diapositives, jour 1 enrichi d'idées du support de M. Guisset).
+Contenu réalisé : introduction, administratif, partie 2 « Se découvrir… et découvrir l'IA », partie 3 « Aux origines de l'IA », partie 4 « Les coulisses de l'IA », partie 5 « Réfléchir avant d'utiliser », ouverture du jour 2 et partie 6 « L'art du prompt » (blocs 1 à 3 : choisir son outil, écrire un bon prompt avec Markdown et MarkItDown, usages en éducation), partie 7 « Du prompt au média », partie 8 « Le chatbot personnalisé » et mission pratique / clôture : support complet (140 diapositives, jour 1 enrichi d'idées du support de M. Guisset).
 
 ## Version en ligne
 
