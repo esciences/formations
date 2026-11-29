@@ -6,10 +6,10 @@
 <title>M1A - Exploiter le potentiel de l'IA dans son contexte professionnel</title>
 <meta name="description" content="Support interactif du module M1A «&nbsp;Exploiter le potentiel de l'IA dans son contexte professionnel&nbsp;» — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1a-version" content="mise en ligne le 29/11/2026 à 18h15">
-<link rel="stylesheet" href="css/theme.css?v=202611291815">
-<link rel="stylesheet" href="css/deck.css?v=202611291815">
-<link rel="stylesheet" href="css/slides.css?v=202611291815">
+<meta name="m1a-version" content="mise en ligne le 29/11/2026 à 18h19">
+<link rel="stylesheet" href="css/theme.css?v=202611291819">
+<link rel="stylesheet" href="css/deck.css?v=202611291819">
+<link rel="stylesheet" href="css/slides.css?v=202611291819">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -22,7 +22,7 @@
     { num: "5", label: "Réfléchir avant d'utiliser", status: "built" },
     { num: "J2", label: "Ouverture du jour 2", status: "built" },
     { num: "6", label: "L'art du prompt", status: "built" },
-    { num: "7", label: "Du prompt au média", status: "upcoming" },
+    { num: "7", label: "Du prompt au média", status: "built" },
     { num: "8", label: "Le chatbot personnalisé", status: "upcoming" },
     { num: "★", label: "Mission pratique et clôture", status: "upcoming" }
   ];
@@ -2416,8 +2416,7 @@
       <ul>
         <li>Bloc 1&nbsp;: qu'est-ce qu'un prompt, pourquoi l'apprendre, quels outils, compar:IA, IA locale et sobriété (45 min)</li>
         <li>Bloc 2&nbsp;: écrire un bon prompt (ingrédients, structure, jeux, atelier, techniques, comparer deux IA, méga prompt en Markdown, MarkItDown, tips, ce que l'on retient)</li>
-        <li>Bloc 3&nbsp;: les usages en éducation (Wooclap, cinq familles, différencier, défi différenciation, tuteur et supports inclusifs, évaluation, du référentiel à la grille, correction et feedback, fonctionnalités, banques de prompts, ce que l'on retient)</li>
-        <li>Bloc 3&nbsp;: usages en éducation (à venir)</li>
+        <li>Bloc 3&nbsp;: les usages en éducation (Wooclap, cinq familles, différencier, défi différenciation, tuteur et supports inclusifs, évaluation, du référentiel à la grille, correction et feedback, fonctionnalités, NotebookLM, prompts particuliers, l'IA avec ses élèves, banques de prompts, ce que l'on retient)</li>
       </ul>
     </aside>
   </article>
@@ -3454,6 +3453,7 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
         <div class="card">
           <h3>Mise en forme, outils interactifs, contenus</h3>
           <p style="margin:0 0 12px;font-size:23px">Certains assistants produisent plus que du texte&nbsp;: une page mise en forme, un petit outil interactif, un quiz, une synthèse audio…</p>
+          <ul class="md-why" style="font-size:22px;margin-bottom:14px"><li><b>Instructions personnalisées</b>&nbsp;: je dis une fois pour toutes qui je suis et comment l'IA doit répondre.</li><li><b>Mode vocal</b>&nbsp;: parler avec l'IA (pratique en langues).</li><li><b>IA spécialisées</b>&nbsp;: reformulation (Quillbot), quiz, images…</li></ul>
           <div class="toolstrip" style="margin:0"><b>Claude</b><b>Gemini</b><b>NotebookLM</b><b>Quiz Wizard</b></div>
           <p class="small" style="margin:14px 0 0"><em>Démo en direct.</em></p>
         </div>
@@ -3471,9 +3471,120 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
         <li>Démo rapide&nbsp;: demander à un assistant une page de révision interactive ou un quiz, puis une synthèse dans NotebookLM.</li>
         <li>OCR&nbsp;: photographier une note manuscrite (la tienne) et la faire retranscrire.</li>
       </ul>
-      <p class="src">Support Canva p. 110-112. Les fonctionnalités évoluent vite&nbsp;: vérifier la veille ce qui est disponible dans chaque outil.</p>
+      <p class="src">Support Canva p. 110-112. Instructions personnalisées, mode vocal et IA spécialisées&nbsp;: d'après le support de Manuela Guisset (avril 2026), p. 74-77. Les fonctionnalités évoluent vite&nbsp;: vérifier la veille ce qui est disponible dans chaque outil.</p>
     </aside>
   </article>
+
+  <article class="slide t-paper" id="s-notebooklm" data-title="NotebookLM : une IA qui répond à partir de mes sources">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">NotebookLM&nbsp;: l'IA qui lit <em>mes</em> sources</h2>
+      <div class="mid-flow" style="grid-template-columns:1fr 60px 1fr 60px 1fr">
+        <div class="mid-box"><span class="mid-k">1 · Je dépose</span><b>Mes cours, un référentiel, une vidéo, un site…</b></div>
+        <div class="mid-arrow" aria-hidden="true">→</div>
+        <div class="mid-box tool"><span class="mid-k">2 · Je pose une question</span><b>L'outil cherche d'abord dans mes sources</b></div>
+        <div class="mid-arrow" aria-hidden="true">→</div>
+        <div class="mid-box"><span class="mid-k">3 · Il répond</span><b>En citant le passage utilisé&nbsp;: je peux vérifier</b></div>
+      </div>
+      <p class="small" style="margin:12px 0 0">C'est le principe du <b>RAG</b> (génération augmentée par récupération)&nbsp;: la réponse s'appuie sur une base de connaissances choisie.</p>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;margin-top:22px;align-items:start">
+        <div>
+          <h3 class="md-h3">Ce que je peux créer à partir de mes cours</h3>
+          <ul class="md-why">
+            <li>Un texte à un autre niveau (CECRL en langues)</li>
+            <li>Des exercices différenciés, des tests</li>
+            <li>Une carte mentale interactive, une infographie, une présentation</li>
+            <li>Un résumé audio ou vidéo</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="md-h3">Et aussi</h3>
+          <ul class="md-why">
+            <li><b>Comparer</b> mon cours au référentiel&nbsp;: qu'est-ce qui manque&nbsp;?</li>
+            <li>En faire un <b>tuteur</b> pour mes élèves.</li>
+            <li>Le <b>partager</b> (avec un compte scolaire, depuis Classroom).</li>
+          </ul>
+          <a class="btn mid-btn" href="https://notebooklm.google.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir NotebookLM</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <ul>
+        <li>Démo&nbsp;: un carnet avec un chapitre de cours et un extrait de référentiel. Poser une question, cliquer sur une citation pour montrer la source.</li>
+        <li>Générer une carte mentale ou un quiz depuis le panneau de création.</li>
+        <li>Langues&nbsp;: préciser dans le prompt que les questions et les réponses doivent être dans la langue cible.</li>
+      </ul>
+      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 78-90 (RAG, créer du contenu sur base de ses cours, comparer au référentiel, partage). Reformulé, sans captures. Fonctionnalités à vérifier la veille&nbsp;: elles évoluent souvent.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-atelier-notebooklm" data-title="Atelier NotebookLM : mon cours, mes outils" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · Atelier</div>
+    <div class="timer slide-timer" data-minutes="20"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:12px">Mon cours, mes outils</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Seul·e ou en binôme</span>
+      </div>
+      <ol class="steps cmp-steps big-steps">
+        <li><b>Crée</b> un carnet et dépose un de tes cours (sans donnée personnelle).</li>
+        <li><b>Ajoute</b> l'extrait du référentiel correspondant.</li>
+        <li><b>Demande</b>&nbsp;: «&nbsp;Qu'est-ce que le référentiel attend que mon cours ne couvre pas&nbsp;?&nbsp;»</li>
+        <li><b>Génère</b> un outil pour tes élèves&nbsp;: quiz, carte mentale ou résumé audio.</li>
+        <li><b>Vérifie</b>&nbsp;: tout est juste&nbsp;? Les citations renvoient-elles au bon passage&nbsp;?</li>
+      </ol>
+    </div>
+    <aside class="notes">
+      <h3>Modalité</h3>
+      <p>Compte Google nécessaire. Ceux qui n'en ont pas travaillent en binôme. Pas de document sous la main&nbsp;: une page web publique ou le document converti avec MarkItDown.</p>
+      <h3>Débriefing (3 min)</h3>
+      <p>Un écart cours / référentiel surprenant&nbsp;? Un outil réutilisable dès lundi&nbsp;?</p>
+      <p class="src">Activité&nbsp;: proposition personnelle, d'après les usages NotebookLM du support de Manuela Guisset (p. 78-90).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-prompts-particuliers" data-title="Des prompts un peu particuliers" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · À tester</div>
+    <div class="timer slide-timer" data-minutes="15"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:8px">Des prompts un peu particuliers</h2>
+      <p style="margin:0 0 16px;font-size:22px">Pose d'abord ta question «&nbsp;normalement&nbsp;». Puis teste ces prompts sur la même question. <b>Que remarques-tu&nbsp;?</b></p>
+      <div class="dgrid pp">
+        <div class="dcard"><b>Le prompt de la flemme</b><p id="pp-1">Donne-moi le prompt idéal pour [ta demande].</p><button type="button" class="btn sm" data-copy-from="pp-1">Copier</button></div>
+        <div class="dcard"><b>La question qui tue</b><p id="pp-2">Avant de me répondre, pose-moi toutes les questions nécessaires pour produire la réponse la plus adaptée et la plus contextualisée possible.</p><button type="button" class="btn sm" data-copy-from="pp-2">Copier</button></div>
+        <div class="dcard"><b>La règle des 20/80</b><p id="pp-3">Je veux en apprendre plus sur [ton sujet]. Trouve et partage les 20&nbsp;% des apprentissages les plus importants, pour que je puisse comprendre 80&nbsp;% du sujet.</p><button type="button" class="btn sm" data-copy-from="pp-3">Copier</button></div>
+        <div class="dcard"><b>Le persona</b><p id="pp-4">Tu es Léonard de Vinci. Parle-moi de tes inventions et de tes œuvres. Reste dans ton rôle et pose-moi des questions pour vérifier que je comprends ton époque.</p><button type="button" class="btn sm" data-copy-from="pp-4">Copier</button></div>
+        <div class="dcard wide"><b>Le prompt magique</b><p id="pp-5">[Ta question]<br>1) Rédige un plan pour répondre très simplement à cette question. 2) Comment ce plan pourrait-il être meilleur&nbsp;? 3) Applique cette réflexion au plan. 4) Rédige une réponse. 5) Comment pourrais-tu l'améliorer&nbsp;? 6) Rédige la réponse améliorée.</p><button type="button" class="btn sm" data-copy-from="pp-5">Copier</button></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (15 min)</h3>
+      <ul>
+        <li>Chacun choisit une question de sa discipline et teste au moins deux prompts.</li>
+        <li>Mise en commun&nbsp;: la question qui tue et le prompt magique changent souvent le plus la réponse. Le prompt de la flemme est un bon point de départ… à relire.</li>
+        <li>Persona&nbsp;: autre exemple, un élève fictif de 5e primaire avec une dyslexie, pour tester une leçon avant de la donner (jamais un vrai élève).</li>
+      </ul>
+      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 115-122. Prompt magique&nbsp;: source citée par ce support, Rochane Kerbouche. Prompts légèrement raccourcis.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-ia-eleves" data-title="Aborder l'IA avec ses élèves">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:20px">Et avec mes élèves&nbsp;?</h2>
+      <div class="eflow" style="grid-template-columns:repeat(3,1fr)">
+        <div class="ecard"><b>Enseigner par le prompt</b><span>Les élèves rédigent eux-mêmes un prompt&nbsp;: la jaquette d'un jeu vidéo, la couverture d'un livre, un type de paysage, un lieu décrit dans une autre langue…</span><span class="small"><em>Écrire un bon prompt, c'est déjà décrire avec précision.</em></span></div>
+        <div class="ecard"><b>Étudier avec l'IA</b><span class="tech-ex" style="display:block"><span id="eleve-p" style="display:block;font-style:italic;font-size:20px">Analyse ce document. Je suis un élève de 5e primaire et je dois étudier cette matière. Interroge-moi avec des questions, une à la fois. Attends ma réponse, puis corrige-moi.</span><button type="button" class="btn sm" data-copy-from="eleve-p" style="margin-top:10px">Copier</button></span><span class="small">Certains assistants ont aussi un <b>mode «&nbsp;apprendre&nbsp;»</b> qui guide sans donner la réponse.</span></div>
+        <div class="ecard"><b>Des espaces encadrés</b><span>Des plateformes comme MagicSchool permettent de créer une classe où les élèves utilisent des outils IA sous la supervision de l'enseignant.</span><span class="small"><b>Avant tout usage&nbsp;:</b> vérifier l'âge minimum et les conditions de l'outil, et les règles de l'école.</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <p>Faire le lien avec la partie 8&nbsp;: le chatbot personnalisé est la version «&nbsp;sur mesure&nbsp;» de ces usages encadrés.</p>
+      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 73 et 131-134 (mode apprendre, MagicSchool, enseigner par le prompt, aide pour l'étude avec Copilot). Ajout&nbsp;: rappel de vérifier l'âge minimum et les règles de l'école (je n'ai pas vérifié les conditions de chaque outil).</p>
+    </aside>
+  </article>
+
 
   <article class="slide t-paper" id="s-ressources-prompts" data-title="Banques et générateurs de prompts">
     <div class="pad">
@@ -3532,6 +3643,232 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
 
 </section>
 
+<!-- ===================== Partie 7 : du prompt au média ===================== -->
+<section class="part" data-num="7" data-label="Du prompt au média">
+
+  <article class="slide t-teal divider" id="s-div7" data-title="Du prompt au média">
+    <div class="num" aria-hidden="true">7</div>
+    <div class="deco-bl"><div class="hex navy h1"></div><div class="hex white h2"></div><div class="hex gold h3"></div></div>
+    <h2>Du prompt au média</h2>
+    <aside class="notes">
+      <h3>Intention de la partie</h3>
+      <p>Transférer l'art du prompt aux images (et au son), en gardant un regard critique sur ce qui est produit.</p>
+      <h3>Organisation (≈ 35 à 50 min)</h3>
+      <ul>
+        <li>Vrai ou IA&nbsp;? (8 min)</li>
+        <li>Retrouver le prompt (10 min), les ingrédients d'un prompt d'image (5 min), Say What You See (10 min, option)</li>
+        <li>Figurine Pop (15 min), dérives et regard critique (5 min), son et musique (5 min, option)</li>
+      </ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-vrai-ia" data-title="Vrai ou IA ?" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Jeu</div>
+    <div class="timer slide-timer" data-minutes="8"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Vrai ou IA&nbsp;?</h2>
+      <div class="tagbox consigne"><span class="tag">Consigne</span><span class="boxed">Repère les images créées par une IA. Sur quels indices t'appuies-tu&nbsp;?</span></div>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:36px;margin-top:28px">
+        <div class="card"><h3>Le traqueur d'IA</h3><p style="margin:0 0 16px;font-size:23px">Un quiz d'Astrapi pour apprendre à repérer les images créées par une IA.</p><a class="btn" href="https://www.astrapi.com/wp-content/uploads/sites/31/quiz-ia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Jouer</a></div>
+        <div class="card"><h3>Odd One Out</h3><p style="margin:0;font-size:23px">Google Arts &amp; Culture&nbsp;: retrouve l'«&nbsp;intrus&nbsp;» généré par IA parmi des œuvres d'art.</p></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (8 min)</h3>
+      <p>En binôme, sur smartphone. Noter les indices au tableau&nbsp;: mains, texte illisible, ombres, reflets, détails trop lisses… et constater qu'ils deviennent de moins en moins fiables.</p>
+      <p class="src">Support Canva p. 115 (lien Astrapi repris du PDF).</p>
+      <p class="todo">Ajouter le lien Odd One Out (pas de lien dans le PDF).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-retrouver-prompt" data-title="Retrouve le prompt" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Défi</div>
+    <div class="timer slide-timer" data-minutes="10"></div>
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:8px">Retrouve le prompt</h2>
+      <p style="margin:0 0 16px;font-size:23px">Écris le prompt qui donnera l'image <b>la plus proche possible</b>. Teste-le, compare, ajuste.</p>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:36px;align-items:start">
+        <div class="rp"><img src="assets/img/p7-arcimboldo.webp" alt="Portrait d'un homme composé de fruits et de légumes, à la manière d'Arcimboldo"><button type="button" class="vf" data-flip><span class="q"><b>Voir le prompt d'origine</b></span><span class="a yes" id="rp-1">Crée un portrait d'un homme composé entièrement de fruits et légumes, dans le style des peintures d'Arcimboldo. L'homme doit avoir une moustache faite de gousses d'ail, des cheveux composés de feuilles et d'herbes, et un visage constitué de divers fruits et légumes (pommes, poires, raisins, citrouilles, tomates). Les couleurs doivent être vibrantes, et l'éclairage doux, avec un effet légèrement dramatique. Le style doit être détaillé et réaliste.</span></button></div>
+        <div class="rp"><img src="assets/img/p7-chat-fusain.webp" alt="Dessin au fusain d'un chat devant les toits d'une ville"><button type="button" class="vf" data-flip><span class="q"><b>Voir le prompt d'origine</b></span><span class="a yes">Un dessin au fusain d'un chat avec, en arrière-plan, les toits d'une ville anglaise.</span></button></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (10 min)</h3>
+      <ul>
+        <li>Seul ou en binôme, dans l'IA d'images de son choix.</li>
+        <li>Révéler les prompts d'origine&nbsp;: le premier est très long, le second très court. Les deux marchent&nbsp;! Un prompt d'image décrit ce qu'on veut voir, pas ce qu'on veut faire.</li>
+      </ul>
+      <p class="src">Support Canva p. 116-118 (images et prompts repris du PDF, prompt Arcimboldo légèrement raccourci).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-prompter-image" data-title="Les ingrédients d'un prompt d'image">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Prompter une image</h2>
+      <div class="cols" style="grid-template-columns:1.25fr 1fr;gap:40px;align-items:start">
+        <div class="imgred">
+          <div><b style="background:#3b82f6">Sujet principal</b><span>description physique, attitude, vêtements</span></div>
+          <div><b style="background:#e2557a">Action</b><span>lieu, époque, ce que le sujet fait</span></div>
+          <div><b style="background:#f39a5b">Média et style</b><span>photo, dessin, caricature, art digital, mouvement artistique…</span></div>
+          <div><b style="background:#14a89a">Résolution</b><span>netteté, degré de détails</span></div>
+          <div><b style="background:#7f8ff0">Ambiance, couleurs</b><span>réaliste, fantastique, couleur dominante…</span></div>
+          <div><b style="background:#e5b52b">Éclairage</b><span>contre-jour, lumière de studio, lumière naturelle…</span></div>
+          <div><b style="background:#c75fd6">Angle de vue</b><span>type de plan, plongée, contre-plongée…</span></div>
+        </div>
+        <div>
+          <h3 class="md-h3">L'IA peut t'aider à écrire ton prompt</h3>
+          <div class="tech-ex"><p id="img-help">Je souhaite créer une image. Aide-moi à écrire le prompt parfait pour obtenir l'image que je désire. Pose-moi les questions nécessaires pour affiner les détails (rendu, style, lumière, cadrage…), une à la fois, en attendant ma réponse avant de passer à la suivante. Pour certaines questions, propose-moi des choix.</p><button type="button" class="btn sm" data-copy-from="img-help">Copier</button></div>
+          <p class="small" style="margin-top:14px">Pour aller plus loin&nbsp;: la méthode IMAGES (intention, motif, ambiance, grain, esthétique, style) du collège Sainte-Anne.</p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <p>Relire le prompt Arcimboldo et y retrouver les ingrédients. Puis tester le prompt «&nbsp;aide-moi à écrire mon prompt&nbsp;»&nbsp;: c'est la question qui tue du bloc 3, appliquée à l'image.</p>
+      <p class="src">Support Canva p. 119 (ingrédients) et 120 (méthode IMAGES, infographie du collège Sainte-Anne, non reprise en image). Prompt d'aide&nbsp;: d'après le support de Manuela Guisset (avril 2026), p. 104.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-say-what" data-title="Say What You See" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · Jeu</div>
+    <div class="timer slide-timer" data-minutes="10"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Say What You See</h2>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
+        <div>
+          <p style="margin:0 0 18px;font-size:26px">Une image s'affiche. Décris-la pour que l'IA la recrée au plus près. Plus ta description est précise, plus ton score grimpe.</p>
+          <ol class="steps big-steps">
+            <li>Observe l'image.</li>
+            <li>Écris ton prompt (en anglais).</li>
+            <li>Compare et améliore.</li>
+          </ol>
+          <a class="btn mid-btn" href="https://artsandculture.google.com/experiment/jwG3m7wQShZngw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Jouer à Say What You See</a>
+        </div>
+        <div class="tagbox consigne"><span class="tag">En classe</span><span class="boxed" style="font-size:24px">Un excellent exercice de description&nbsp;: vocabulaire, précision… et langues modernes.</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (10 min)</h3>
+      <p>Jeu de Google Arts &amp; Culture. Faire jouer en binôme, comparer les scores et les formulations gagnantes.</p>
+      <p class="src">Support Canva p. 119 (lien repris du PDF). Jeu en anglais (à vérifier au moment de la séance).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-figurine" data-title="Crée ta figurine Pop avec l'IA" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
+    <div class="timer slide-timer" data-minutes="15"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:12px">Crée ta figurine Pop avec l'IA</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Seul·e</span>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <div class="tagbox consigne" style="margin-bottom:12px"><span class="tag">Objectif</span><span class="boxed" style="font-size:23px">Formuler un prompt visuel précis et garder un regard critique sur le résultat.</span></div>
+          <ol class="steps cmp-steps big-steps">
+            <li><b>Ouvre</b> une IA d'images (Gemini, Copilot, Leonardo…).</li>
+            <li><b>Décris</b> ta figurine Pop&nbsp;: tenue, coiffure, accessoire, style, décor…</li>
+            <li><b>Ajuste</b>, puis télécharge l'image finale.</li>
+            <li><b>Ajoute-la</b> sur le Padlet.</li>
+          </ol>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">miniurl.be/r-6etb</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/figurine.svg" alt="QR code vers le Padlet des figurines"></div>
+          <a class="linkpill qr-link" href="https://miniurl.be/r-6etb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Le Padlet</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (15 min)</h3>
+      <ul>
+        <li>Montrer ton exemple (photo originale et version générée, Canva p. 123) si tu le souhaites.</li>
+        <li>Option&nbsp;: partir de sa propre photo dans Gemini («&nbsp;Nano Banana&nbsp;») pour une retouche. C'est un choix personnel&nbsp;: jamais la photo de quelqu'un d'autre sans son accord.</li>
+        <li>Faire défiler le Padlet à la fin&nbsp;: quels détails du prompt ont fait la différence&nbsp;?</li>
+      </ul>
+      <p class="src">Support Canva p. 121-123. QR régénéré à partir de miniurl.be/r-6etb (destination non vérifiée&nbsp;: Padlet d'après le Canva).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-derives" data-title="Attention aux dérives">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:20px">Attention aux dérives&nbsp;!</h2>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
+        <div>
+          <h3 class="md-h3">Ce que l'on voit déjà</h3>
+          <ul class="md-why">
+            <li>Des photos de personnes réelles <b>retouchées sans leur accord</b>, parfois pour humilier ou harceler.</li>
+            <li>Des <b>hypertrucages</b> (deepfakes)&nbsp;: images, voix ou vidéos crédibles de gens qui n'ont rien dit ni rien fait.</li>
+            <li>Des outils grand public qui mettent peu de garde-fous.</li>
+          </ul>
+          <p class="boxed" style="display:block;width:fit-content;font-size:22px;color:var(--ink)">Droit à l'image&nbsp;: jamais la photo d'un élève ou d'un collègue.</p>
+        </div>
+        <div>
+          <h3 class="md-h3">Critiquer une image générée</h3>
+          <div class="crit">
+            <span class="fragment"><b>Vraisemblance</b>&nbsp;: mains, texte, ombres, reflets</span>
+            <span class="fragment"><b>Stéréotypes</b>&nbsp;: qui est représenté, et comment&nbsp;?</span>
+            <span class="fragment"><b>Exactitude</b>&nbsp;: un schéma scientifique est-il juste&nbsp;?</span>
+            <span class="fragment"><b>Transparence</b>&nbsp;: je signale «&nbsp;image générée par IA&nbsp;»</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <ul>
+        <li>Exemple d'actualité&nbsp;: l'outil d'images de Grok (xAI) a été détourné pour modifier des photos de personnes réelles. Choisir un exemple récent et vérifié la veille, sans montrer d'image.</li>
+        <li>Relier aux biais vus au jour 1 (partie 5).</li>
+        <li>Stéréotypes&nbsp;: demander «&nbsp;un scientifique dans son laboratoire&nbsp;» et observer qui apparaît.</li>
+      </ul>
+      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 109-111 (dérives, Grok). Grille «&nbsp;Critiquer une image générée&nbsp;»&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-son-musique" data-title="Et le son ? Dialogues et chansons">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:20px">Et le son&nbsp;?</h2>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
+        <div class="card">
+          <h3>Créer une audition (langues)</h3>
+          <p style="margin:0 0 12px;font-size:22px">L'IA écrit un dialogue, puis un outil de synthèse vocale (comme Google AI Studio) le lit à deux voix.</p>
+          <div class="tech-ex"><p id="son-1">Mets en forme un dialogue entre deux speakers sur [thème, niveau]. Format texte, compatible avec Google AI Studio&nbsp;: pas d'espace entre le nom du speaker et les deux-points, un espace après. Exemple&nbsp;: Speaker 1: Hello</p><button type="button" class="btn sm" data-copy-from="son-1">Copier</button></div>
+        </div>
+        <div class="card">
+          <h3>Créer une chanson</h3>
+          <p style="margin:0 0 12px;font-size:22px">Des outils comme Suno composent une chanson à partir de paroles et d'un style.</p>
+          <p class="tagbox consigne" style="margin:0"><span class="tag">Astuce</span><span class="boxed" style="font-size:21px">Quand l'IA écrit les paroles, demande-lui aussi le prompt à donner à Suno et le tempo idéal (en bpm) pour le niveau de tes élèves.</span></p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Démo (5 min, option)</h3>
+      <p>Faire écouter un exemple préparé à l'avance plutôt que générer en direct (temps de génération, compte nécessaire). Paroles de chanson&nbsp;: une super façon de mémoriser une notion (le cycle de l'eau, les états de la matière…).</p>
+      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 112-114 (audition avec Google AI Studio, chansons avec Suno). Conditions d'utilisation et âge minimum à vérifier avant tout usage avec des élèves.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-retenir-p7" data-title="Ce que l'on retient : du prompt au média">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:22px">Ce que l'on retient</h2>
+      <div class="takeaways" style="max-width:1260px">
+        <div class="takeaway fragment"><span class="k">1</span><span>Un prompt d'image <b>décrit ce qu'on veut voir</b>&nbsp;: sujet, style, ambiance, lumière, cadrage.</span></div>
+        <div class="takeaway fragment"><span class="k">2</span><span>L'IA peut <b>m'aider à écrire</b> mon prompt.</span></div>
+        <div class="takeaway fragment"><span class="k">3</span><span>Les indices du «&nbsp;faux&nbsp;» <b>disparaissent</b>&nbsp;: l'esprit critique reste.</span></div>
+        <div class="takeaway fragment"><span class="k">4</span><span><b>Droit à l'image</b>&nbsp;: jamais la photo de quelqu'un sans son accord.</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Clôture (2 min)</h3>
+      <p>Transition&nbsp;: «&nbsp;Et si, au lieu de créer un média, on créait un assistant pour nos élèves&nbsp;?&nbsp;»</p>
+      <p class="src">Synthèse&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+</section>
+
+
 </div>
 </main>
 
@@ -3577,7 +3914,7 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 29/11/2026 à 18h15</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 29/11/2026 à 18h19</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -3586,7 +3923,7 @@ Demande à l'élève sur quelle notion il veut travailler.</pre>
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202611291815"></script>
-<script src="js/deck.js?v=202611291815"></script>
+<script src="js/components.js?v=202611291819"></script>
+<script src="js/deck.js?v=202611291819"></script>
 </body>
 </html>
