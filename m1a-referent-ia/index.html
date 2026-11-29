@@ -6,10 +6,10 @@
 <title>M1A - Exploiter le potentiel de l'IA dans son contexte professionnel</title>
 <meta name="description" content="Support interactif du module M1A «&nbsp;Exploiter le potentiel de l'IA dans son contexte professionnel&nbsp;» — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1a-version" content="mise en ligne le 29/11/2026 à 16h14">
-<link rel="stylesheet" href="css/theme.css?v=202611291614">
-<link rel="stylesheet" href="css/deck.css?v=202611291614">
-<link rel="stylesheet" href="css/slides.css?v=202611291614">
+<meta name="m1a-version" content="mise en ligne le 29/11/2026 à 18h15">
+<link rel="stylesheet" href="css/theme.css?v=202611291815">
+<link rel="stylesheet" href="css/deck.css?v=202611291815">
+<link rel="stylesheet" href="css/slides.css?v=202611291815">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -2416,6 +2416,7 @@
       <ul>
         <li>Bloc 1&nbsp;: qu'est-ce qu'un prompt, pourquoi l'apprendre, quels outils, compar:IA, IA locale et sobriété (45 min)</li>
         <li>Bloc 2&nbsp;: écrire un bon prompt (ingrédients, structure, jeux, atelier, techniques, comparer deux IA, méga prompt en Markdown, MarkItDown, tips, ce que l'on retient)</li>
+        <li>Bloc 3&nbsp;: les usages en éducation (Wooclap, cinq familles, différencier, défi différenciation, tuteur et supports inclusifs, évaluation, du référentiel à la grille, correction et feedback, fonctionnalités, banques de prompts, ce que l'on retient)</li>
         <li>Bloc 3&nbsp;: usages en éducation (à venir)</li>
       </ul>
     </aside>
@@ -3188,6 +3189,346 @@ Si une information te manque, pose-moi tes questions avant de commencer.</pre>
     </aside>
   </article>
 
+  <!-- ===== Partie 6 · bloc 3 : les usages en éducation ===== -->
+  <article class="slide t-teal" id="s-usages-intro" data-title="Les usages en éducation" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Échange</div>
+    <div class="timer slide-timer" data-minutes="8"></div>
+    <div class="pad">
+      <p class="kicker">Bloc 3</p>
+      <h2 class="title" style="margin-bottom:14px">Les usages en éducation</h2>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <div class="tagbox consigne">
+            <span class="tag">Objectif</span>
+            <span class="boxed">Quels sont les usages de l'IA en éducation&nbsp;?</span>
+          </div>
+          <ol class="steps big-steps" style="margin-top:24px">
+            <li>Sur Wooclap, note <b>un usage</b> que tu as déjà testé… ou que tu aimerais tester.</li>
+            <li>On regarde le nuage ensemble et on en discute.</li>
+          </ol>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">app.wooclap.com/IACLASSE</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/wooclap.svg" alt="QR code vers l'événement Wooclap IACLASSE"></div>
+          <a class="linkpill qr-link" href="https://app.wooclap.com/IACLASSE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir Wooclap</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (8 min)</h3>
+      <ul>
+        <li>Question ouverte en nuage de mots, 3 minutes.</li>
+        <li>Classer à voix haute les réponses dans les cinq familles de la diapositive suivante.</li>
+      </ul>
+      <p class="src">Support Canva p. 91.</p>
+      <p class="todo">Ajouter la question «&nbsp;usages&nbsp;» dans l'événement Wooclap IACLASSE (même événement que le jour 1), ou remplacer le lien si tu utilises un autre événement.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-usages-familles" data-title="Cinq familles d'usages">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:16px">Cinq familles d'usages</h2>
+      <div class="daytabs fam5" role="tablist" aria-label="Choisir une famille d'usages">
+        <button type="button" role="tab" id="tab-u-idee" aria-controls="panel-u-idee" aria-selected="true">Idéation</button>
+        <button type="button" role="tab" id="tab-u-crea" aria-controls="panel-u-crea">Création</button>
+        <button type="button" role="tab" id="tab-u-diff" aria-controls="panel-u-diff">Différenciation</button>
+        <button type="button" role="tab" id="tab-u-eval" aria-controls="panel-u-eval">Évaluation</button>
+        <button type="button" role="tab" id="tab-u-admin" aria-controls="panel-u-admin">Administratif</button>
+      </div>
+      <div class="daypanel usage" role="tabpanel" id="panel-u-idee" aria-labelledby="tab-u-idee">
+        <ul class="ucols"><li>Brainstorming</li><li>Thèmes de projets ou d'activités</li><li>Recherche d'accroches</li><li>Recherche informative</li><li>Nouvelles approches pédagogiques</li><li>Activités créatives et ludopédagogiques</li><li>Plan de cours</li><li>Argumentation</li><li>Simulation de situation…</li></ul>
+        <p class="ukey">Rester mentalement engagé&nbsp;: l'IA est un <b>assistant cognitif</b>, pas un remplaçant.</p>
+      </div>
+      <div class="daypanel usage" role="tabpanel" id="panel-u-crea" aria-labelledby="tab-u-crea" hidden>
+        <ul class="ucols"><li>Texte</li><li>Image</li><li>Audio</li><li>Vidéo</li><li>Quiz</li><li>Carte mentale, schéma</li><li>Tableau, graphique</li><li>Diaporama</li><li>Code</li></ul>
+        <p class="ukey">Créer des ressources sans compétence technique… mais <b>attention à la véracité</b> du contenu&nbsp;!</p>
+      </div>
+      <div class="daypanel usage" role="tabpanel" id="panel-u-diff" aria-labelledby="tab-u-diff" hidden>
+        <ul class="ucols"><li>Reformuler</li><li>Simplifier</li><li>Contextualiser, exemplifier</li><li>Métaphores et analogies</li><li>Remédier, approfondir</li><li>Tuteur virtuel</li><li>Supports plus inclusifs…</li></ul>
+        <p class="ukey">Adapter un même contenu à <b>chaque élève</b>, en gardant la rigueur.</p>
+      </div>
+      <div class="daypanel usage" role="tabpanel" id="panel-u-eval" aria-labelledby="tab-u-eval" hidden>
+        <ul class="ucols"><li>Appréhender un référentiel, un programme, une circulaire</li><li>Structurer une évaluation, une grille, des objectifs</li><li>Varier les modes&nbsp;: diagnostique, formatif, sommatif</li><li>Concevoir le contenu de l'évaluation</li><li>Soumettre une production à correction</li><li>Fournir un feedback</li></ul>
+        <p class="ukey">L'IA aide à construire et à corriger. <b>L'enseignant reste décisionnaire.</b></p>
+      </div>
+      <div class="daypanel usage" role="tabpanel" id="panel-u-admin" aria-labelledby="tab-u-admin" hidden>
+        <ul class="ucols"><li>Résumer des informations (appels à projets, circulaires…)</li><li>Rédiger des communications (parents, élèves, collègues)</li><li>Relire et corriger des courriels, des commentaires</li><li>Analyser des tableaux de données</li><li>Aider à rédiger des documents pédagogiques (PIA, plan de pilotage…)</li></ul>
+        <p class="ukey">Libérer du temps et de l'énergie <b>pour la pédagogie</b>&nbsp;! Sans aucune donnée personnelle.</p>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <p>Parcourir les onglets en reliant chaque famille aux réponses du Wooclap. Les diapositives suivantes zooment sur la différenciation et l'évaluation.</p>
+      <p class="src">Support Canva p. 92-95 et 109. Ajout sur l'onglet Administratif&nbsp;: rappel «&nbsp;sans aucune donnée personnelle&nbsp;».</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-diff-prompts" data-title="Différencier : six prompts à tester">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:8px">Différencier&nbsp;: six prompts à tester</h2>
+      <p style="margin:0 0 18px;font-size:22px">Choisis une carte, copie le prompt, teste-le… puis adapte-le à ta classe.</p>
+      <div class="dgrid">
+        <div class="dcard"><b>Reformuler</b><p id="d-ref">Reformule ce principe de la photosynthèse pour des élèves de 6e primaire en Belgique francophone&nbsp;: «&nbsp;La photosynthèse végétale consiste à réduire le dioxyde de carbone de l'atmosphère par l'eau absorbée par les racines, à l'aide de l'énergie solaire captée par les feuilles, avec libération d'oxygène, afin de produire des glucides.&nbsp;»</p><button type="button" class="btn sm" data-copy-from="d-ref">Copier</button></div>
+        <div class="dcard"><b>Simplifier</b><p id="d-simp">Simplifie la compréhension de ce document sur les volcans en générant un glossaire qui reprend les mots de vocabulaire du texte. [Joindre le document]</p><div class="row" style="gap:8px"><button type="button" class="btn sm" data-copy-from="d-simp">Copier</button><a class="btn sm white" href="https://www.pedagogie.ac-nice.fr/dsden06/mdll/wp-content/uploads/sites/11/2019/01/Les-volcans.pdf" target="_blank" rel="noopener">Le document</a></div></div>
+        <div class="dcard"><b>Contextualiser</b><p id="d-ctx">Contextualise cette équation pour des élèves en coiffure&nbsp;: calcule 3x + 5 = 11.</p><button type="button" class="btn sm" data-copy-from="d-ctx">Copier</button></div>
+        <div class="dcard"><b>Analogie</b><p id="d-ana">Utilise une métaphore pour expliquer le commerce triangulaire à des élèves de 2e secondaire.</p><button type="button" class="btn sm" data-copy-from="d-ana">Copier</button></div>
+        <div class="dcard"><b>Remédier</b><p id="d-rem">Propose une série de 5 exercices progressifs pour aider un élève qui confond la respiration et la photosynthèse.</p><button type="button" class="btn sm" data-copy-from="d-rem">Copier</button></div>
+        <div class="dcard"><b>Approfondir</b><p id="d-app">Crée un exercice à partir d'un même contenu, mais avec des formats différents&nbsp;: jeu de rôle, quiz, exercice d'analyse.</p><button type="button" class="btn sm" data-copy-from="d-app">Copier</button></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <p>Tester en direct un ou deux prompts choisis par le groupe. Faire remarquer que chacun précise <b>le public</b>&nbsp;: c'est ce qui fait la différenciation.</p>
+      <p>Autres exemples du Canva&nbsp;: problème de pourcentages pour primo-arrivants, définition de la performativité (4e secondaire), texte de Sartre à simplifier (<a href="https://docs.google.com/document/d/1jcpWEXwXd8DC7-Czr4fSMU27rz-Pk2Ghjkw56uDcZgk/edit?tab=t.0" target="_blank" rel="noopener">texte</a>), PIB, religions monothéistes.</p>
+      <p class="src">Support Canva p. 96-100. Ajout d'un public sur les prompts «&nbsp;Analogie&nbsp;» et «&nbsp;Remédier&nbsp;» (exemple sciences)&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-defi-diff" data-title="Défi différenciation" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · Défi</div>
+    <div class="timer slide-timer" data-minutes="20"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:12px">Défi différenciation</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>6 groupes</span>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 560px;gap:36px;align-items:start">
+        <div>
+          <div class="defi-src"><span class="mid-k">Le même texte pour tous</span><p id="defi-txt">La photosynthèse végétale consiste à réduire le dioxyde de carbone de l'atmosphère par l'eau absorbée par les racines, à l'aide de l'énergie solaire captée par les feuilles, avec libération d'oxygène, afin de produire des glucides.</p><button type="button" class="btn sm" data-copy-from="defi-txt">Copier le texte</button></div>
+          <ol class="steps cmp-steps" style="margin-top:18px">
+            <li><b>Retourne</b> la carte de ton groupe.</li>
+            <li><b>Écris</b> ton prompt avec les quatre ingrédients.</li>
+            <li><b>Vérifie</b>&nbsp;: c'est toujours juste&nbsp;? Rien d'important n'a disparu&nbsp;?</li>
+            <li><b>Présente</b> ton résultat en une minute.</li>
+          </ol>
+        </div>
+        <div class="pgrid">
+          <button type="button" class="pcard" data-flip><span class="pn">1</span><span class="pb">Reformuler pour des élèves de <b>6e primaire</b>.</span></button>
+          <button type="button" class="pcard" data-flip><span class="pn">2</span><span class="pb">Simplifier + <b>glossaire</b> pour un élève en difficulté de lecture.</span></button>
+          <button type="button" class="pcard" data-flip><span class="pn">3</span><span class="pb">Contextualiser pour une classe <b>passionnée de cuisine</b>.</span></button>
+          <button type="button" class="pcard" data-flip><span class="pn">4</span><span class="pb">Une <b>analogie</b> que retiendront des élèves de 1re secondaire.</span></button>
+          <button type="button" class="pcard" data-flip><span class="pn">5</span><span class="pb"><b>Remédier</b>&nbsp;: 4 exercices progressifs.</span></button>
+          <button type="button" class="pcard" data-flip><span class="pn">6</span><span class="pb"><b>Approfondir</b>&nbsp;: 3 questions de réflexion critique.</span></button>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Modalité</h3>
+      <p>6 groupes (ou moins&nbsp;: retirer les cartes 5 et 6). Prompt et test (12 min), puis une minute de présentation par groupe.</p>
+      <h3>Débriefing</h3>
+      <ul>
+        <li>Quelle version a gardé toute la rigueur scientifique&nbsp;? Laquelle a simplifié… jusqu'à l'erreur&nbsp;?</li>
+        <li>Quel ingrédient a fait la plus grosse différence&nbsp;? (Souvent le public.)</li>
+      </ul>
+      <p class="src">Activité&nbsp;: proposition personnelle, construite à partir des exemples de différenciation du Canva (p. 96-100) et de son texte sur la photosynthèse.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-tuteur-inclusif" data-title="Un tuteur virtuel et des supports plus inclusifs">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:18px">Tuteur virtuel et supports inclusifs</h2>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:36px;align-items:start">
+        <div>
+          <h3 class="md-h3">Proposer un tuteur virtuel</h3>
+          <p class="small" style="margin:0 0 10px">Un méga prompt transforme l'assistant en tuteur qui guide l'élève… sans faire à sa place.</p>
+<pre class="mega-tpl tut" id="tut-tpl">## Rôle
+Tu es un tuteur de sciences bienveillant pour des élèves de 2e secondaire.
+
+## Mission
+Aider l'élève à comprendre une notion, sans jamais donner la réponse directement.
+
+## Règles
+- Pose une seule question à la fois.
+- Si l'élève se trompe, donne un indice.
+- Termine par une question qui vérifie la compréhension.
+- Ne demande jamais d'information personnelle.
+
+## Démarrage
+Demande à l'élève sur quelle notion il veut travailler.</pre>
+          <button type="button" class="btn sm" data-copy-from="tut-tpl" style="margin-top:10px">Copier le tuteur</button>
+        </div>
+        <div>
+          <h3 class="md-h3">Rendre ses supports plus inclusifs</h3>
+          <div class="tech-ex"><p id="incl-p">Indique-moi, clairement et de manière structurée, toutes les améliorations de fond et de forme que je pourrais apporter à ce document de cours pour qu'il soit plus inclusif.</p>
+            <div class="row" style="gap:10px"><button type="button" class="btn sm" data-copy-from="incl-p">Copier</button><a class="btn sm white" href="https://drive.google.com/file/d/1ns-rwMeVFVw4V2AWs9rHgOqIDedDZgiO/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Exemple de cours</a></div></div>
+          <p class="tagbox consigne fragment" style="margin-top:20px"><span class="tag">Option · 10 min</span><span class="boxed" style="font-size:22px">Teste ce prompt sur l'exemple de cours… ou sur un de tes documents passé dans MarkItDown.</span></p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 à 15 min)</h3>
+      <ul>
+        <li>Tuteur&nbsp;: montrer ton exemple AutoMath (GPT personnalisé du Canva), puis copier le modèle ci-contre dans un assistant et jouer l'élève qui se trompe.</li>
+        <li>Inclusif&nbsp;: télécharger l'exemple de cours, le joindre avec le prompt, lire les propositions ensemble.</li>
+        <li>Transition&nbsp;: le tuteur reviendra dans la partie 8 (chatbot personnalisé).</li>
+      </ul>
+      <p class="src">Support Canva p. 101-102 (lien Google Drive de l'exemple de cours repris du PDF). Modèle de tuteur en Markdown&nbsp;: proposition personnelle (le méga prompt AutoMath du Canva n'est lisible qu'en image).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-eval-usages" data-title="L'IA au service de l'évaluation">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:20px">L'IA au service de l'évaluation</h2>
+      <div class="eflow">
+        <div class="ecard fragment"><span class="pn">1</span><b>Appréhender un référentiel</b><span>Je dépose le référentiel dans NotebookLM et je l'interroge&nbsp;: «&nbsp;Quels savoirs sur les fractions en 3e primaire&nbsp;?&nbsp;»</span></div>
+        <div class="ecard fragment"><span class="pn">2</span><b>Structurer</b><span>Plan de l'évaluation, objectifs, grille d'évaluation.</span></div>
+        <div class="ecard fragment"><span class="pn">3</span><b>Varier les modes</b><span>Diagnostique, formatif ou sommatif&nbsp;: l'IA propose d'autres formes.</span></div>
+        <div class="ecard fragment"><span class="pn">4</span><b>Concevoir le contenu</b><span>Flashcards, questions fermées, ouvertes ou de réflexion, fichier Excel pour Kahoot, questions à partir de son cours.</span></div>
+      </div>
+      <div class="toolstrip fragment"><span>Outils vus dans le Canva&nbsp;:</span><b>NotebookLM</b><b>ChatGPT et assistants similaires</b><b>MagicSchool</b><b>Quiz Wizard</b></div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (6 min)</h3>
+      <ul>
+        <li>Démo NotebookLM si possible&nbsp;: un référentiel en source, une question, puis «&nbsp;propose un plan d'évaluation sommative&nbsp;».</li>
+        <li>Insister&nbsp;: les questions générées à partir de son propre cours sont plus fiables que «&nbsp;de mémoire&nbsp;».</li>
+      </ul>
+      <p class="src">Support Canva p. 103-106 (captures NotebookLM&nbsp;: référentiel de mathématiques, évaluation sur les entiers).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-ref-grille" data-title="Du référentiel à la grille" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · Atelier</div>
+    <div class="timer slide-timer" data-minutes="15"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:12px">Du référentiel à la grille</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>En binôme, par discipline</span>
+      </div>
+      <p style="margin:0 0 14px;font-size:23px">Un extrait de référentiel (PDF public) → MarkItDown → trois prompts à enchaîner dans la même conversation.</p>
+      <div class="chain">
+        <div class="tech-ex"><span class="mid-k">Prompt 1 · Objectifs</span><p id="rg-1">Voici un extrait de référentiel, en Markdown&nbsp;: [colle ici]. Transforme ces attendus en objectifs observables pour une évaluation de fin de chapitre en [discipline, année].</p><button type="button" class="btn sm" data-copy-from="rg-1">Copier</button></div>
+        <div class="tech-ex"><span class="mid-k">Prompt 2 · Grille</span><p id="rg-2">À partir de ces objectifs, construis une grille d'évaluation critériée&nbsp;: critères, indicateurs, trois niveaux de maîtrise et points. Présente-la en tableau.</p><button type="button" class="btn sm" data-copy-from="rg-2">Copier</button></div>
+        <div class="tech-ex"><span class="mid-k">Prompt 3 · Quiz Kahoot</span><p id="rg-3">Rédige 10 questions à choix multiples alignées sur ces objectifs (4 propositions, une seule correcte, distracteurs plausibles). Présente-les en tableau avec les colonnes&nbsp;: Question, Réponse 1, Réponse 2, Réponse 3, Réponse 4, Temps (secondes), Bonne réponse (1 à 4).</p><button type="button" class="btn sm" data-copy-from="rg-3">Copier</button></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Modalité</h3>
+      <p>Binômes de même discipline. Chacun choisit un extrait de référentiel public (FWB). Ceux qui n'ont rien sous la main partent d'une page de cours.</p>
+      <h3>Pour aller jusqu'au Kahoot</h3>
+      <p>Copier le tableau dans le modèle Excel proposé par Kahoot à l'import, puis importer. Vérifier les limites de longueur des questions et des réponses dans ce modèle.</p>
+      <h3>Astuce sciences</h3>
+      <p>Dans mes grilles de laboratoire, j'ajoute toujours le critère «&nbsp;Attitude au laboratoire&nbsp;» (3 points)&nbsp;: il suffit de le demander dans le prompt 2.</p>
+      <p class="src">Activité&nbsp;: proposition personnelle, d'après les usages «&nbsp;évaluation&nbsp;» du Canva (p. 103-106&nbsp;: référentiel, grille, fichier Excel pour Kahoot).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-correction-feedback" data-title="Correction et feedback : l'IA prémâche, je décide">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:18px">Correction et feedback&nbsp;: l'IA prémâche, je décide</h2>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
+        <div>
+          <h3 class="md-h3">Pour un feedback utile, je donne&nbsp;:</h3>
+          <ul class="md-why">
+            <li>la production de l'élève, <b>anonymisée</b>&nbsp;;</li>
+            <li>la ou les questions et la <b>grille d'évaluation</b>&nbsp;;</li>
+            <li>éventuellement le profil (primo-arrivant, besoins spécifiques…), <b>sans rien qui permette de reconnaître l'élève</b>&nbsp;;</li>
+            <li>éventuellement sa progression, pour un feedback qui tient compte de son évolution.</li>
+          </ul>
+          <p class="boxed" style="display:block;width:fit-content;font-size:22px;color:var(--ink)">Je ne délègue jamais aveuglément la correction ni la cote.</p>
+        </div>
+        <div>
+          <h3 class="md-h3">Vrai ou faux&nbsp;? <span class="small" style="font-weight:600">(clique pour vérifier)</span></h3>
+          <div class="vfgrid">
+            <button type="button" class="vf" data-flip><span class="q">Je colle la copie avec le nom de l'élève&nbsp;: le feedback sera plus personnel.</span><span class="a no"><b>Faux.</b> J'anonymise toujours.</span></button>
+            <button type="button" class="vf" data-flip><span class="q">L'IA propose une note&nbsp;: je peux la reprendre sans relire.</span><span class="a no"><b>Faux.</b> Je reste décisionnaire.</span></button>
+            <button type="button" class="vf" data-flip><span class="q">Donner la grille d'évaluation améliore le feedback.</span><span class="a yes"><b>Vrai.</b> L'IA sait sur quoi juger.</span></button>
+            <button type="button" class="vf" data-flip><span class="q">Je précise «&nbsp;élève avec un TDAH&nbsp;».</span><span class="a mid"><b>Prudence.</b> C'est une donnée sensible&nbsp;: jamais avec un nom ni un détail qui identifie.</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (6 min)</h3>
+      <p>Faire voter à main levée avant de retourner chaque carte. L'expertise pédagogique fait toute la différence&nbsp;: l'IA peut «&nbsp;prémâcher&nbsp;» la correction, pas la remplacer.</p>
+      <p class="src">Support Canva p. 107-108. Vrai ou faux&nbsp;: proposition personnelle, d'après les mises en garde du Canva sur les données personnelles et sensibles.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-fonctions" data-title="Des fonctionnalités à connaître">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:20px">Des fonctionnalités à connaître</h2>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
+        <div class="card">
+          <h3>Mise en forme, outils interactifs, contenus</h3>
+          <p style="margin:0 0 12px;font-size:23px">Certains assistants produisent plus que du texte&nbsp;: une page mise en forme, un petit outil interactif, un quiz, une synthèse audio…</p>
+          <div class="toolstrip" style="margin:0"><b>Claude</b><b>Gemini</b><b>NotebookLM</b><b>Quiz Wizard</b></div>
+          <p class="small" style="margin:14px 0 0"><em>Démo en direct.</em></p>
+        </div>
+        <div class="card">
+          <h3>OCR&nbsp;: lire une écriture</h3>
+          <p style="margin:0 0 12px;font-size:23px">Joins une photo, une image ou un PDF qui contient de l'écriture (manuscrite ou non).</p>
+          <div class="tech-ex"><p id="ocr-p">Peux-tu lire l'écriture à la main de ce document et me la retranscrire&nbsp;?</p><button type="button" class="btn sm" data-copy-from="ocr-p">Copier</button></div>
+          <p class="small" style="margin:12px 0 0">Pas de copie d'élève avec son nom&nbsp;!</p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <ul>
+        <li>Démo rapide&nbsp;: demander à un assistant une page de révision interactive ou un quiz, puis une synthèse dans NotebookLM.</li>
+        <li>OCR&nbsp;: photographier une note manuscrite (la tienne) et la faire retranscrire.</li>
+      </ul>
+      <p class="src">Support Canva p. 110-112. Les fonctionnalités évoluent vite&nbsp;: vérifier la veille ce qui est disponible dans chaque outil.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-ressources-prompts" data-title="Banques et générateurs de prompts">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:20px">Banques et générateurs de prompts</h2>
+      <div class="cols" style="grid-template-columns:1.3fr 1fr;gap:40px;align-items:start">
+        <div>
+          <h3 class="md-h3">Banques de prompts</h3>
+          <div class="reslist">
+            <a class="linkpill" href="https://technopedia-cpeons.be/banque-de-prompts/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Banque de prompts (Technopedia)</a>
+            <a class="linkpill" href="https://maprofbranchee.fr/mes-prompts-apprenants/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Prompts pour les élèves</a>
+            <a class="linkpill" href="https://maprofbranchee.fr/mes-prompts-enseignants/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Prompts pour les enseignants</a>
+            <a class="linkpill" href="https://sites.google.com/sainteanne.ca/ia-education/guides/les-requ%C3%AAtes-prompts/banque-de-requ%C3%AAtes-prompts?authuser=0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Banque de requêtes</a>
+            <a class="linkpill" href="https://ecolebranchee.com/guide-10-requetes-ia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>10 exemples de prompts</a>
+            <a class="linkpill" href="https://collimateur.uqam.ca/wp-content/uploads/sites/11/2025/01/12-requetes-Hardman-1.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Les 12 requêtes de 2025</a>
+            <a class="linkpill" href="https://sparkling-boursin-db6.notion.site/Kit-de-Prompts-b1d15c42dbbc45d1b51f23cdd941affd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Kit de prompts</a>
+            <a class="linkpill" href="https://www.edhuman.org/post/l-ia-pour-planifier-s%C3%A9quences-et-activit%C3%A9s-pour-tous-les-%C3%A9l%C3%A8ves" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Planifier pour TOUS les élèves</a>
+            <a class="linkpill" href="https://prompting.numedu.org/browse.php" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Banque de prompts (numedu)</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="md-h3">Générateurs de prompts</h3>
+          <div class="reslist">
+            <a class="linkpill" href="https://actif.numedu.org/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Générateur 1 (numedu)</a>
+            <a class="linkpill" href="https://ia.recitcn.ca/une-bonne-requete" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Générateur 2 (RÉCIT)</a>
+          </div>
+          <p class="boxed" style="margin-top:26px;display:block;width:fit-content;font-size:22px">Un prompt d'une banque est un point de départ&nbsp;: je l'adapte toujours à ma classe.</p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (3 min)</h3>
+      <p>Montrer une banque et un générateur. Les liens restent dans le support en ligne&nbsp;: inutile de tout noter.</p>
+      <p class="src">Support Canva p. 113 (liens repris des boutons du PDF&nbsp;; paramètres de suivi retirés du lien École branchée). Liens non revérifiés le 29/11/2026.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-retenir-b3" data-title="Ce que l'on retient : les usages en éducation">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:22px">Ce que l'on retient</h2>
+      <div class="takeaways" style="max-width:1260px">
+        <div class="takeaway fragment"><span class="k">1</span><span>Cinq familles d'usages&nbsp;: <b>idéation, création, différenciation, évaluation, administratif</b>.</span></div>
+        <div class="takeaway fragment"><span class="k">2</span><span>Pour différencier, je précise toujours <b>le public</b>… et je vérifie la rigueur.</span></div>
+        <div class="takeaway fragment"><span class="k">3</span><span>L'IA construit, prémâche, propose&nbsp;: <b>je reste décisionnaire</b>.</span></div>
+        <div class="takeaway fragment"><span class="k">4</span><span>Productions d'élèves&nbsp;: <b>toujours anonymisées</b>.</span></div>
+        <div class="takeaway fragment"><span class="k">5</span><span>Les banques de prompts sont des <b>points de départ</b>.</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Clôture du bloc 3 (2 min)</h3>
+      <p>Question au groupe&nbsp;: quel usage vas-tu tester en premier lundi&nbsp;?</p>
+      <p class="src">Synthèse&nbsp;: proposition personnelle, à partir des p. 91-113 du support Canva.</p>
+    </aside>
+  </article>
+
+
 
 </section>
 
@@ -3236,7 +3577,7 @@ Si une information te manque, pose-moi tes questions avant de commencer.</pre>
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 29/11/2026 à 16h14</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 29/11/2026 à 18h15</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -3245,7 +3586,7 @@ Si une information te manque, pose-moi tes questions avant de commencer.</pre>
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202611291614"></script>
-<script src="js/deck.js?v=202611291614"></script>
+<script src="js/components.js?v=202611291815"></script>
+<script src="js/deck.js?v=202611291815"></script>
 </body>
 </html>
