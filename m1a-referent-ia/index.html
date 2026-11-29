@@ -6,10 +6,10 @@
 <title>M1A - Exploiter le potentiel de l'IA dans son contexte professionnel</title>
 <meta name="description" content="Support interactif du module M1A «&nbsp;Exploiter le potentiel de l'IA dans son contexte professionnel&nbsp;» — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1a-version" content="mise en ligne le 23/11/2026 à 06h43">
-<link rel="stylesheet" href="css/theme.css?v=202611230643">
-<link rel="stylesheet" href="css/deck.css?v=202611230643">
-<link rel="stylesheet" href="css/slides.css?v=202611230643">
+<meta name="m1a-version" content="mise en ligne le 29/11/2026 à 16h14">
+<link rel="stylesheet" href="css/theme.css?v=202611291614">
+<link rel="stylesheet" href="css/deck.css?v=202611291614">
+<link rel="stylesheet" href="css/slides.css?v=202611291614">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -2415,7 +2415,7 @@
       <h3>Organisation</h3>
       <ul>
         <li>Bloc 1&nbsp;: qu'est-ce qu'un prompt, pourquoi l'apprendre, quels outils, compar:IA, IA locale et sobriété (45 min)</li>
-        <li>Bloc 2&nbsp;: écrire un bon prompt (à venir)</li>
+        <li>Bloc 2&nbsp;: écrire un bon prompt (ingrédients, structure, jeux, atelier, techniques, comparer deux IA, méga prompt en Markdown, MarkItDown, tips, ce que l'on retient)</li>
         <li>Bloc 3&nbsp;: usages en éducation (à venir)</li>
       </ul>
     </aside>
@@ -2686,6 +2686,509 @@
       <p class="src">Support p. 72. Textes repris et resserrés.</p>
     </aside>
   </article>
+
+  <!-- ===== Partie 6 · bloc 2 : écrire un bon prompt ===== -->
+  <article class="slide t-navy" id="s-ingredients" data-title="Les ingrédients d'un bon prompt" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Réflexion en groupe</div>
+    <div class="timer slide-timer" data-minutes="10"></div>
+    <div class="pad">
+      <p class="kicker">Écrire un bon prompt</p>
+      <h2 class="title" style="margin-bottom:14px">Les ingrédients d'un bon prompt</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Par groupe</span>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <div class="tagbox consigne">
+            <span class="tag">Question</span>
+            <span class="boxed">Que faut-il mettre dans un prompt pour obtenir un résultat pertinent&nbsp;?</span>
+          </div>
+          <ol class="steps" style="margin-top:14px">
+            <li>Ouvrez le fichier Google Slides de votre groupe.</li>
+            <li>Discutez et notez vos idées d'ingrédients.</li>
+            <li>On analyse vos réponses ensemble.</li>
+          </ol>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">miniurl.be/r-6x5q</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/prompt-ingredients.svg" alt="QR code vers le fichier Google Slides de réflexion"></div>
+          <a class="linkpill qr-link" href="https://miniurl.be/r-6x5q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir le fichier</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Objectif</h3>
+      <p>Faire émerger, avant tout apport, ce que le groupe pense être un bon prompt.</p>
+      <h3>Modalité</h3>
+      <p>Groupes de 3 ou 4, une diapositive Google Slides par groupe (8 min), puis mise en commun (2 min).</p>
+      <h3>À faire émerger</h3>
+      <p>Un rôle, une tâche précise, du contexte et des contraintes (public, niveau, durée), le format attendu. Garder les idées originales du groupe (exemples, ton, longueur…) pour la diapositive «&nbsp;Tips&nbsp;».</p>
+      <p class="src">Support Canva p. 73. Lien d'origine&nbsp;: Google Slides (docs.google.com/presentation/d/1cERG7Q3…), via miniurl.be/r-6x5q.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-analyse-prompt" data-title="Analyse collective d'un prompt" data-active="1">
+    <div class="pad" id="ap-wrap">
+      <div class="row" style="justify-content:space-between;margin-bottom:12px">
+        <h2 class="title" style="color:var(--teal);margin:0">Un prompt à la loupe</h2>
+        <button type="button" class="btn" data-highlight="ap-wrap">Colorier les ingrédients</button>
+      </div>
+      <p style="margin:0 0 16px;font-size:24px"><b>Tous ensemble&nbsp;:</b> quels ingrédients reconnais-tu dans ce prompt&nbsp;?</p>
+      <div class="bubble prompt big-prompt">
+        <p id="ap-prompt"><mark data-k="contraintes">Tu t'adresses à un élève qui prépare une évaluation formative sur un chapitre concernant la photosynthèse dans le cadre du cours de sciences.</mark><br><br><mark data-k="persona">Je suis un enseignant qui donne le cours de sciences en secondaire.</mark><br><br><mark data-k="tache">Afin de vérifier que j'utilise la terminologie correcte lors de l'évaluation, rédige 4 phrases dans lesquelles tu utilises les mots-clés présents dans cette liste&nbsp;: chlorophylle, stomates, glucose, cellules, lumière, chloroplastes, dioxyde de carbone, oxygène, énergie, photosystème.</mark><br><br><mark data-k="format">Présente le contenu généré sous le format suivant&nbsp;: une liste de phrases à trous où les mots-clés ont été retirés, donne ensuite la liste des mots en y ajoutant des distracteurs dans un ordre différent de celui des phrases, et termine en donnant la même liste de phrases où les mots-clés sont écrits en gras qui servira de corrigé.</mark></p>
+      </div>
+      <div class="row" style="gap:12px;margin-top:14px;align-items:center">
+        <button type="button" class="btn sm" data-copy-from="ap-prompt">Copier le prompt</button>
+        <div class="legend pl" style="margin:0">
+          <span style="background:#ffe58a">Rôle (persona)</span><span style="background:#b9f3df">Tâche</span><span style="background:#ffd0c7">Contraintes et contexte</span><span style="background:#cfe0ff">Format</span>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <ul>
+        <li>Lire le prompt, demander au groupe de repérer les ingrédients, puis cliquer sur «&nbsp;Colorier les ingrédients&nbsp;».</li>
+        <li>Faire remarquer que l'ordre importe peu&nbsp;: ce qui compte, c'est que tout y soit.</li>
+        <li>Option&nbsp;: copier le prompt et le tester en direct.</li>
+      </ul>
+      <p class="src">Support Canva p. 74-76 (prompt et code couleur repris). Les couleurs suivent celles de la diapositive «&nbsp;Exemple&nbsp;: générer des exercices&nbsp;».</p>
+      <p class="todo">Le Canva attribuait la première phrase («&nbsp;Tu t'adresses à un élève…&nbsp;») aux contraintes et la deuxième («&nbsp;Je suis un enseignant…&nbsp;») au rôle. J'ai gardé ce découpage&nbsp;: c'est un bon point de discussion, car la deuxième phrase décrit <i>ton</i> rôle et pas celui de l'IA.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-ptcf" data-title="La structure de base d'un prompt">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:22px">La structure de base d'un prompt</h2>
+      <div class="ptcf">
+        <div class="ph-h"></div><div class="ph-h">Ce que c'est</div><div class="ph-h fragment">Exemple</div>
+        <div class="pk k-persona">Persona</div><div class="pv">Le <b>rôle</b> joué par l'IA&nbsp;: identité, discipline, expertise…</div><div class="pv ex fragment">Formateur d'adultes.</div>
+        <div class="pk k-tache">Tâche</div><div class="pv">Ce que l'IA doit <b>faire</b>&nbsp;: objectif, action, question…</div><div class="pv ex fragment">Créer un plan de formation sur l'IA en évaluation.</div>
+        <div class="pk k-contraintes">Contraintes</div><div class="pv">Le <b>cadre</b>&nbsp;: public, durée, niveau, mots-clés, programme…</div><div class="pv ex fragment">2 jours (12 heures), niveau débutant. Parler des biais et de l'art du prompt.</div>
+        <div class="pk k-format">Format</div><div class="pv">La <b>forme</b> de la réponse&nbsp;: tableau, liste, longueur, ton…</div><div class="pv ex fragment">Un tableau&nbsp;: timing, titre de l'activité, détails, matériel à prévoir.</div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (4 min)</h3>
+      <ul>
+        <li>Relier chaque ligne aux idées des groupes (diapositive «&nbsp;Les ingrédients&nbsp;»).</li>
+        <li>Faire apparaître l'exemple ligne par ligne (→), puis demander&nbsp;: que manquerait-il si on retirait une ligne&nbsp;?</li>
+      </ul>
+      <p class="src">Support Canva p. 77-78. Correction&nbsp;: la ligne «&nbsp;Format&nbsp;» du Canva reprenait par erreur la description des contraintes.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-jeu-prompt" data-title="Jeu d'association : persona, tâche, contrainte, format" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>À toi de jouer</div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Jeu d'association</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Seul·e ou en binôme</span>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <div class="tagbox consigne">
+            <span class="tag">Consigne</span>
+            <span class="boxed">Associe chaque persona, tâche, contrainte et format à la bonne place.</span>
+          </div>
+          <div class="row" style="gap:16px;margin-top:20px;flex-wrap:wrap">
+            <a class="btn white" href="https://learningapps.org/watch?v=pebyi39u325" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Jeu du prompt n°1</a>
+            <a class="btn white" href="https://learningapps.org/watch?v=p204kxbpk25" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Jeu du prompt n°2</a>
+          </div>
+          <p class="small" style="margin-top:22px">Ensuite&nbsp;: d'autres exercices pour t'entraîner, à retrouver avec le QR code.</p>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">miniurl.be/r-6x5s</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/prompt-exercices.svg" alt="QR code vers les exercices sur l'art du prompt"></div>
+          <a class="linkpill qr-link" href="https://miniurl.be/r-6x5s" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Les exercices</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Objectif</h3>
+      <p>Reconnaître les quatre ingrédients dans des prompts variés.</p>
+      <h3>Modalité</h3>
+      <p>Jeux LearningApps sur ordinateur ou smartphone. Les plus rapides passent aux exercices (site Canva «&nbsp;L'art du prompt&nbsp;», technopedagogue.my.canva.site).</p>
+      <p class="src">Support Canva p. 79-81 (liens repris des boutons du PDF).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-atelier-prompt" data-title="L'atelier du prompt" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Entraînement</div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">L'atelier du prompt</h2>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <p style="margin:0 0 14px">J'ai créé cet outil avec Claude pour s'entraîner à écrire une bonne requête. Il est encore en test&nbsp;: on l'essaie ensemble.</p>
+          <ol class="steps">
+            <li>Observer une demande vague.</li>
+            <li>Construire un prompt, pas à pas.</li>
+            <li>Améliorer un prompt.</li>
+            <li>Réutiliser et garder un regard critique.</li>
+          </ol>
+          <p class="small" style="margin-top:10px"><em>Une erreur, une idée d'amélioration&nbsp;? Dis-le-moi&nbsp;: on améliore l'outil ensemble.</em></p>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">miniurl.be/r-6x6q</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/atelier-prompt.svg" alt="QR code vers L'atelier du prompt"></div>
+          <a class="linkpill qr-link" href="https://miniurl.be/r-6x6q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir l'atelier</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (10 min)</h3>
+      <ul>
+        <li>Présenter l'outil en 2 minutes, projeté.</li>
+        <li>Chacun parcourt les étapes sur son appareil, puis on partage une amélioration réussie.</li>
+      </ul>
+      <p class="src">Support Canva p. 82. Lien d'origine&nbsp;: artefact Claude, via miniurl.be/r-6x6q.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-techniques" data-title="Trois techniques de prompting">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Trois techniques à connaître</h2>
+      <div class="daytabs" role="tablist" aria-label="Choisir une technique">
+        <button type="button" role="tab" id="tab-zero" aria-controls="panel-zero" aria-selected="true">Zero-shot</button>
+        <button type="button" role="tab" id="tab-few" aria-controls="panel-few">Few-shot</button>
+        <button type="button" role="tab" id="tab-cot" aria-controls="panel-cot">Étape par étape</button>
+      </div>
+      <div class="daypanel tech" role="tabpanel" id="panel-zero" aria-labelledby="tab-zero">
+        <div class="tech-def"><p><b>Une instruction claire, sans exemple.</b></p><span class="pro">Simple et rapide</span><span class="con">Moins précis si la tâche est complexe</span></div>
+        <div class="tech-ex"><p id="t-zero">Explique ce qu'est un trou noir à des élèves de 13 ans, en 5 phrases.</p><button type="button" class="btn sm" data-copy-from="t-zero">Copier</button></div>
+      </div>
+      <div class="daypanel tech" role="tabpanel" id="panel-few" aria-labelledby="tab-few" hidden>
+        <div class="tech-def"><p><b>Des exemples d'abord, puis la demande.</b></p><span class="pro">L'IA comprend le format attendu</span><span class="con">Il faut préparer de bons exemples</span></div>
+        <div class="tech-ex"><p id="t-few">Exemple 1. Texte&nbsp;: «&nbsp;Le caméléon change de couleur pour communiquer, réguler sa température et se camoufler.&nbsp;» Résumé&nbsp;: «&nbsp;Le caméléon change de couleur pour communiquer et survivre.&nbsp;»<br>Exemple 2. Texte&nbsp;: «&nbsp;Le manchot empereur vit en Antarctique et affronte des températures de −50&nbsp;°C en se serrant contre les autres.&nbsp;» Résumé&nbsp;: «&nbsp;Le manchot empereur survit au froid grâce au groupe.&nbsp;»<br>Maintenant, résume ce texte de la même façon&nbsp;: «&nbsp;La pieuvre a neuf cerveaux et peut changer de couleur et de texture pour se cacher.&nbsp;»</p><button type="button" class="btn sm" data-copy-from="t-few">Copier</button></div>
+      </div>
+      <div class="daypanel tech" role="tabpanel" id="panel-cot" aria-labelledby="tab-cot" hidden>
+        <div class="tech-def"><p><b>Demander de raisonner étape par étape</b> (en anglais&nbsp;: <i>chain-of-thought</i>).</p><span class="pro">Utile en logique et en mathématiques</span><span class="con">Réponses plus longues</span></div>
+        <div class="tech-ex"><p id="t-cot">Un train part de Paris à 14&nbsp;h à 100&nbsp;km/h. Un autre part de Lyon à 15&nbsp;h à 150&nbsp;km/h, dans l'autre sens. Paris et Lyon sont à 450&nbsp;km. À quelle heure se croisent-ils&nbsp;? Réfléchis étape par étape.</p><button type="button" class="btn sm" data-copy-from="t-cot">Copier</button></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (8 min)</h3>
+      <ul>
+        <li>Pour chaque onglet&nbsp;: lire la définition, copier l'exemple et le tester en direct dans un assistant.</li>
+        <li>Few-shot&nbsp;: montrer que l'IA imite la longueur et le style des résumés donnés.</li>
+        <li>Étape par étape&nbsp;: réponse attendue 16&nbsp;h&nbsp;24 (à 15&nbsp;h, il reste 350&nbsp;km&nbsp;; ils se rapprochent à 250&nbsp;km/h, soit 1,4&nbsp;h). Les modèles «&nbsp;de raisonnement&nbsp;» le font souvent d'eux-mêmes.</li>
+      </ul>
+      <p class="src">Support Canva p. 83-85. Exemples raccourcis pour être testés en direct (proposition personnelle)&nbsp;; «&nbsp;Explique ce qu'est un trou noir&nbsp;» complété d'un public et d'une longueur.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-comparer-ia" data-title="Formuler un bon prompt et comparer deux IA" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
+    <div class="timer slide-timer" data-minutes="20"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Un prompt, deux IA</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Seul·e, puis en groupe</span>
+      </div>
+      <div class="tagbox consigne" style="margin-bottom:10px">
+        <span class="tag">Objectif</span>
+        <span class="boxed" style="font-size:24px">Voir comment deux IA répondent au même prompt, et affiner sa façon de l'écrire.</span>
+      </div>
+      <ol class="steps cmp-steps">
+        <li><b>Choisis un usage</b> pour ta classe&nbsp;: un quiz, une capsule de théorie, des activités différenciées…</li>
+        <li><b>Écris ton prompt</b> avec les quatre ingrédients.</li>
+        <li><b>Teste-le dans deux IA</b> différentes (ou dans compar:IA).</li>
+        <li><b>Compare en groupe</b>&nbsp;: résultat pertinent&nbsp;? Quelle IA, et pourquoi&nbsp;? Style, structure, richesse&nbsp;? Qu'est-ce qui aurait amélioré le prompt&nbsp;?</li>
+        <li><b>Bonus</b>&nbsp;: change un détail du prompt et observe l'effet.</li>
+      </ol>
+    </div>
+    <aside class="notes">
+      <h3>Modalité</h3>
+      <p>Individuel (12 min), puis groupes de 3 ou 4 pour comparer (8 min). Rappel&nbsp;: zéro donnée personnelle dans les prompts.</p>
+      <h3>Débriefing</h3>
+      <p>Chaque groupe partage une différence marquante entre deux IA et une amélioration de prompt qui a fait la différence.</p>
+      <p class="src">Support Canva p. 86. Ajout&nbsp;: compar:IA (vu au bloc 1) comme moyen simple de comparer deux modèles.</p>
+    </aside>
+  </article>
+
+  <!-- ===== Partie 6 · bloc 2 (suite) : méga prompt Markdown et MarkItDown ===== -->
+  <article class="slide t-paper" id="s-markdown" data-title="Le Markdown, c'est quoi ?">
+    <div class="pad">
+      <p class="kicker" style="color:var(--teal)">Méga prompt</p>
+      <h2 class="title" style="color:var(--teal);margin-bottom:14px">Le Markdown, c'est quoi&nbsp;?</h2>
+      <p class="md-def">Un <b>langage de balisage simple</b> pour structurer un texte (titres, listes, gras, liens…) avec quelques symboles faciles&nbsp;: <code>#</code>, <code>*</code> ou <code>-</code>.</p>
+      <div class="cols" style="grid-template-columns:470px 1fr;gap:40px;align-items:start">
+        <div>
+          <h3 class="md-h3">Pourquoi l'utiliser&nbsp;?</h3>
+          <ul class="md-why">
+            <li class="fragment">Une structure plus claire, <b>pour les humains et pour l'IA</b>.</li>
+            <li class="fragment">L'IA repère mieux les <b>informations clés</b>.</li>
+            <li class="fragment">Un prompt <b>réutilisable</b>&nbsp;: un modèle à adapter.</li>
+          </ul>
+          <a class="btn sm white md-digi" href="https://digipage.app/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Rédiger en Markdown avec Digipage</a>
+        </div>
+        <div>
+          <div class="daytabs" role="tablist" aria-label="Voir le Markdown brut ou mis en forme">
+            <button type="button" role="tab" id="tab-md-brut" aria-controls="panel-md-brut" aria-selected="true">Ce que j'écris</button>
+            <button type="button" role="tab" id="tab-md-rendu" aria-controls="panel-md-rendu">Ce que je vois</button>
+          </div>
+          <div class="daypanel md-panel" role="tabpanel" id="panel-md-brut" aria-labelledby="tab-md-brut">
+<pre class="md-raw"><span class="s"># </span>Sortie au parc
+<span class="s">## </span>Objectif
+Observer <span class="s">**</span>trois<span class="s">**</span> êtres vivants.
+<span class="s">## </span>Matériel
+<span class="s">- </span>une loupe
+<span class="s">- </span>un carnet
+<span class="s">- </span>un crayon <span class="s">_</span>gris<span class="s">_</span></pre>
+          </div>
+          <div class="daypanel md-panel" role="tabpanel" id="panel-md-rendu" aria-labelledby="tab-md-rendu" hidden>
+            <div class="md-render">
+              <h4 class="r1">Sortie au parc</h4>
+              <h5 class="r2">Objectif</h5>
+              <p>Observer <b>trois</b> êtres vivants.</p>
+              <h5 class="r2">Matériel</h5>
+              <ul><li>une loupe</li><li>un carnet</li><li>un crayon <i>gris</i></li></ul>
+            </div>
+          </div>
+          <p class="md-legend"><code>#</code> titre · <code>##</code> sous-titre · <code>-</code> ou <code>*</code> liste · <code>**gras**</code> · <code>_italique_</code> · <code>---</code> séparateur</p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <ul>
+        <li>Lire la définition, puis basculer entre «&nbsp;Ce que j'écris&nbsp;» et «&nbsp;Ce que je vois&nbsp;»&nbsp;: les symboles disparaissent, la structure reste.</li>
+        <li>Faire deviner le rôle de chaque symbole avant de montrer la légende.</li>
+        <li>L'IA lit très bien le Markdown, et la plupart des assistants répondent eux-mêmes en Markdown (d'où les titres et le gras dans leurs réponses).</li>
+      </ul>
+      <p class="src">Support Canva p. 87 (définition, raisons, symboles, Digipage). Exemple «&nbsp;Sortie au parc&nbsp;» et bascule brut / rendu&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-mega-prompt" data-title="Un modèle de méga prompt en Markdown">
+    <div class="pad" id="mp-wrap">
+      <div class="row" style="justify-content:space-between;margin-bottom:12px">
+        <h2 class="title" style="margin:0">Un modèle de méga prompt</h2>
+        <div class="row" style="gap:12px">
+          <button type="button" class="btn white sm" data-highlight="mp-wrap">Retrouver les ingrédients</button>
+          <button type="button" class="btn sm" data-copy-from="mp-tpl">Copier le modèle</button>
+        </div>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 400px;gap:34px;align-items:start">
+<pre class="mega-tpl" id="mp-tpl"># Méga prompt : fiche de laboratoire
+
+<mark data-k="persona">## Rôle
+Tu es un enseignant de sciences expérimenté en 2e secondaire.</mark>
+
+<mark data-k="contraintes">## Contexte
+- Thème : la digestion de l'amidon par l'amylase.
+- Matériel : tubes à essai, eau iodée, empois d'amidon, bain-marie.
+- Classe de 22 élèves, dont 3 en difficulté de lecture.</mark>
+
+<mark data-k="tache">## Tâche
+Rédige une fiche de laboratoire guidée pour mes élèves.</mark>
+
+<mark data-k="contraintes">## Contraintes
+- Phrases courtes, vocabulaire simple.
+- Consignes de sécurité en premier.
+- Une page maximum.</mark>
+
+<mark data-k="format">## Format
+1. Question de recherche
+2. Hypothèse à compléter
+3. Protocole en étapes numérotées
+4. Tableau de résultats
+5. Conclusion à trous</mark>
+
+---
+Si une information te manque, pose-moi tes questions avant de commencer.</pre>
+        <div class="mp-side">
+          <p>Les <b>quatre ingrédients</b> deviennent des <b>sous-titres</b>. Le contexte est rangé en liste, le format est numéroté.</p>
+          <p class="small">La dernière ligne invite l'IA à poser ses questions&nbsp;: un réflexe qui évite bien des réponses à côté de la plaque.</p>
+          <a class="btn white sm" href="https://drive.google.com/file/d/1b1lrrt1GEbf-mqZfTfr7cHdO6D0o3s5F/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Exemple complet «&nbsp;FakeXpert&nbsp;»</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (5 min)</h3>
+      <ul>
+        <li>Cliquer sur «&nbsp;Retrouver les ingrédients&nbsp;»&nbsp;: les couleurs sont celles du prompt «&nbsp;à la loupe&nbsp;». Le Markdown ne change pas le fond, il range.</li>
+        <li>Copier le modèle et le coller dans un assistant pour montrer le résultat.</li>
+        <li>Ouvrir l'exemple FakeXpert pour montrer un méga prompt plus long.</li>
+      </ul>
+      <p class="src">Support Canva p. 88 (exemple FakeXpert, lien Google Drive repris du PDF). Modèle «&nbsp;fiche de laboratoire&nbsp;»&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-atelier-mega" data-title="Construire un méga prompt structuré" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
+    <div class="timer slide-timer" data-minutes="20"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Construire un méga prompt structuré</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Seul·e, puis en groupe</span>
+      </div>
+      <div class="tagbox consigne" style="margin-bottom:12px">
+        <span class="tag">Objectif</span>
+        <span class="boxed" style="font-size:24px">Guider l'IA vers un contenu complexe, réutilisable et adaptable.</span>
+      </div>
+      <ol class="steps cmp-steps big-steps">
+        <li><b>Choisis</b> une tâche pédagogique complexe à confier à une IA.</li>
+        <li><b>Écris</b> ton méga prompt en Markdown&nbsp;: titres, listes, séparateurs <code>---</code>. Pars du modèle si tu veux.</li>
+        <li><b>Colle-le</b> dans l'IA de ton choix et observe la production.</li>
+        <li><b>En groupe</b>&nbsp;: qu'est-ce qui a bien fonctionné&nbsp;? Qu'est-ce que l'IA a mal compris&nbsp;? Le balisage t'a-t-il aidé&nbsp;? Pour quels usages en classe&nbsp;?</li>
+      </ol>
+    </div>
+    <aside class="notes">
+      <h3>Modalité</h3>
+      <p>Individuel (12 min), puis groupes de 3 ou 4 (8 min). Digipage ou n'importe quel éditeur de texte suffit. Rappel&nbsp;: zéro donnée personnelle.</p>
+      <h3>Idées de tâches complexes</h3>
+      <ul>
+        <li>Une séquence de 4 leçons, avec différenciation.</li>
+        <li>Un escape game de classe avec énigmes et solutions.</li>
+        <li>Une grille d'évaluation critériée et ses descripteurs.</li>
+      </ul>
+      <p class="src">Support Canva p. 89 (objectif, étapes 1 à 4, questions a à d). Idées de tâches&nbsp;: proposition personnelle.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-markitdown" data-title="MarkItDown : du document au Markdown">
+    <div class="pad">
+      <p class="kicker" style="color:var(--teal)">Un outil pour la suite</p>
+      <h2 class="title" style="color:var(--teal);margin-bottom:16px">MarkItDown&nbsp;: du document au Markdown</h2>
+      <div class="mid-flow">
+        <div class="mid-box"><span class="mid-k">J'ai</span><b>Un PDF, un Word, un PowerPoint, un Excel, une page web…</b></div>
+        <div class="mid-arrow" aria-hidden="true">→</div>
+        <div class="mid-box tool"><span class="mid-k">MarkItDown</span><b>Convertit en Markdown</b><span class="small">dans le navigateur, gratuit, sans compte</span></div>
+        <div class="mid-arrow" aria-hidden="true">→</div>
+        <div class="mid-box"><span class="mid-k">J'obtiens</span><b>Un texte structuré, prêt à coller dans un méga prompt</b></div>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;margin-top:26px;align-items:start">
+        <div>
+          <h3 class="md-h3">Pourquoi c'est utile</h3>
+          <ul class="md-why">
+            <li class="fragment">Mes <b>documents de cours</b> deviennent du <b>contexte</b> pour l'IA.</li>
+            <li class="fragment">Titres et tableaux <b>gardent leur structure</b>.</li>
+            <li class="fragment">Je vois et je <b>contrôle</b> exactement ce que je donne à l'IA.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="md-h3">Démo en 4 gestes</h3>
+          <ol class="steps mid-steps">
+            <li class="fragment">Ouvrir le site.</li>
+            <li class="fragment">Déposer un fichier.</li>
+            <li class="fragment">Relire le Markdown obtenu.</li>
+            <li class="fragment">Copier ou télécharger le résultat.</li>
+          </ol>
+          <a class="btn mid-btn" href="https://www.markitdown.de/fr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir MarkItDown</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Démo (5 min)</h3>
+      <ul>
+        <li>Préparer un document sans aucune donnée personnelle (une fiche de cours avec un titre, une liste et un tableau).</li>
+        <li>Le convertir en direct et montrer que les titres deviennent des <code>#</code> et le tableau un tableau Markdown.</li>
+        <li>Coller le résultat dans la rubrique «&nbsp;## Contexte&nbsp;» du modèle de méga prompt.</li>
+      </ul>
+      <p class="src">Site consulté le 29 novembre 2026&nbsp;: markitdown.de/fr. Formats, traitement dans le navigateur, gratuité et absence de compte&nbsp;: annonces de l'éditeur, non vérifiées de mon côté.</p>
+      <p class="todo">Choisir le document de démo (fiche de cours, extrait de référentiel…).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-atelier-markitdown" data-title="Mon document, mon méga prompt" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
+    <div class="timer slide-timer" data-minutes="20"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Mon document → mon méga prompt</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>En binôme</span>
+      </div>
+      <div class="tagbox consigne" style="margin-bottom:14px">
+        <span class="tag">Objectif</span>
+        <span class="boxed" style="font-size:24px">Transformer un de mes documents en contexte propre pour un méga prompt.</span>
+      </div>
+      <ol class="steps cmp-steps big-steps">
+        <li><b>Choisis</b> un de tes documents&nbsp;: fiche, énoncé, extrait de référentiel. <b>Aucune donnée personnelle.</b></li>
+        <li><b>Convertis-le</b> avec MarkItDown.</li>
+        <li><b>Vérifie</b> le résultat&nbsp;: titres, listes et tableaux sont-ils corrects&nbsp;? Corrige si besoin.</li>
+        <li><b>Colle-le</b> dans la rubrique «&nbsp;## Contexte&nbsp;» du modèle, puis complète rôle, tâche, contraintes et format.</li>
+        <li><b>Compare</b>&nbsp;: même demande avec le fichier joint tel quel. Quelle réponse est la plus fidèle&nbsp;?</li>
+      </ol>
+    </div>
+    <aside class="notes">
+      <h3>Modalité</h3>
+      <p>Binômes, un seul ordinateur suffit. Ceux qui n'ont pas de document sous la main convertissent une page web ou un extrait de référentiel public.</p>
+      <h3>Débriefing (5 min)</h3>
+      <ul>
+        <li>Qu'est-ce que la conversion a abîmé (tableaux complexes, colonnes, images)&nbsp;?</li>
+        <li>Le Markdown a-t-il donné une meilleure réponse que le fichier joint&nbsp;? Pas toujours&nbsp;: c'est intéressant aussi.</li>
+      </ul>
+      <p class="src">Activité&nbsp;: proposition personnelle, construite à partir du modèle de méga prompt (p. 88-89).</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-markitdown-vigilance" data-title="MarkItDown : points de vigilance">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:22px">Avant de déposer un fichier</h2>
+      <div class="mid-vig">
+        <div class="vc red fragment"><b>Zéro donnée personnelle</b><span>Pas de noms d'élèves, de notes ni de bulletins. Même si l'outil annonce un traitement local.</span></div>
+        <div class="vc fragment"><b>Traitement «&nbsp;dans le navigateur&nbsp;»</b><span>C'est ce qu'annonce l'éditeur, sans stockage ni compte. Je ne peux pas le vérifier&nbsp;: prudence.</span></div>
+        <div class="vc fragment"><b>Documents scannés</b><span>La reconnaissance de texte (OCR) ne gère que l'allemand et l'anglais. Un scan en français sera moins fiable.</span></div>
+        <div class="vc fragment"><b>25&nbsp;Mo par fichier</b><span>Au-delà, découpe ton document.</span></div>
+        <div class="vc fragment"><b>Qui est derrière&nbsp;?</b><span>Un site indépendant basé sur MarkItDown, un outil libre de Microsoft. Aucun lien officiel avec Microsoft.</span></div>
+      </div>
+      <div class="tagbox mid-bonus fragment">
+        <span class="tag">Bonus</span>
+        <span class="boxed" style="font-size:23px">Dans l'autre sens aussi&nbsp;: demande à l'IA une réponse en Markdown, puis convertis-la en Word, PDF ou PowerPoint pour la finaliser.</span>
+      </div>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (4 min)</h3>
+      <p>Faire apparaître les points un par un. Insister sur le premier&nbsp;: la règle «&nbsp;zéro donnée personnelle&nbsp;» vaut pour tous les outils, même gratuits et sans compte.</p>
+      <p class="src">Site consulté le 29 novembre 2026 (markitdown.de/fr)&nbsp;: limite de 25&nbsp;Mo, OCR Tesseract en allemand et en anglais, conversions inverses (PDF, Word, HTML, PowerPoint, Excel, LaTeX), éditeur indépendant. Annonces de l'éditeur, non vérifiées.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-tips" data-title="Tips prompting">
+    <div class="deco-br"><div class="hex navy h1"></div><div class="hex gold h2"></div></div>
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:22px">Quick tips</h2>
+      <div class="takeaways tips" style="max-width:1180px">
+        <div class="takeaway fragment"><span class="k">1</span><span>Donne un maximum de <b>contexte</b>… sans aucune information personnelle.</span></div>
+        <div class="takeaway fragment"><span class="k">2</span><span><b>Dis</b> à l'IA ce qui ne va pas.</span></div>
+        <div class="takeaway fragment"><span class="k">3</span><span><b>Recommence</b> en affinant ton prompt.</span></div>
+        <div class="takeaway fragment"><span class="k">4</span><span>Donne des <b>exemples</b> du résultat attendu.</span></div>
+        <div class="takeaway fragment"><span class="k">5</span><span>Connais les <b>limites</b> de l'outil.</span></div>
+      </div>
+      <p class="boxed fragment" style="margin-top:24px;display:block;width:fit-content;font-size:24px">La qualité de la réponse dépend (entre autres) de la précision du prompt.</p>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (3 min)</h3>
+      <p>Faire apparaître les conseils un par un et les relier à ce que le groupe a vécu pendant l'atelier.</p>
+      <p class="src">Support Canva p. 90.</p>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-retenir-b2" data-title="Ce que l'on retient : écrire un bon prompt">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:22px">Ce que l'on retient</h2>
+      <div class="takeaways" style="max-width:1260px">
+        <div class="takeaway fragment"><span class="k">1</span><span>Un bon prompt réunit <b>rôle, tâche, contraintes et format</b>.</span></div>
+        <div class="takeaway fragment"><span class="k">2</span><span>On <b>itère</b>&nbsp;: la première réponse est un brouillon.</span></div>
+        <div class="takeaway fragment"><span class="k">3</span><span>Zero-shot, few-shot, étape par étape&nbsp;: <b>la technique suit la tâche</b>.</span></div>
+        <div class="takeaway fragment"><span class="k">4</span><span>Le <b>Markdown</b> range le méga prompt et le rend réutilisable.</span></div>
+        <div class="takeaway fragment"><span class="k">5</span><span><b>MarkItDown</b> transforme mes documents en contexte… sans aucune donnée personnelle.</span></div>
+      </div>
+      <p class="boxed fragment" style="margin-top:24px;display:block;width:fit-content;font-size:24px">Quel méga prompt vas-tu garder dans ta boîte à outils&nbsp;?</p>
+    </div>
+    <aside class="notes">
+      <h3>Clôture du bloc 2 (3 min)</h3>
+      <p>Faire apparaître les cinq points, puis un tour rapide&nbsp;: chacun cite le prompt qu'il réutilisera dès la semaine prochaine.</p>
+      <p class="src">Synthèse&nbsp;: proposition personnelle, à partir des p. 73-90 du support Canva et de l'ajout MarkItDown.</p>
+    </aside>
+  </article>
+
+
 </section>
 
 </div>
@@ -2733,7 +3236,7 @@
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 23/11/2026 à 06h43</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 29/11/2026 à 16h14</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -2742,7 +3245,7 @@
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202611230643"></script>
-<script src="js/deck.js?v=202611230643"></script>
+<script src="js/components.js?v=202611291614"></script>
+<script src="js/deck.js?v=202611291614"></script>
 </body>
 </html>
