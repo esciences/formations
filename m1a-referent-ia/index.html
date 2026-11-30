@@ -6,10 +6,10 @@
 <title>M1A - Exploiter le potentiel de l'IA dans son contexte professionnel</title>
 <meta name="description" content="Support interactif du module M1A «&nbsp;Exploiter le potentiel de l'IA dans son contexte professionnel&nbsp;» — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1a-version" content="mise en ligne le 30/11/2026 à 06h51">
-<link rel="stylesheet" href="css/theme.css?v=202611300651">
-<link rel="stylesheet" href="css/deck.css?v=202611300651">
-<link rel="stylesheet" href="css/slides.css?v=202611300651">
+<meta name="m1a-version" content="mise en ligne le 30/11/2026 à 09h03">
+<link rel="stylesheet" href="css/theme.css?v=202611300903">
+<link rel="stylesheet" href="css/deck.css?v=202611300903">
+<link rel="stylesheet" href="css/slides.css?v=202611300903">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -2505,12 +2505,20 @@
     <div class="pad">
       <h2 class="title" style="color:var(--teal);margin-bottom:18px">Exemple&nbsp;: générer des exercices</h2>
       <div class="cols" style="grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start">
+        <div>
         <ul class="bullets">
           <li>L'IA générative crée rapidement des exercices <b>adaptés au niveau</b> des élèves.</li>
           <li>Tu précises le <b>contexte</b>&nbsp;: matière, niveau, type d'exercices.</li>
           <li>Elle fournit énoncés et <b>corrections</b>… à relire&nbsp;!</li>
           <li>Tu gagnes du temps en gardant ta <b>posture critique</b>.</li>
         </ul>
+        <div class="tokbox">
+          <p class="tok-h">Un <b>token</b>&nbsp;?</p>
+          <p class="tok-line" aria-label="Exemple de découpage en tokens : Les planètes tournent"><span>Les</span><span>&nbsp;plan</span><span>ètes</span><span>&nbsp;tourn</span><span>ent</span><span class="tok-next">…&nbsp;?</span></p>
+          <p class="tok-txt">L'IA découpe le texte en petits morceaux&nbsp;: un mot ou un bout de mot. Puis elle <b>prédit le token suivant</b>, un à la fois.</p>
+          <a class="btn sm" href="https://fr.vittascience.com/ia/text" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Voir les tokens en direct</a>
+        </div>
+        </div>
         <div id="ex-wrap">
           <div class="bubble prompt">
             <p id="ex-prompt"><mark data-k="persona">Tu es professeur de sciences en 1<sup>re</sup> secondaire.</mark> <mark data-k="tache">Crée 8 questions à choix multiples sur le système solaire</mark>, <mark data-k="contraintes">adaptées à des élèves de 12 ans. Varie les thèmes (planètes, satellites, astéroïdes, comètes).</mark> <mark data-k="format">Chaque question propose 4 réponses dont une seule correcte. Indique la bonne réponse après chaque question.</mark> <mark data-k="contraintes">Utilise un langage simple et accessible.</mark></p>
@@ -2530,7 +2538,9 @@
       <p>Faire tester le prompt en direct (ou par les participants). Puis cliquer sur «&nbsp;Révéler la structure&nbsp;»&nbsp;: c'est une première rencontre avec la structure persona, tâche, contraintes, format, approfondie dans le bloc 2.</p>
       <h3>À vérifier avec le groupe</h3>
       <p>Les huit questions sont-elles toutes justes&nbsp;? Une seule bonne réponse à chaque fois&nbsp;? (souvent l'occasion de repérer une erreur)</p>
-      <p class="src">Support p. 61. Surlignage de la structure ajouté (proposition personnelle).</p>
+      <h3>Le token (1 min)</h3>
+      <p>Ouvrir l'outil IA texte de Vittascience, taper une phrase et montrer le compteur de tokens et le mode «&nbsp;pas à pas&nbsp;»&nbsp;: l'IA ne «&nbsp;comprend&nbsp;» pas, elle enchaîne le token le plus probable. Le découpage affiché sur la diapositive est un exemple&nbsp;: chaque modèle découpe à sa façon.</p>
+      <p class="src">Support p. 61. Surlignage de la structure ajouté (proposition personnelle). Encadré token et lien Vittascience (fr.vittascience.com/ia/text)&nbsp;: ajout du 30/11, à la demande de Tommy. Fonctionnement de l'outil sans compte&nbsp;: à vérifier dans un navigateur.</p>
     </aside>
   </article>
 
@@ -4478,7 +4488,7 @@ Présente-toi en une phrase et demande à l'élève ce qu'il veut travailler.</p
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 30/11/2026 à 06h51</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 30/11/2026 à 09h03</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -4487,7 +4497,7 @@ Présente-toi en une phrase et demande à l'élève ce qu'il veut travailler.</p
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202611300651"></script>
-<script src="js/deck.js?v=202611300651"></script>
+<script src="js/components.js?v=202611300903"></script>
+<script src="js/deck.js?v=202611300903"></script>
 </body>
 </html>
