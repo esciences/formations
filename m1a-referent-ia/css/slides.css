@@ -935,6 +935,18 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 .digi { overflow-wrap: anywhere; word-break: break-word; overflow-x: hidden; }
 .suno-flow span { font-size: 19px; }
 .mega-tpl.tut.digi { max-height: 690px; font-size: 14.5px; }
+/* Retouches du 30/11 */
+.article-card { display: flex; flex-direction: column; gap: 6px; margin-top: 18px; max-width: 560px; background: #fff7e0; color: var(--ink); border-left: 8px solid var(--gold); border-radius: 12px; padding: 14px 18px; text-decoration: none; box-shadow: 0 4px 0 rgba(0,0,0,.18); }
+.article-card .ak { font: 800 15px var(--font-title); text-transform: uppercase; letter-spacing: .08em; color: var(--teal); }
+.article-card b { font: 800 22px/1.25 var(--font-title); }
+.article-card .am { font-size: 17px; font-weight: 700; color: var(--teal); }
+.article-card:hover { filter: brightness(1.04); }
+.ordres h3 { margin-bottom: 18px; }
+.og { display: grid; grid-template-columns: 1fr; gap: 6px; margin-bottom: 18px; }
+.ogl { font: 800 21px var(--font-title); color: var(--ink); }
+.ogb { display: block; height: 22px; background: #e6eef0; border-radius: 11px; overflow: hidden; }
+.ogb i { display: block; height: 100%; background: var(--gold); min-width: 8px; border-radius: 11px; }
+.ogv { font-size: 20px; color: var(--teal); font-weight: 700; }
 
 /* Version publique : ressources tierces retirées provisoirement */
 .tiers-note { font: 600 16px var(--font-body); opacity: .75; }
