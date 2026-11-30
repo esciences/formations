@@ -947,6 +947,8 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 .ogb { display: block; height: 22px; background: #e6eef0; border-radius: 11px; overflow: hidden; }
 .ogb i { display: block; height: 100%; background: var(--gold); min-width: 8px; border-radius: 11px; }
 .ogv { font-size: 20px; color: var(--teal); font-weight: 700; }
+.og-src { margin: 12px 0 0; font-size: 15px; line-height: 1.35; color: #50636b; }
+.ogl u { text-decoration-thickness: 3px; text-decoration-color: var(--gold); }
 
 /* Version publique : ressources tierces retirées provisoirement */
 .tiers-note { font: 600 16px var(--font-body); opacity: .75; }

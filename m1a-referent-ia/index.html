@@ -6,10 +6,10 @@
 <title>M1A - Exploiter le potentiel de l'IA dans son contexte professionnel</title>
 <meta name="description" content="Support interactif du module M1A «&nbsp;Exploiter le potentiel de l'IA dans son contexte professionnel&nbsp;» — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1a-version" content="mise en ligne le 30/11/2026 à 06h45">
-<link rel="stylesheet" href="css/theme.css?v=202611300645">
-<link rel="stylesheet" href="css/deck.css?v=202611300645">
-<link rel="stylesheet" href="css/slides.css?v=202611300645">
+<meta name="m1a-version" content="mise en ligne le 30/11/2026 à 06h51">
+<link rel="stylesheet" href="css/theme.css?v=202611300651">
+<link rel="stylesheet" href="css/deck.css?v=202611300651">
+<link rel="stylesheet" href="css/slides.css?v=202611300651">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -2378,16 +2378,17 @@
         </div>
         <div class="card ordres">
           <h3>Quelques ordres de grandeur</h3>
-          <div class="og"><span class="ogl">1 requête texte (Gemini, médiane)</span><span class="ogb"><i style="width:1.5%"></i></span><span class="ogv">0,24&nbsp;Wh ≈ 9&nbsp;s de télévision</span></div>
-          <div class="og"><span class="ogl">1 heure de vidéo en streaming</span><span class="ogb"><i style="width:100%"></i></span><span class="ogv">≈ 77&nbsp;Wh, soit environ 300 requêtes texte</span></div>
-          <p class="small" style="margin:14px 0 0">Une image ou une vidéo générée consomme bien plus qu'une requête texte, et les chiffres varient selon les modèles. Le vrai enjeu, c'est l'addition de milliards d'usages.</p>
+          <div class="og"><span class="ogl">1 requête texte à Gemini (médiane)</span><span class="ogb"><i style="width:1.5%"></i></span><span class="ogv">0,24&nbsp;Wh · 0,03&nbsp;g CO₂e ≈ moins de 9&nbsp;s de télévision</span></div>
+          <div class="og"><span class="ogl">1 heure de vidéo <u>regardée</u> en streaming</span><span class="ogb"><i style="width:100%"></i></span><span class="ogv">≈ 77&nbsp;Wh · 36&nbsp;g CO₂, soit environ 300 requêtes texte</span></div>
+          <p class="small" style="margin:12px 0 0">Attention&nbsp;: ces chiffres valent pour du <b>texte</b>. <b>Générer</b> une image ou une vidéo avec l'IA demande nettement plus d'énergie.</p>
+          <p class="og-src">Sources&nbsp;: Google Cloud, août 2025 (chiffre de l'éditeur, non vérifié par un tiers)&nbsp;· AIE, G. Kamiya, déc. 2020 (données 2019, écran, réseaux et centres de données compris).</p>
         </div>
       </div>
     </div>
     <aside class="notes">
       <h3>Intention (2 min)</h3>
       <p>Lever la culpabilité avant les ateliers&nbsp;: on est là pour apprendre, et apprendre demande d'essayer. Exemple parlant&nbsp;: «&nbsp;Hier soir, un épisode sur Netflix ou une vidéo sur YouTube avait aussi un impact.&nbsp;» L'idée n'est pas de minimiser, mais de remettre les choses en proportion et de viser des usages utiles (on y revient avec la sobriété numérique, en partie 6).</p>
-      <p class="src">Sources&nbsp;: Google Cloud, «&nbsp;Measuring the environmental impact of AI inference&nbsp;» (août 2025)&nbsp;: requête texte médiane Gemini = 0,24&nbsp;Wh, soit moins de 9 secondes de télévision (chiffre publié par l'éditeur, texte uniquement). AIE (George Kamiya, 2020), «&nbsp;The carbon footprint of streaming video&nbsp;: fact-checking the headlines&nbsp;»&nbsp;: environ 0,077&nbsp;kWh pour une heure de streaming. Le rapport «&nbsp;300 requêtes&nbsp;» est un calcul personnel (77 ÷ 0,24 ≈ 320), à présenter comme un ordre de grandeur.</p>
+      <p class="src">Sources vérifiées le 30/11/2026&nbsp;: Google Cloud, «&nbsp;How much energy does Google's AI use? We did the math&nbsp;» (A. Vahdat et J. Dean, 21/08/2025)&nbsp;: requête texte médiane dans l'app Gemini (données de mai 2025) = 0,24&nbsp;Wh, 0,03&nbsp;g CO₂e, 0,26&nbsp;ml d'eau, «&nbsp;moins de neuf secondes de télévision&nbsp;»&nbsp;; texte uniquement, non vérifié par un tiers. AIE, George Kamiya, «&nbsp;The carbon footprint of streaming video: fact-checking the headlines&nbsp;» (11/12/2020)&nbsp;: une heure de streaming Netflix en 2019 ≈ 0,077&nbsp;kWh et 36&nbsp;g CO₂ (mix électrique mondial&nbsp;; appareils 72&nbsp;%, réseaux 23&nbsp;%, centres de données 5&nbsp;%). Le rapport «&nbsp;≈ 300 requêtes&nbsp;» est un calcul personnel (77 ÷ 0,24 ≈ 320). Image et vidéo générées&nbsp;: aucune des deux sources ne donne de chiffre&nbsp;; l'étude de Luccioni et al. («&nbsp;Power Hungry Processing&nbsp;», 2023) montre que la génération d'images est la tâche la plus énergivore parmi celles mesurées.</p>
     </aside>
   </article>
 
@@ -4477,7 +4478,7 @@ Présente-toi en une phrase et demande à l'élève ce qu'il veut travailler.</p
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 30/11/2026 à 06h45</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 30/11/2026 à 06h51</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -4486,7 +4487,7 @@ Présente-toi en une phrase et demande à l'élève ce qu'il veut travailler.</p
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202611300645"></script>
-<script src="js/deck.js?v=202611300645"></script>
+<script src="js/components.js?v=202611300651"></script>
+<script src="js/deck.js?v=202611300651"></script>
 </body>
 </html>
