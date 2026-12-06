@@ -6,10 +6,10 @@
 <title>M1B - Soutenir le pilotage de son école grâce à l'IA</title>
 <meta name="description" content="Support interactif du module M1B «&nbsp;Soutenir le pilotage de son école grâce à l'IA&nbsp;» pour les directions du secondaire — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1b-version" content="mise en ligne le 06/12/2026 à 09h58">
-<link rel="stylesheet" href="css/theme.css?v=202612060958">
-<link rel="stylesheet" href="css/deck.css?v=202612060958">
-<link rel="stylesheet" href="css/slides.css?v=202612060958">
+<meta name="m1b-version" content="mise en ligne le 06/12/2026 à 10h10">
+<link rel="stylesheet" href="css/theme.css?v=202612061010">
+<link rel="stylesheet" href="css/deck.css?v=202612061010">
+<link rel="stylesheet" href="css/slides.css?v=202612061010">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -3442,6 +3442,29 @@ Propose une structure de plan individualisé et des aménagements raisonnables, 
       <p class="src">Fichier <code>assets/data/choix-ateliers.csv</code>&nbsp;: 200 élèves fictifs (codes E001 à E200), généré pour ce support&nbsp;; Robotique, Cuisine et Escalade sont volontairement trop demandées. Activité inspirée du défi 7 de Ludo (répartition dans 20 ateliers, prompt en contexte / tâche / format) et du défi «&nbsp;Attribution des ateliers&nbsp;» de JpBolle. Prompts reformulés et découpés en trois étapes (proposition personnelle). Remplace l'atelier «&nbsp;Du référentiel à la grille&nbsp;» du M1A (même durée, même statut optionnel).</p>
     </aside>
   </article>
+  <article class="slide t-navy" id="s-apps-script" data-title="Automatiser Google Sheets avec Gemini" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · À tester</div>
+    <div class="timer slide-timer" data-minutes="15"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:8px">Automatiser Sheets avec Gemini</h2>
+      <p style="margin:0 0 16px;font-size:22px">Une tâche répétitive dans un tableau&nbsp;? Je la décris, l'IA écrit le script, je le teste sur une copie.</p>
+      <div class="suno-flow" style="color:var(--navy)"><span><b>1</b>Importer le CSV des ateliers dans Sheets</span><span><b>2</b>Extensions › Apps Script</span><span><b>3</b>Demander à Gemini (ou coller le script d'un chatbot)</span><span><b>4</b>Exécuter, autoriser, vérifier</span></div>
+      <div class="tech-ex"><p id="as-1">Écris un script Google Apps Script pour la feuille active (colonnes eleve, classe, choix1, choix2, choix3). Crée un onglet par atelier avec les élèves qui l'ont mis en premier choix, triés par classe, et leur nombre en haut. Ajoute un menu «&nbsp;Ateliers&nbsp;» pour relancer le script. Commente le code en français. N'envoie aucun e-mail.</p><button type="button" class="btn sm" data-copy-from="as-1">Copier</button></div>
+      <p class="tagbox consigne" style="margin:16px 0 0"><span class="tag">Vigilance</span><span class="boxed" style="font-size:20px">Je lis ce que le script demande d'autoriser. Toujours sur une copie, avec des données fictives pour tester.</span></p>
+    </div>
+    <aside class="notes">
+      <h3>Déroulé (15 min, option)</h3>
+      <ul>
+        <li>Reprendre le fichier <code>choix-ateliers.csv</code> de l'atelier précédent&nbsp;: Fichier › Importer dans une feuille Google Sheets.</li>
+        <li>Extensions › Apps Script. Si le panneau Gemini est disponible (icône «&nbsp;Ask Gemini&nbsp;» en haut à droite), y coller le prompt. Sinon, le donner à n'importe quel chatbot et coller le code dans l'éditeur.</li>
+        <li>Exécuter&nbsp;: Google demande d'autoriser le script (accès à la feuille). C'est normal, mais on lit ce qui est demandé. En cas d'erreur, «&nbsp;Fix with Gemini&nbsp;» dans le journal d'exécution, ou recoller l'erreur au chatbot.</li>
+        <li>Autres idées pour une direction&nbsp;: compiler les réponses d'un formulaire d'absence, préparer un onglet par classe, signaler les cellules vides avant un conseil de classe.</li>
+      </ul>
+      <h3>Disponibilité (vérifiée le 06/12/2026)</h3>
+      <p>Gemini dans l'éditeur Apps Script est disponible depuis novembre 2026 avec certaines licences seulement&nbsp;: Workspace Business ou Enterprise Standard et Plus, Google AI Pro / Ultra, ou le module Google AI Pro for Education. L'administrateur doit l'activer. Le panneau peut ne pas s'afficher si plusieurs comptes Google sont ouverts dans le navigateur, ou si l'éditeur n'est pas en anglais. Le plan B (chatbot + copier-coller) marche partout.</p>
+      <p class="src">Ajout demandé par Tommy (06/12/2026). Sources&nbsp;: annonce Google Workspace Updates, «&nbsp;Customize and extend Workspace with Apps Script&nbsp;» (novembre 2026)&nbsp;; documentation Google, «&nbsp;Use the Gemini side panel in the Apps Script editor&nbsp;». Prompt et déroulé&nbsp;: proposition personnelle. Remplace «&nbsp;Des prompts un peu particuliers&nbsp;» (même durée, même statut optionnel)&nbsp;; l'idée «&nbsp;pose-moi tes questions avant de répondre&nbsp;» reste dans le prompt 1 de l'atelier ateliers.</p>
+    </aside>
+  </article>
   <article class="slide t-navy" id="s-digistorm" data-title="Organiser : trois prompts à garder">
     <div class="pad">
       <h2 class="title" style="margin-bottom:14px">Organiser&nbsp;: trois prompts à garder</h2>
@@ -3610,30 +3633,6 @@ Propose une structure de plan individualisé et des aménagements raisonnables, 
     </aside>
   </article>
 
-  <article class="slide t-navy" id="s-prompts-particuliers" data-title="Des prompts un peu particuliers" data-active="1">
-    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Option · À tester</div>
-    <div class="timer slide-timer" data-minutes="15"></div>
-    <div class="pad">
-      <h2 class="title" style="margin-bottom:8px">Des prompts un peu particuliers</h2>
-      <p style="margin:0 0 16px;font-size:22px">Pose d'abord ta question «&nbsp;normalement&nbsp;». Puis teste ces prompts sur la même question. <b>Que remarques-tu&nbsp;?</b></p>
-      <div class="dgrid pp">
-        <div class="dcard"><b>Le prompt de la flemme</b><p id="pp-1">Donne-moi le prompt idéal pour [ta demande].</p><button type="button" class="btn sm" data-copy-from="pp-1">Copier</button></div>
-        <div class="dcard"><b>La question qui tue</b><p id="pp-2">Avant de me répondre, pose-moi toutes les questions nécessaires pour produire la réponse la plus adaptée et la plus contextualisée possible.</p><button type="button" class="btn sm" data-copy-from="pp-2">Copier</button></div>
-        <div class="dcard"><b>La règle des 20/80</b><p id="pp-3">Je veux en apprendre plus sur [ton sujet]. Trouve et partage les 20&nbsp;% des apprentissages les plus importants, pour que je puisse comprendre 80&nbsp;% du sujet.</p><button type="button" class="btn sm" data-copy-from="pp-3">Copier</button></div>
-        <div class="dcard"><b>Le persona</b><p id="pp-4">Tu es un parent qui découvre notre projet d'école. Réagis à ce texte avec les questions et les inquiétudes qu'un parent pourrait avoir&nbsp;: [colle ton texte].</p><button type="button" class="btn sm" data-copy-from="pp-4">Copier</button></div>
-        <div class="dcard wide"><b>Le prompt magique</b><p id="pp-5">[Ta question]<br>1) Rédige un plan pour répondre très simplement à cette question. 2) Comment ce plan pourrait-il être meilleur&nbsp;? 3) Applique cette réflexion au plan. 4) Rédige une réponse. 5) Comment pourrais-tu l'améliorer&nbsp;? 6) Rédige la réponse améliorée.</p><button type="button" class="btn sm" data-copy-from="pp-5">Copier</button></div>
-      </div>
-    </div>
-    <aside class="notes">
-      <h3>Déroulé (15 min)</h3>
-      <ul>
-        <li>Chacun choisit une question de son travail de direction et teste au moins deux prompts.</li>
-        <li>Mise en commun&nbsp;: la question qui tue et le prompt magique changent souvent le plus la réponse. Le prompt de la flemme est un bon point de départ… à relire.</li>
-        <li>Persona&nbsp;: tester un texte avant de le diffuser. Autre exemple&nbsp;: «&nbsp;Tu es un enseignant sceptique face à la charte IA&nbsp;: quelles objections soulèves-tu&nbsp;?&nbsp;» (jamais une vraie personne).</li>
-      </ul>
-      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 115-122. Prompt magique&nbsp;: source citée par ce support, Rochane Kerbouche. Prompts légèrement raccourcis. M1B&nbsp;: persona «&nbsp;parent&nbsp;» à la place de Léonard de Vinci (proposition personnelle).</p>
-    </aside>
-  </article>
 
   <article class="slide t-paper" id="s-ressources-prompts" data-title="Banques de prompts">
     <div class="pad">
@@ -3920,29 +3919,31 @@ Propose une structure de plan individualisé et des aménagements raisonnables, 
   </article>
 
 
-  <article class="slide t-paper" id="s-son-musique" data-title="Et le son ? Traductions et chansons">
+  <article class="slide t-paper" id="s-mail-html" data-title="Un mail qui a du style : signature et newsletter">
     <div class="pad">
-      <h2 class="title" style="color:var(--teal);margin-bottom:20px">Et le son&nbsp;?</h2>
+      <h2 class="title" style="color:var(--teal);margin-bottom:20px">Un mail qui a du style</h2>
       <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
         <div class="card">
-          <h3>Un message à écouter (familles)</h3>
-          <p style="margin:0 0 12px;font-size:22px">L'IA traduit un message court, puis une synthèse vocale le lit&nbsp;: utile pour les parents qui lisent peu le français.</p>
-          <div class="tech-ex"><p id="son-1">Traduis ce message en [langue], dans un langage simple, puis adapte-le pour qu'il soit lu à voix haute en 30 secondes&nbsp;: [message, sans aucun nom].</p><button type="button" class="btn sm" data-copy-from="son-1">Copier</button></div>
+          <h3>Ma signature d'école en HTML</h3>
+          <div class="tech-ex"><p id="mail-1">Crée une signature mail en HTML pour [fonction] de l'école [nom]&nbsp;: nom, téléphone, site, logo (URL en ligne&nbsp;: [lien]), couleurs [codes]. Utilise un tableau et du CSS en ligne, 500&nbsp;px de large maximum, un texte alternatif pour le logo. Montre-moi l'aperçu.</p><button type="button" class="btn sm" data-copy-from="mail-1">Copier</button></div>
         </div>
         <div class="card">
-          <h3>Créer une chanson</h3>
-          <p style="margin:0 0 12px;font-size:22px">Des outils comme Suno composent une chanson à partir de paroles et d'un style.</p>
-          <div class="suno-flow"><span><b>1</b>Paroles</span><span><b>2</b>Style musical</span><span><b>3</b>Générer</span><span><b>4</b>Écouter, retravailler, télécharger</span></div>
-          <a class="btn sm" href="https://suno.com/" target="_blank" rel="noopener" style="margin:0 0 14px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir Suno</a>
-          <p class="tagbox consigne" style="margin:0"><span class="tag">Astuce</span><span class="boxed" style="font-size:21px">Pour la fête de l'école ou l'accueil des 1<sup>res</sup>&nbsp;: demande à l'IA les paroles, le prompt pour Suno et le tempo (en bpm).</span></p>
+          <h3>Du code au mail</h3>
+          <div class="suno-flow"><span><b>1</b>Afficher l'aperçu (canvas, fichier .html)</span><span><b>2</b>Copier l'aperçu, pas le code</span><span><b>3</b>Coller dans Gmail ou Outlook › Signature</span><span><b>4</b>M'envoyer un test (ordi et GSM)</span></div>
+          <p class="tagbox consigne" style="margin:0"><span class="tag">Astuce</span><span class="boxed" style="font-size:21px">Même méthode pour une newsletter&nbsp;: un mail HTML d'une seule colonne, collé dans un nouveau message.</span></p>
         </div>
       </div>
     </div>
     <aside class="notes">
       <h3>Démo (5 min, option)</h3>
-      <p>Faire écouter un exemple préparé à l'avance plutôt que générer en direct (temps de génération, compte nécessaire). Message vocal&nbsp;: la lecture à voix haute peut se faire avec Google AI Studio ou la synthèse vocale du téléphone. Faire valider la traduction par un locuteur quand l'enjeu est important.</p>
-      <p class="todo">Capture de l'interface de Suno à fournir (le site n'est pas accessible depuis mon environnement)&nbsp;: elle remplacera le schéma en 4 étapes.</p>
-      <p class="src">D'après le support de Manuela Guisset (avril 2026), p. 112-114 (Google AI Studio, chansons avec Suno). M1B&nbsp;: l'audition de langues devient un message traduit et lu pour les familles (traduction&nbsp;: supports de Ludo et JpBolle). Conditions d'utilisation et âge minimum à vérifier avant tout usage avec des élèves.</p>
+      <p>Montrer une signature préparée à l'avance (la mienne, par exemple), puis générer celle d'une école fictive en direct dans un outil qui affiche un aperçu (canvas de ChatGPT ou Gemini, artefact de Claude). Sinon&nbsp;: enregistrer le code dans un fichier <code>signature.html</code> et l'ouvrir dans le navigateur.</p>
+      <ul>
+        <li>Pourquoi un tableau et du CSS en ligne&nbsp;: les messageries suppriment souvent les feuilles de style, et Outlook affiche les mails avec un moteur proche de Word.</li>
+        <li>Le logo doit être hébergé en ligne (site de l'école)&nbsp;: une image locale disparaît chez le destinataire.</li>
+        <li>Gmail&nbsp;: Paramètres › Voir tous les paramètres › Signature, coller l'aperçu. Outlook&nbsp;: Paramètres › Comptes › Signatures.</li>
+        <li>Accessibilité et sobriété&nbsp;: texte réel plutôt qu'une signature en image, contraste suffisant, pas de pixel de suivi.</li>
+      </ul>
+      <p class="src">Ajout demandé par Tommy (06/12/2026)&nbsp;; prompt et démarche&nbsp;: proposition personnelle (copier-coller de l'aperçu rendu, méthode décrite notamment par Ablebits, «&nbsp;How to add HTML signature to Gmail&nbsp;»). Remplace «&nbsp;Et le son&nbsp;? Traductions et chansons&nbsp;» (même durée, option). Le message traduit pour les familles reste faisable avec le défi «&nbsp;un message, six destinataires&nbsp;».</p>
     </aside>
   </article>
 
@@ -4291,7 +4292,7 @@ Présente-toi en une phrase et demande ce que l'on cherche.</pre>
     </div>
     <aside class="notes">
       <h3>Accompagnement</h3>
-      <p>Circuler, aider à formuler, rappeler les ingrédients et la question qui tue. Ceux qui ont fini aident un voisin ou tentent l'app sans code.</p>
+      <p>Circuler, aider à formuler, rappeler les ingrédients et «&nbsp;pose-moi tes questions avant de répondre&nbsp;». Ceux qui ont fini aident un voisin ou tentent l'app sans code.</p>
       <p>Rappel&nbsp;: aucune donnée personnelle (élèves, familles, personnel) dans les prompts ni dans les documents déposés.</p>
       <p>La production peut servir de preuve pour le badge (à confirmer).</p>
       <p class="src">Support Canva p. 134-135. Liste d'idées&nbsp;: proposition personnelle, reprenant les activités M1B. Collègues&nbsp;: «&nbsp;mise en pratique&nbsp;» de Ben (identifier une action assistée par l'IA, tester, critiquer la réponse)&nbsp;; «&nbsp;défis en vrac&nbsp;» de Ludo.</p>
@@ -4462,7 +4463,7 @@ Présente-toi en une phrase et demande ce que l'on cherche.</pre>
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 06/12/2026 à 09h58</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 06/12/2026 à 10h10</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -4471,7 +4472,7 @@ Présente-toi en une phrase et demande ce que l'on cherche.</pre>
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202612060958"></script>
-<script src="js/deck.js?v=202612060958"></script>
+<script src="js/components.js?v=202612061010"></script>
+<script src="js/deck.js?v=202612061010"></script>
 </body>
 </html>
