@@ -8,6 +8,7 @@ Construit à partir de mon support M1A (même moteur, même charte, même trame 
 
 - **Jour 1** (comprendre l'IA) : trame conservée, situations réécrites pour la direction (tour de table, « Feu vert, prudence ou stop ? », posture de direction, encadrer l'usage de l'IA dans l'équipe, charte d'école).
 - **Jour 2** : exemples de prompts de direction (courrier aux parents, concertation, journée pédagogique, ROI, emploi du temps), bloc « usages » réécrit autour de cinq familles : communiquer, synthétiser, organiser, piloter, accompagner (plans individualisés, conseil de classe, plan de pilotage, circulaires, répartition d'élèves dans des ateliers), automatisation de Google Sheets avec Gemini (Apps Script), affiches, newsletters et signature mail en HTML, assistant de courriers et skill « courrier aux parents ».
+- **Allègement (06/12/2026)** : pas de génération d'images. La partie 7 devient « Des contenus visuels pour l'école » (newsletter, affiche montée dans Canva, présentation, mail HTML). 131 diapositives.
 - Toutes les données sont fictives. Le fichier `assets/data/choix-ateliers.csv` (200 élèves fictifs) sert à l'atelier de répartition.
 
 ## Version en ligne
