@@ -1,0 +1,201 @@
+﻿eleve;classe;choix1;choix2;choix3
+E001;1A;Escalade;Astronomie;Cuisine
+E002;1B;Robotique;Cuisine;Chorale
+E003;1C;Jeux de société;Céramique;Escalade
+E004;1D;Robotique;Basket;Premiers secours
+E005;1E;Bande dessinée;Escalade;Danse
+E006;2A;Jeux de société;Course à pied;Journal de l'école
+E007;2B;Escalade;Premiers secours;Cuisine
+E008;2C;Escalade;Robotique;Danse
+E009;2D;Danse;Basket;Robotique
+E010;2E;Échecs;Escalade;Jeux de société
+E011;1A;Bande dessinée;Vidéo;Basket
+E012;1B;Cuisine;Robotique;Théâtre
+E013;1C;Impro;Théâtre;Escalade
+E014;1D;Escalade;Théâtre;Chorale
+E015;1E;Danse;Robotique;Couture
+E016;2A;Robotique;Impro;Céramique
+E017;2B;Bande dessinée;Cuisine;Vidéo
+E018;2C;Premiers secours;Course à pied;Escalade
+E019;2D;Cuisine;Couture;Danse
+E020;2E;Cuisine;Escalade;Échecs
+E021;1A;Théâtre;Basket;Escalade
+E022;1B;Robotique;Cuisine;Bande dessinée
+E023;1C;Vidéo;Jeux de société;Cuisine
+E024;1D;Escalade;Échecs;Robotique
+E025;1E;Céramique;Vidéo;Basket
+E026;2A;Potager;Basket;Échecs
+E027;2B;Théâtre;Robotique;Cuisine
+E028;2C;Escalade;Basket;Céramique
+E029;2D;Jeux de société;Basket;Cuisine
+E030;2E;Robotique;Théâtre;Astronomie
+E031;1A;Potager;Escalade;Journal de l'école
+E032;1B;Basket;Théâtre;Escalade
+E033;1C;Cuisine;Jeux de société;Impro
+E034;1D;Astronomie;Céramique;Échecs
+E035;1E;Astronomie;Impro;Théâtre
+E036;2A;Course à pied;Robotique;Photo
+E037;2B;Chorale;Escalade;Vidéo
+E038;2C;Danse;Astronomie;Cuisine
+E039;2D;Cuisine;Escalade;Potager
+E040;2E;Vidéo;Jeux de société;Échecs
+E041;1A;Escalade;Journal de l'école;Jeux de société
+E042;1B;Jeux de société;Bande dessinée;Robotique
+E043;1C;Potager;Jeux de société;Vidéo
+E044;1D;Potager;Basket;Jeux de société
+E045;1E;Cuisine;Escalade;Vidéo
+E046;2A;Robotique;Escalade;Bande dessinée
+E047;2B;Cuisine;Astronomie;Théâtre
+E048;2C;Cuisine;Théâtre;Robotique
+E049;2D;Potager;Théâtre;Impro
+E050;2E;Photo;Théâtre;Cuisine
+E051;1A;Photo;Cuisine;Chorale
+E052;1B;Théâtre;Danse;Bande dessinée
+E053;1C;Cuisine;Impro;Vidéo
+E054;1D;Robotique;Photo;Astronomie
+E055;1E;Potager;Chorale;Escalade
+E056;2A;Chorale;Basket;Cuisine
+E057;2B;Photo;Théâtre;Céramique
+E058;2C;Échecs;Astronomie;Robotique
+E059;2D;Robotique;Théâtre;Premiers secours
+E060;2E;Photo;Potager;Robotique
+E061;1A;Premiers secours;Bande dessinée;Course à pied
+E062;1B;Danse;Basket;Potager
+E063;1C;Théâtre;Vidéo;Astronomie
+E064;1D;Premiers secours;Escalade;Théâtre
+E065;1E;Théâtre;Basket;Bande dessinée
+E066;2A;Danse;Photo;Bande dessinée
+E067;2B;Céramique;Théâtre;Basket
+E068;2C;Jeux de société;Vidéo;Basket
+E069;2D;Robotique;Cuisine;Photo
+E070;2E;Escalade;Céramique;Impro
+E071;1A;Chorale;Robotique;Céramique
+E072;1B;Bande dessinée;Théâtre;Impro
+E073;1C;Vidéo;Cuisine;Échecs
+E074;1D;Échecs;Théâtre;Robotique
+E075;1E;Chorale;Danse;Vidéo
+E076;2A;Escalade;Danse;Astronomie
+E077;2B;Escalade;Course à pied;Danse
+E078;2C;Danse;Bande dessinée;Chorale
+E079;2D;Cuisine;Escalade;Vidéo
+E080;2E;Escalade;Cuisine;Théâtre
+E081;1A;Robotique;Cuisine;Vidéo
+E082;1B;Danse;Journal de l'école;Premiers secours
+E083;1C;Bande dessinée;Vidéo;Danse
+E084;1D;Cuisine;Impro;Vidéo
+E085;1E;Premiers secours;Robotique;Escalade
+E086;2A;Premiers secours;Astronomie;Théâtre
+E087;2B;Céramique;Basket;Danse
+E088;2C;Céramique;Vidéo;Premiers secours
+E089;2D;Jeux de société;Premiers secours;Photo
+E090;2E;Vidéo;Journal de l'école;Échecs
+E091;1A;Robotique;Basket;Bande dessinée
+E092;1B;Journal de l'école;Vidéo;Bande dessinée
+E093;1C;Cuisine;Course à pied;Vidéo
+E094;1D;Cuisine;Vidéo;Danse
+E095;1E;Bande dessinée;Premiers secours;Théâtre
+E096;2A;Cuisine;Théâtre;Escalade
+E097;2B;Céramique;Astronomie;Danse
+E098;2C;Robotique;Théâtre;Premiers secours
+E099;2D;Potager;Jeux de société;Photo
+E100;2E;Jeux de société;Basket;Journal de l'école
+E101;1A;Cuisine;Échecs;Basket
+E102;1B;Théâtre;Vidéo;Céramique
+E103;1C;Basket;Danse;Vidéo
+E104;1D;Danse;Robotique;Jeux de société
+E105;1E;Jeux de société;Chorale;Théâtre
+E106;2A;Escalade;Robotique;Basket
+E107;2B;Impro;Basket;Danse
+E108;2C;Théâtre;Potager;Vidéo
+E109;2D;Basket;Théâtre;Robotique
+E110;2E;Couture;Théâtre;Vidéo
+E111;1A;Vidéo;Bande dessinée;Robotique
+E112;1B;Basket;Escalade;Photo
+E113;1C;Robotique;Danse;Premiers secours
+E114;1D;Robotique;Potager;Danse
+E115;1E;Théâtre;Escalade;Basket
+E116;2A;Cuisine;Vidéo;Jeux de société
+E117;2B;Chorale;Couture;Cuisine
+E118;2C;Cuisine;Potager;Impro
+E119;2D;Théâtre;Bande dessinée;Vidéo
+E120;2E;Robotique;Vidéo;Théâtre
+E121;1A;Robotique;Basket;Chorale
+E122;1B;Couture;Théâtre;Céramique
+E123;1C;Échecs;Cuisine;Photo
+E124;1D;Photo;Basket;Danse
+E125;1E;Échecs;Théâtre;Basket
+E126;2A;Vidéo;Échecs;Danse
+E127;2B;Bande dessinée;Robotique;Échecs
+E128;2C;Escalade;Cuisine;Basket
+E129;2D;Astronomie;Photo;Jeux de société
+E130;2E;Course à pied;Théâtre;Chorale
+E131;1A;Jeux de société;Potager;Basket
+E132;1B;Basket;Échecs;Astronomie
+E133;1C;Vidéo;Couture;Cuisine
+E134;1D;Jeux de société;Escalade;Basket
+E135;1E;Vidéo;Basket;Potager
+E136;2A;Chorale;Cuisine;Potager
+E137;2B;Robotique;Basket;Premiers secours
+E138;2C;Basket;Escalade;Robotique
+E139;2D;Vidéo;Basket;Photo
+E140;2E;Robotique;Astronomie;Cuisine
+E141;1A;Robotique;Théâtre;Céramique
+E142;1B;Jeux de société;Photo;Cuisine
+E143;1C;Théâtre;Cuisine;Bande dessinée
+E144;1D;Basket;Robotique;Bande dessinée
+E145;1E;Robotique;Potager;Basket
+E146;2A;Photo;Premiers secours;Jeux de société
+E147;2B;Vidéo;Astronomie;Théâtre
+E148;2C;Basket;Jeux de société;Bande dessinée
+E149;2D;Robotique;Jeux de société;Cuisine
+E150;2E;Robotique;Cuisine;Basket
+E151;1A;Théâtre;Bande dessinée;Premiers secours
+E152;1B;Vidéo;Bande dessinée;Escalade
+E153;1C;Théâtre;Jeux de société;Vidéo
+E154;1D;Théâtre;Vidéo;Robotique
+E155;1E;Bande dessinée;Robotique;Chorale
+E156;2A;Course à pied;Escalade;Cuisine
+E157;2B;Basket;Vidéo;Bande dessinée
+E158;2C;Basket;Impro;Cuisine
+E159;2D;Vidéo;Impro;Robotique
+E160;2E;Jeux de société;Escalade;Danse
+E161;1A;Vidéo;Céramique;Impro
+E162;1B;Escalade;Course à pied;Vidéo
+E163;1C;Vidéo;Céramique;Cuisine
+E164;1D;Escalade;Astronomie;Céramique
+E165;1E;Potager;Cuisine;Vidéo
+E166;2A;Impro;Bande dessinée;Chorale
+E167;2B;Escalade;Premiers secours;Vidéo
+E168;2C;Robotique;Vidéo;Échecs
+E169;2D;Vidéo;Astronomie;Course à pied
+E170;2E;Impro;Vidéo;Basket
+E171;1A;Bande dessinée;Escalade;Échecs
+E172;1B;Vidéo;Jeux de société;Cuisine
+E173;1C;Robotique;Jeux de société;Couture
+E174;1D;Cuisine;Bande dessinée;Course à pied
+E175;1E;Danse;Robotique;Potager
+E176;2A;Robotique;Basket;Danse
+E177;2B;Potager;Théâtre;Cuisine
+E178;2C;Robotique;Théâtre;Astronomie
+E179;2D;Astronomie;Jeux de société;Robotique
+E180;2E;Photo;Basket;Vidéo
+E181;1A;Jeux de société;Astronomie;Potager
+E182;1B;Astronomie;Danse;Cuisine
+E183;1C;Escalade;Jeux de société;Bande dessinée
+E184;1D;Premiers secours;Basket;Escalade
+E185;1E;Photo;Bande dessinée;Potager
+E186;2A;Jeux de société;Escalade;Robotique
+E187;2B;Robotique;Bande dessinée;Escalade
+E188;2C;Cuisine;Premiers secours;Danse
+E189;2D;Escalade;Basket;Robotique
+E190;2E;Jeux de société;Théâtre;Premiers secours
+E191;1A;Escalade;Basket;Potager
+E192;1B;Premiers secours;Escalade;Potager
+E193;1C;Jeux de société;Basket;Robotique
+E194;1D;Astronomie;Théâtre;Premiers secours
+E195;1E;Robotique;Potager;Cuisine
+E196;2A;Cuisine;Impro;Escalade
+E197;2B;Jeux de société;Photo;Journal de l'école
+E198;2C;Journal de l'école;Vidéo;Potager
+E199;2D;Vidéo;Basket;Premiers secours
+E200;2E;Chorale;Astronomie;Bande dessinée
