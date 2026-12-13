@@ -6,11 +6,11 @@
 <title>M1B - Soutenir le pilotage de son école grâce à l'IA</title>
 <meta name="description" content="Support interactif du module M1B «&nbsp;Soutenir le pilotage de son école grâce à l'IA&nbsp;» pour les directions du secondaire — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 20h55">
-<link rel="stylesheet" href="css/theme.css?v=202612132055">
-<link rel="stylesheet" href="css/deck.css?v=202612132055">
-<link rel="stylesheet" href="css/slides.css?v=202612132055">
-<link rel="stylesheet" href="css/jour2.css?v=202612132055">
+<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 21h03">
+<link rel="stylesheet" href="css/theme.css?v=202612132103">
+<link rel="stylesheet" href="css/deck.css?v=202612132103">
+<link rel="stylesheet" href="css/slides.css?v=202612132103">
+<link rel="stylesheet" href="css/jour2.css?v=202612132103">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -1785,27 +1785,46 @@ Ne choisis pas à notre place.</pre>
   <article class="slide t-navy" id="s-nano-banana" data-title="Nouveauté : Nano Banana 3 dans Gemini">
     <div class="active-flag" style="background:var(--gold);color:var(--navy)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Nouveauté</div>
     <div class="pad">
-      <p class="kicker">Gemini · décembre 2026</p>
-      <h2 class="title" style="margin-bottom:22px">Nano Banana&nbsp;3&nbsp;: créer et retoucher en une phrase</h2>
-      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
-        <ul class="nb-list">
-          <li class="fragment"><b>Décrire</b> une image, ou partir d'une photo.</li>
-          <li class="fragment"><b>Retoucher en une phrase</b>&nbsp;: angle, lumière, décor.</li>
-          <li class="fragment"><b>Sélectionner</b> un élément pour le recolorer, <b>gommer</b> ce qui gêne.</li>
-          <li class="fragment"><b>Des styles</b> prêts à l'emploi, ou les siens, appelés avec «&nbsp;@&nbsp;».</li>
-        </ul>
+      <div class="cols" style="grid-template-columns:600px 1fr;gap:44px;align-items:start">
         <div>
-          <div class="tagbox consigne fragment"><span class="tag">À savoir</span><span class="boxed" style="font-size:21px">Dans l'application Gemini, <b>18 ans et plus</b>. Limites selon l'abonnement.</span></div>
-          <div class="tagbox consigne fragment" style="margin-top:16px"><span class="tag">Filigrane</span><span class="boxed" style="font-size:21px">Chaque image porte un filigrane invisible (<b>SynthID</b>). Gemini peut dire si une image vient de ses outils… mais pas des autres.</span></div>
+          <img class="nb3-logo" src="assets/img/nb3-logo.webp" alt="Gemini et Nano Banana 3">
+          <ul class="nb-list" style="margin-top:20px">
+            <li class="fragment"><b>Décrire</b> une image, ou partir d'une photo.</li>
+            <li class="fragment"><b>Retoucher en une phrase</b>&nbsp;: angle, lumière, décor.</li>
+            <li class="fragment"><b>Sélectionner</b> un élément, le recolorer ou le <b>gommer</b>.</li>
+          </ul>
+        </div>
+        <div class="nb3-shots">
+          <figure class="fragment"><img src="assets/img/nb3-outils.webp" alt="Visuel de présentation : une banane entourée de réglages de retouche"><figcaption>Des réglages pour retoucher</figcaption></figure>
+          <figure class="fragment"><img src="assets/img/nb3-selection.webp" alt="Visuel de présentation : une banane détourée par une sélection"><figcaption>Sélectionner un élément</figcaption></figure>
+        </div>
+      </div>
+      <p class="nb3-src">Visuels de présentation de Google.</p>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">2 min</span><span>Montrer où en sont les outils grand public.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je fais apparaître les trois possibilités et les deux visuels.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Retoucher une photo, ça se fait maintenant en une phrase, sans aucune compétence.&nbsp;»</li></ul>
+    </aside>
+  </article>
+  <article class="slide t-navy" id="s-nano-banana-style" data-title="Nano Banana 3 : changer le style d'une photo">
+    <div class="active-flag" style="background:var(--gold);color:var(--navy)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Nouveauté</div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:18px">Une photo + un style = une autre image</h2>
+      <div class="cols" style="grid-template-columns:780px 1fr;gap:40px;align-items:start">
+        <figure class="nb3-ui"><img src="assets/img/nb3-style.webp" alt="Capture de l'application Gemini : « Retouche ajouter une photo avec @90sgirlhood », avec un exemple de style magazine"><figcaption>Capture de l'application Gemini, onglet « Changer le style ».</figcaption></figure>
+        <div>
+          <p class="nb3-big fragment">« Retouche <b>[ma photo]</b> avec <b>@style</b> »</p>
+          <div class="tagbox consigne fragment" style="margin-top:22px"><span class="tag">À savoir</span><span class="boxed" style="font-size:21px">Application Gemini, <b>18 ans et plus</b>. Limites selon l'abonnement.</span></div>
+          <div class="tagbox consigne fragment" style="margin-top:16px"><span class="tag">Filigrane</span><span class="boxed" style="font-size:21px">Filigrane invisible <b>SynthID</b>&nbsp;: Gemini reconnaît ses propres images… pas celles des autres outils.</span></div>
           <a class="linkpill" style="margin-top:18px" href="https://gemini.google/overview/image-generation/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Page de présentation</a>
         </div>
       </div>
     </div>
     <aside class="notes">
-      <div class="nt-key"><span class="nt-time">4 min</span><span>Montrer où en sont les outils grand public.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je fais apparaître les quatre possibilités, puis les deux encadrés.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Retoucher une photo en une phrase, c'est à la portée de n'importe quel élève de 18 ans… et de plus jeunes avec d'autres outils.&nbsp;»</li><li>«&nbsp;Le filigrane aide, mais il ne vaut que pour les images de Google.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Si j'ai deux minutes, je montre la page de présentation.</li></ul>
+      <div class="nt-key"><span class="nt-time">3 min</span><span>Une photo, un style, et c'est fait.</span></div>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;On donne une photo, on choisit un style avec @, et l'image est transformée.&nbsp;»</li><li>«&nbsp;Le filigrane aide, mais il ne vaut que pour les images de Google.&nbsp;»</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Si j'ai deux minutes, je montre la page de présentation en direct.</li></ul>
     </aside>
   </article>
 
@@ -3918,7 +3937,7 @@ Les cours sont suspendus le vendredi 22 janvier…
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 20h55</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 21h03</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -3927,8 +3946,8 @@ Les cours sont suspendus le vendredi 22 janvier…
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202612132055"></script>
-<script src="js/jour2.js?v=202612132055"></script>
-<script src="js/deck.js?v=202612132055"></script>
+<script src="js/components.js?v=202612132103"></script>
+<script src="js/jour2.js?v=202612132103"></script>
+<script src="js/deck.js?v=202612132103"></script>
 </body>
 </html>
