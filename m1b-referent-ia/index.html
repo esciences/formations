@@ -6,11 +6,11 @@
 <title>M1B - Soutenir le pilotage de son école grâce à l'IA</title>
 <meta name="description" content="Support interactif du module M1B «&nbsp;Soutenir le pilotage de son école grâce à l'IA&nbsp;» pour les directions du secondaire — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 21h03">
-<link rel="stylesheet" href="css/theme.css?v=202612132103">
-<link rel="stylesheet" href="css/deck.css?v=202612132103">
-<link rel="stylesheet" href="css/slides.css?v=202612132103">
-<link rel="stylesheet" href="css/jour2.css?v=202612132103">
+<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 21h13">
+<link rel="stylesheet" href="css/theme.css?v=202612132113">
+<link rel="stylesheet" href="css/deck.css?v=202612132113">
+<link rel="stylesheet" href="css/slides.css?v=202612132113">
+<link rel="stylesheet" href="css/jour2.css?v=202612132113">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -2482,62 +2482,34 @@ Si une information manque, pose-moi la question avant de commencer.</pre>
     </aside>
   </article>
 
-  <article class="slide t-paper" id="s-cc-gestes" data-title="Canva Code en six gestes">
-    <div class="pad" style="inset:52px 70px 44px 70px">
-      <div class="row" style="justify-content:space-between;align-items:center;margin-bottom:12px">
-        <h2 class="title" style="color:var(--teal);margin:0">Canva Code en six gestes</h2>
-        <span class="proto-label">Maquette pédagogique · l'interface réelle peut différer</span>
-      </div>
-      <div class="cc-mock-wrap">
-        <div>
-          <div class="cc-steps" role="group" aria-label="Choisir un geste">
-            <button type="button" data-cc-step="1">1 · Accéder</button><button type="button" data-cc-step="2">2 · Décrire</button><button type="button" data-cc-step="3">3 · Lancer</button><button type="button" data-cc-step="4">4 · Voir</button><button type="button" data-cc-step="5">5 · Modifier</button><button type="button" data-cc-step="6">6 · Partager</button>
+  <article class="slide t-paper" id="s-cc-gestes" data-title="Canva Code, pas à pas">
+    <div class="pad" style="inset:48px 70px 40px 70px">
+      <h2 class="title" style="color:var(--teal);margin:0 0 14px">Canva Code, pas à pas</h2>
+      <div class="cc-real">
+        <div class="daytabs cc4" role="tablist" aria-label="Choisir une étape"><button type="button" role="tab" id="tab-cc1" aria-controls="panel-cc1" aria-selected="true">1 · Accéder</button><button type="button" role="tab" id="tab-cc2" aria-controls="panel-cc2">2 · Décrire</button><button type="button" role="tab" id="tab-cc3" aria-controls="panel-cc3">3 · Lancer</button><button type="button" role="tab" id="tab-cc4" aria-controls="panel-cc4">4 · Tester</button></div>
+          <div class="daypanel ccshot" role="tabpanel" id="panel-cc1" aria-labelledby="tab-cc1">
+            <figure><img src="assets/img/cc-1-accueil.webp" alt="Accueil de Canva, tuile Code" loading="lazy"></figure>
+            <p class="cc-say">Sur l'accueil de Canva, je clique sur <b>Code</b>.</p>
           </div>
-          <div class="cc-mock" data-step="1" aria-hidden="true">
-            <div class="top"><i></i><i></i><i></i><span style="margin-left:10px;font-weight:800">Mon espace</span><span class="tbtn"><span>Aperçu</span><span>Partager</span></span></div>
-            <div class="home">
-              <p class="hq">Que veux-tu créer aujourd'hui&nbsp;?</p>
-              <div class="types"><span>Présentation</span><span>Document</span><span class="code">Code</span><span>Site web</span><span>Canva AI</span></div>
-              <div class="ask">Décris l'app que tu veux créer…</div>
-            </div>
-            <div class="editor">
-              <div class="chat">
-                <div class="b u"># Contexte… # Fonctionnalités principales… (ton prompt en Markdown)</div>
-                <div class="b">Voici une première version&nbsp;: un simulateur de journée pédagogique.</div>
-                <div class="b u">Conserve tout. Ajoute un message si la capacité est dépassée.</div>
-                <div class="inp">Demande une modification…</div>
-              </div>
-              <div class="view">
-                <div class="app"><h4>Journée pédagogique</h4><div class="row2"><span>Participants&nbsp;: 80</span><span>Ateliers&nbsp;: 4</span></div><div class="row2"><span>Capacité&nbsp;: 18</span><span>Rotation&nbsp;: 45 min</span></div><span class="go">Calculer</span><p style="margin:8px 0 0">4 groupes de 20 · fin à 12:30</p></div>
-                <p class="vers">Version 2 · Version 1</p>
-              </div>
-            </div>
-            <div class="spot"></div>
+          <div class="daypanel ccshot" role="tabpanel" id="panel-cc2" aria-labelledby="tab-cc2" hidden>
+            <figure><img src="assets/img/cc-2-editeur.webp" alt="Éditeur Canva Code vide" loading="lazy"></figure>
+            <p class="cc-say">Je colle mon prompt dans <b>«&nbsp;Décrivez votre idée&nbsp;»</b>. <b>Aperçu</b>, <b>Publier</b> et <b>Partager</b> sont en haut.</p>
           </div>
-        </div>
-        <div>
-          <div class="cc-cap"></div>
-          <div hidden>
-            <div data-cc-text="1"><b>Accéder.</b> Sur la page d'accueil de Canva, choisir <b>Code</b>. Autre chemin&nbsp;: <b>Canva AI</b>, puis l'option «&nbsp;Code&nbsp;» sous le champ de demande.</div>
-            <div data-cc-text="2"><b>Décrire.</b> Coller le prompt préparé dans le champ de demande. Plus il est structuré, plus la première version est proche du besoin.</div>
-            <div data-cc-text="3"><b>Lancer.</b> Entrée&nbsp;: l'IA écrit le code de l'app. Cela prend quelques dizaines de secondes.</div>
-            <div data-cc-text="4"><b>Voir et tester.</b> L'app s'affiche à côté de la conversation. On clique, on saisit des valeurs, on vérifie. Le bouton <b>Aperçu</b> l'ouvre en grand.</div>
-            <div data-cc-text="5"><b>Modifier.</b> Une nouvelle demande dans la conversation crée une nouvelle <b>version</b>. Les versions précédentes restent accessibles.</div>
-            <div data-cc-text="6"><b>Partager.</b> Avec le bouton <b>Partager</b> (lien, collaboration), ou en <b>publiant en site</b> (domaine gratuit de Canva). L'app peut aussi être insérée dans une présentation.</div>
+          <div class="daypanel ccshot" role="tabpanel" id="panel-cc3" aria-labelledby="tab-cc3" hidden>
+            <figure><img src="assets/img/cc-3-prompt.webp" alt="Prompt en Markdown envoyé, Canva prépare l'app" loading="lazy"></figure>
+            <p class="cc-say">J'envoie. Canva écrit l'app&nbsp;: quelques dizaines de secondes.</p>
           </div>
-          <ul class="cc-limits">
-            <li>Accès annoncé pour tous les forfaits, gratuit et Éducation compris.</li>
-            <li>Compte dans l'utilisation de Canva AI (quota).</li>
-            <li>Interactif dans Canva ou sur le site publié, pas en PDF ni en image.</li>
-            <li>Pas de base de données ni de données personnelles.</li>
-          </ul>
-        </div>
+          <div class="daypanel ccshot" role="tabpanel" id="panel-cc4" aria-labelledby="tab-cc4" hidden>
+            <figure><img src="assets/img/cc-4-version1.webp" alt="Version 1 de l'app générée" loading="lazy"></figure>
+            <p class="cc-say"><b>Version 1</b>&nbsp;: je teste. Une nouvelle demande, une nouvelle version.</p>
+          </div>
+        <p class="cc-src">Captures de l'interface Canva, décembre 2026.</p>
       </div>
     </div>
     <aside class="notes">
-      <div class="nt-key"><span class="nt-time">3 min</span><span>Le chemin dans Canva Code.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je clique les six gestes un par un.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;C'est une maquette&nbsp;: l'écran réel peut être un peu différent.&nbsp;»</li></ul>
+      <div class="nt-key"><span class="nt-time">3 min</span><span>Le vrai chemin dans Canva Code.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je clique les quatre onglets. Si le wifi suit, je le fais en direct.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Ce sont mes captures&nbsp;: c'est l'écran que vous aurez.&nbsp;»</li><li>«&nbsp;On ne code rien&nbsp;: on décrit, Canva écrit l'app.&nbsp;»</li></ul>
       <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Code utilise le quota IA de Canva. Sur certains comptes école, il peut être bloqué&nbsp;: je vérifie avant.</li></ul>
     </aside>
   </article>
@@ -3937,7 +3909,7 @@ Les cours sont suspendus le vendredi 22 janvier…
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 21h03</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 21h13</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -3946,8 +3918,8 @@ Les cours sont suspendus le vendredi 22 janvier…
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202612132103"></script>
-<script src="js/jour2.js?v=202612132103"></script>
-<script src="js/deck.js?v=202612132103"></script>
+<script src="js/components.js?v=202612132113"></script>
+<script src="js/jour2.js?v=202612132113"></script>
+<script src="js/deck.js?v=202612132113"></script>
 </body>
 </html>
