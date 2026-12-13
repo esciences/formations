@@ -160,3 +160,14 @@ body.presenter #viewport { position: static; display: block; }
   .slide { display: block !important; position: relative; height: 900px; page-break-after: always; break-after: page; animation: none; }
   .fragment { opacity: 1 !important; visibility: visible !important; transform: none !important; }
 }
+
+/* Notes formateur « coup d'œil » (13/12/2026) */
+.notes-body .nt-key { display: flex; gap: 10px; align-items: baseline; background: #eef6f5; border-left: 5px solid var(--teal); padding: 8px 12px; border-radius: 6px; font-weight: 700; line-height: 1.35; }
+.notes-body .nt-time { flex: none; background: var(--navy); color: #fff; border-radius: 999px; padding: 1px 10px; font-size: .82em; white-space: nowrap; }
+.notes-body h3.nt-warn { color: #b5462f; }
+.notes-body h3.nt-plan { color: #8a6d00; }
+.notes-body ol.nt-do { padding-left: 22px; }
+.notes-body ul.nt-warn li::marker { color: #b5462f; }
+.notes-body details.nt-more { margin-top: 16px; border-top: 1px dashed #b9c7c7; padding-top: 8px; font-size: .9em; color: #445; }
+.notes-body details.nt-more > summary { cursor: pointer; font-weight: 800; color: var(--teal); }
+.notes-body .nt-more h4 { font: 800 13px var(--font-title); color: #567; margin: 12px 0 4px; text-transform: uppercase; letter-spacing: .04em; }
