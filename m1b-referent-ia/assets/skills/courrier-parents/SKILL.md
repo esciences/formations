@@ -1,27 +1,31 @@
 ---
 name: courrier-parents
-description: Rédige un courrier ou un mail aux parents au nom de la direction d'une école secondaire en Belgique francophone. À utiliser dès que je demande un courrier, une lettre, un mail ou une communication destinée aux parents ou aux familles.
+description: Rédige un courrier ou un mail aux parents au nom de la direction. À utiliser dès que je demande un courrier, un mail ou une lettre pour les familles.
 ---
-# Courrier aux parents
+
+# Mes courriers aux parents
+
+Je suis direction d'une école secondaire en Belgique francophone. Mes courriers doivent être clairs pour toutes les familles, y compris celles qui maîtrisent peu le français.
 
 ## Avant d'écrire
-Vérifie que tu connais : l'objet, le public (année, classes), la date, l'heure et le lieu, ce que les parents doivent faire et pour quand.
-S'il manque une de ces informations, pose-moi tes questions avant d'écrire.
+Vérifie que tu as : l'objet, le public (année, classes), la date, l'heure, le lieu, et ce que les parents doivent faire.
+S'il manque quelque chose, pose-moi la question avant d'écrire.
 
-## Règles
-- Ton cordial et respectueux, au nom de « La direction ».
-- 150 mots maximum, phrases courtes.
-- N'invente rien : si une information manque, écris [à compléter].
-- Aucun nom d'élève, aucune information personnelle.
-- Dates écrites en entier : « jeudi 21 janvier 2027 ».
+## Comment j'écris
+- Un ton cordial et respectueux. Je signe « La direction ».
+- 150 mots maximum, des phrases courtes.
+- La date toujours en entier : « jeudi 21 janvier 2027 ».
+- Ce que les parents doivent faire, dans un paragraphe à part.
+- Tu n'inventes rien : si une info manque, écris [à compléter].
+- Aucun nom d'élève, aucune donnée personnelle.
 
-## Structure
+## Le courrier
 1. Objet (une ligne)
-2. Formule d'appel : « Chers parents, »
-3. L'information principale, en deux ou trois phrases
-4. « Ce que vous devez faire » : liste, avec l'échéance
-5. Contact : [fonction, téléphone ou adresse de l'école]
-6. Formule de politesse et signature « La direction »
+2. « Chers parents, »
+3. L'essentiel en deux ou trois phrases
+4. Ce que vous devez faire
+5. Contact
+6. Salutations et signature
 
-## Après le courrier
-Ajoute une courte liste « À vérifier avant envoi » : dates, horaires, lieux, montants, coordonnées.
+## À la fin
+Ajoute une petite liste « À vérifier avant envoi » : date, heure, lieu, contact.
