@@ -6,11 +6,11 @@
 <title>M1B - Soutenir le pilotage de son école grâce à l'IA</title>
 <meta name="description" content="Support interactif du module M1B «&nbsp;Soutenir le pilotage de son école grâce à l'IA&nbsp;» pour les directions du secondaire — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 21h42">
-<link rel="stylesheet" href="css/theme.css?v=202612132142">
-<link rel="stylesheet" href="css/deck.css?v=202612132142">
-<link rel="stylesheet" href="css/slides.css?v=202612132142">
-<link rel="stylesheet" href="css/jour2.css?v=202612132142">
+<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 22h00">
+<link rel="stylesheet" href="css/theme.css?v=202612132200">
+<link rel="stylesheet" href="css/deck.css?v=202612132200">
+<link rel="stylesheet" href="css/slides.css?v=202612132200">
+<link rel="stylesheet" href="css/jour2.css?v=202612132200">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -2490,18 +2490,19 @@ Tu aides un groupe de directions d'écoles secondaires (Belgique francophone) à
 2. Signale ce qui se contredit ou ce qui manque, sous forme de questions.
 3. Tu n'inventes aucune règle ni aucune référence légale.
 
-# Format (à coller sur le Digiwall)
-- Un titre court
-- « Déjà en place » : 3 à 5 puces
-- « À mettre en place » : 3 à 5 puces
-- « Questions ouvertes » : 2 ou 3 puces
-Texte simple, sans tableau, 150 mots maximum.</pre>
+# Format de sortie
+Crée un document mis en forme, prêt à déposer sur le Digiwall : un fichier PDF, Word ou Google Docs.
+- Une page maximum
+- Un titre, puis trois parties avec intertitres :
+  « Déjà en place », « À mettre en place », « Questions ouvertes »
+- Des puces courtes, une mise en page sobre et lisible</pre>
         <div>
           <ol class="steps" style="font-size:20px;margin:0 0 14px">
             <li>Remplacez les [crochets] par vos notes.</li>
             <li>Collez dans votre IA.</li>
             <li>Relisez, ajustez.</li>
-            <li>Déposez sur le Digiwall.</li>
+            <li>Téléchargez le PDF ou le Docs.</li>
+            <li>Déposez-le sur le Digiwall.</li>
           </ol>
           <div class="qr-card sm">
             <span class="qr-label">Digiwall M1B</span>
@@ -2513,9 +2514,9 @@ Texte simple, sans tableau, 150 mots maximum.</pre>
     </div>
     <aside class="notes">
       <div class="nt-key"><span class="nt-time">10 min</span><span>L'IA met leurs notes au propre.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Ils collent leurs notes dans les [crochets], puis le prompt dans leur IA.</li><li>Ils relisent, ajustent, puis déposent sur le Digiwall.</li></ul>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Ils collent leurs notes dans les [crochets], puis le prompt dans leur IA.</li><li>Ils relisent, téléchargent le PDF ou le Docs, puis le déposent sur le Digiwall.</li></ul>
       <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Elle range vos idées, elle n'en ajoute pas.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Rien de confidentiel ni de nominatif sur le Digiwall.</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Gemini&nbsp;: Partager et exporter › Exporter vers Docs. ChatGPT et Claude créent le fichier directement.</li><li>Rien de confidentiel ni de nominatif sur le Digiwall.</li></ul>
     </aside>
   </article>
 
@@ -2555,12 +2556,12 @@ Texte simple, sans tableau, 150 mots maximum.</pre>
     <div class="pad">
       <h2 class="title" style="color:var(--teal);margin-bottom:6px">Du prompt à l'agent</h2>
       <p style="margin:0 0 10px;font-size:22px">Une même tâche, le courrier aux parents, à cinq niveaux.</p>
-      <div class="stair">
-        <div class="st fragment"><span class="lv">Niveau 1</span><b>Prompt ponctuel</b><span class="ex">«&nbsp;Rédige un courrier pour la réunion de parents.&nbsp;»</span><span class="me">Je réécris tout, à chaque fois.</span></div>
-        <div class="st fragment"><span class="lv">Niveau 2</span><b>Prompt réutilisable</b><span class="ex">Mon modèle, avec des [crochets] à compléter.</span><button type="button" class="btn sm" data-copy-from="tpl-courrier" style="align-self:flex-start;margin:4px 0">Copier le modèle</button><span class="me">Je copie, je complète.</span></div>
-        <div class="st fragment"><span class="lv">Niveau 3</span><b>Assistant personnalisé</b><span class="ex">Un espace avec ses consignes&nbsp;: projet Claude, agent Copilot… Les Gems et les GPT sont en train de disparaître au profit des skills.</span><span class="me">J'ouvre l'assistant.</span></div>
-        <div class="st skill fragment"><span class="lv">Niveau 4</span><b>Skill</b><span class="ex call">/courrier-parents</span><span class="ex">Mes consignes, disponibles dans n'importe quelle conversation.</span><span class="me">Je l'appelle, ou l'IA l'utilise seule.</span></div>
-        <div class="st fragment"><span class="lv">Niveau 5</span><b>Agent</b><span class="ex"><b>Dots</b> (ChatGPT), <b>Muse</b> (Meta)&nbsp;: ils suivent mes mails et mon agenda, et proposent d'agir avant que je demande.</span><span class="me">Il agit seul, avec mon accord.</span></div>
+      <div class="stair big">
+        <div class="st fragment"><span class="lv">Niveau 1</span><b>Prompt ponctuel</b><span class="ex">«&nbsp;Rédige un courrier pour la réunion de parents.&nbsp;»</span><span class="me">Je réécris tout à chaque fois.</span></div>
+        <div class="st fragment"><span class="lv">Niveau 2</span><b>Prompt réutilisable</b><span class="ex">Mon modèle avec des [crochets].</span><button type="button" class="btn sm" data-copy-from="tpl-courrier">Copier le modèle</button><span class="me">Je copie, je complète.</span></div>
+        <div class="st fragment"><span class="lv">Niveau 3</span><b>Assistant perso</b><span class="ex">Projet Claude, agent Copilot…</span><span class="note">Gems et GPT&nbsp;: remplacés peu à peu par les skills.</span><span class="me">J'ouvre l'assistant.</span></div>
+        <div class="st skill fragment"><span class="lv">Niveau 4</span><b>Skill</b><span class="ex call">/courrier-parents</span><span class="note">Mes consignes, dans n'importe quelle conversation.</span><span class="me">Je l'appelle, ou l'IA la prend seule.</span></div>
+        <div class="st fragment"><span class="lv">Niveau 5</span><b>Agent</b><span class="ex">Dots (ChatGPT), Muse (Meta)</span><span class="note">Il lit mes mails et mon agenda, et propose d'agir.</span><span class="me">Il agit, avec mon accord.</span></div>
       </div>
 <pre id="tpl-courrier" hidden># Rôle
 Tu es la direction d'une école secondaire en Belgique francophone.
@@ -2587,15 +2588,15 @@ Si une information manque, écris [à compléter].</pre>
       <h2 class="title" style="color:var(--teal);margin-bottom:14px">Les skills, où et avec quel compte&nbsp;?</h2>
       <div class="plat p4">
         <div class="h"></div><div class="h">Gemini</div><div class="h">ChatGPT</div><div class="h">Claude</div><div class="h">Copilot</div>
-        <div class="k">Compte</div><div>Compte Google <b>personnel</b>, 18 ans et plus.</div><div>Comptes <b>Business, Enterprise, Edu</b>. Pas en gratuit ni en Plus.</div><div><b>Tous</b>, gratuit compris.</div><div>Licence <b>Microsoft 365 Copilot</b>. Pas dans Copilot Chat de base.</div>
-        <div class="k">Créer</div><div>Paramètres › Skills › Créer.</div><div>En le demandant dans le chat, ou en important un fichier.</div><div>Personnaliser › Skills › importer un ZIP.</div><div>Agents › Ajouter › Importer un skill.</div>
+        <div class="k">Compte</div><div>Compte Google <b>personnel</b>, 18 ans et plus.</div><div>Comptes <b>Business, Enterprise, Edu</b>. Plus et Pro&nbsp;: en cours d'arrivée, parfois seulement dans l'espace Work.</div><div><b>Tous</b>, gratuit compris (exécution de code activée).</div><div>Licence <b>Microsoft 365 Copilot</b>. Pas dans Copilot Chat de base.</div>
+        <div class="k">Créer</div><div>Paramètres › Skills › Créer.</div><div>Plugins › Skills, ou en le demandant dans le chat.</div><div>Personnaliser › Skills › importer un ZIP.</div><div>Agents › Ajouter › Importer un skill.</div>
         <div class="k">Utiliser</div><div>«&nbsp;/&nbsp;» puis le nom.</div><div>Automatique.</div><div>Automatique, ou en la nommant.</div><div>En la choisissant, ou automatique.</div>
       </div>
       <div class="tagbox consigne fragment" style="margin-top:16px"><span class="tag">Partout pareil</span><span class="boxed" style="font-size:21px">Un fichier <b>SKILL.md</b>&nbsp;: un nom, une description, des instructions.</span></div>
     </div>
     <aside class="notes">
       <div class="nt-key"><span class="nt-time">2 min</span><span>Où trouver les skills, et avec quel compte.</span></div>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Le plus simple pour tester&nbsp;: Claude, même en gratuit, ou Gemini avec un compte perso.&nbsp;»</li><li>«&nbsp;Avec un compte d'école ChatGPT ou Copilot, ça dépend de la licence.&nbsp;»</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Le plus simple pour tester&nbsp;: Claude, même en gratuit, ou Gemini avec un compte perso.&nbsp;»</li><li>«&nbsp;Avec ChatGPT ou Copilot, ça dépend de la licence. En Plus, regardez dans Plugins › Skills.&nbsp;»</li></ul>
       <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Je vérifie la veille si Gemini utilise «&nbsp;/&nbsp;» ou «&nbsp;@&nbsp;».</li></ul>
     </aside>
   </article>
@@ -3131,7 +3132,7 @@ Si une information manque, pose-moi la question avant de commencer.</pre>
     <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Projet</div>
     <div class="pad">
       <h2 class="title" style="margin-bottom:8px">La mission en sept étapes</h2>
-      <p style="margin:0 0 16px;font-size:22px">Par groupes de 2 à 4. À 15 h 45&nbsp;: <b>un prototype qui fonctionne</b> et <b>un prompt documenté</b>, pour continuer à l'école.</p>
+      <p style="margin:0 0 16px;font-size:22px">Par groupes de 2 à 4. À la fin&nbsp;: <b>un prototype qui fonctionne</b> et <b>un prompt documenté</b>, pour continuer à l'école.</p>
       <div class="m7">
         <div class="s"><span class="n">1</span><b>Problème</b><span class="t">8 min</span><span>Une difficulté réelle de l'école.</span><span class="p">Une phrase</span></div>
         <div class="s"><span class="n">2</span><b>Solution</b><span class="t">10 min</span><span>Public, fonctions, données exclues.</span><span class="p">Mini cahier des charges + croquis</span></div>
@@ -3141,8 +3142,7 @@ Si une information manque, pose-moi la question avant de commencer.</pre>
         <div class="s"><span class="n">6</span><b>Partager</b><span class="t">5 min</span><span>Sur le Digiwall, droits vérifiés.</span><span class="p">Une publication</span></div>
         <div class="s"><span class="n">7</span><b>Présenter</b><span class="t">13 min</span><span>Galerie et regards croisés.</span><span class="p">Des retours</span></div>
       </div>
-      <div class="m7-time" aria-hidden="true"><i style="flex:8;background:#25bdb0"></i><i style="flex:10;background:#6afec4"></i><i style="flex:17;background:#edbf43"></i><i style="flex:10;background:#556"></i><i style="flex:15;background:#c9b8f2"></i><i style="flex:15;background:#ffd641"></i><i style="flex:5;background:#25bdb0"></i><i style="flex:13;background:#6afec4"></i></div>
-      <p class="small" style="margin:0">14:12 → 15:45 · la bande grise est la pause (14:47-14:57).</p>
+      
       <div class="tagbox consigne" style="margin-top:16px"><span class="tag">La règle d'or</span><span class="boxed" style="font-size:22px">Trois fonctionnalités pour la version 1. Aucune donnée personnelle, jamais.</span></div>
     </div>
     <aside class="notes">
@@ -3873,7 +3873,7 @@ Propose une structure de plan individualisé et des aménagements raisonnables, 
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 21h42</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 22h00</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -3882,8 +3882,8 @@ Propose une structure de plan individualisé et des aménagements raisonnables, 
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202612132142"></script>
-<script src="js/jour2.js?v=202612132142"></script>
-<script src="js/deck.js?v=202612132142"></script>
+<script src="js/components.js?v=202612132200"></script>
+<script src="js/jour2.js?v=202612132200"></script>
+<script src="js/deck.js?v=202612132200"></script>
 </body>
 </html>
