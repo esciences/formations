@@ -6,11 +6,11 @@
 <title>M1B - Soutenir le pilotage de son école grâce à l'IA</title>
 <meta name="description" content="Support interactif du module M1B «&nbsp;Soutenir le pilotage de son école grâce à l'IA&nbsp;» pour les directions du secondaire — parcours Référent·e IA (Technofutur TIC / eduLAB).">
 <meta name="author" content="Tommy Berben">
-<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 21h13">
-<link rel="stylesheet" href="css/theme.css?v=202612132113">
-<link rel="stylesheet" href="css/deck.css?v=202612132113">
-<link rel="stylesheet" href="css/slides.css?v=202612132113">
-<link rel="stylesheet" href="css/jour2.css?v=202612132113">
+<meta name="m1b-version" content="mise en ligne le 13/12/2026 à 21h42">
+<link rel="stylesheet" href="css/theme.css?v=202612132142">
+<link rel="stylesheet" href="css/deck.css?v=202612132142">
+<link rel="stylesheet" href="css/slides.css?v=202612132142">
+<link rel="stylesheet" href="css/jour2.css?v=202612132142">
 <script>
   /* Plan complet de la formation : les parties « upcoming » apparaissent grisées dans le sommaire.
      Pour ajouter une partie : écrire sa <section class="part"> plus bas, puis passer son statut à "built". */
@@ -22,7 +22,7 @@
     { num: "4", label: "Les coulisses de l'IA", status: "built" },
     { num: "5", label: "Réfléchir avant d'utiliser", status: "built" },
     { num: "J2", label: "Ouverture du jour 2", status: "built" },
-    { num: "6", label: "Rappel et usages de direction", status: "built" },
+    { num: "6", label: "L'art du prompt et usages de direction", status: "built" },
     { num: "7", label: "Images générées : comprendre et réagir", status: "built" },
     { num: "8", label: "Un cadre IA pour mon école", status: "built" },
     { num: "9", label: "Skills : des instructions réutilisables", status: "built" },
@@ -239,7 +239,7 @@
       <div class="daypanel" role="tabpanel" id="panel-j2" aria-labelledby="tab-j2" hidden>
         <ol class="timeline prog">
           <li><span class="dot">J2</span><span class="what"><b>Reprise</b><span>Retour sur le jour 1, programme du jour</span></span><span class="dur">10 min</span></li>
-          <li><span class="dot">6</span><span class="what"><b>Rappel et usages de direction</b><span>Prompt et Markdown en bref, deux usages à tester, une circulaire</span></span><span class="dur">40 min</span></li>
+          <li><span class="dot">6</span><span class="what"><b>L'art du prompt et usages de direction</b><span>Ingrédients, comparer deux IA, Markdown, méga prompt, carnet de prompts, usages de direction</span></span><span class="dur">1 h 30-1 h 45</span></li>
           <li><span class="dot">7</span><span class="what"><b>Images générées&nbsp;: comprendre et réagir</b><span>Quiz, comment naît une image, nouveauté Gemini, une situation réelle</span></span><span class="dur">35 min</span></li>
           <li><span class="dot">8</span><span class="what"><b>Un cadre IA pour mon école</b><span>Ce qui existe, ce qu'il faudrait : échange entre directions</span></span><span class="dur">40 min</span></li>
           <li><span class="dot">9</span><span class="what"><b>Skills</b><span>Des instructions réutilisables, deux exemples, ta skill</span></span><span class="dur">25 min</span></li>
@@ -1424,7 +1424,7 @@
         <div>
           <h3 class="j2h" style="margin-bottom:10px">Au programme aujourd'hui</h3>
           <ol class="j2plan noh">
-            <li><span class="d">6</span><span>Rappel&nbsp;: prompt et Markdown, puis des usages de direction</span></li>
+            <li><span class="d">6</span><span>L'art du prompt&nbsp;: comparer deux IA, Markdown, méga prompt… puis des usages de direction</span></li>
             <li><span class="d">7</span><span>Images générées&nbsp;: comprendre et réagir</span></li>
             <li><span class="d">8</span><span>Un cadre IA pour mon école</span></li>
             <li><span class="d">9</span><span>Skills&nbsp;: des instructions réutilisables</span></li>
@@ -1438,7 +1438,7 @@
     <aside class="notes">
       <div class="nt-key"><span class="nt-time">5 min</span><span>On se remet en route.</span></div>
       <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je leur demande ce qu'ils ont testé ou repensé depuis lundi. Deux ou trois réponses suffisent.</li><li>Je rappelle les trois idées du jour 1, puis je parcours le programme.</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Repères pour moi&nbsp;: rappel et usages jusqu'à ~9:45, images jusqu'à ~10:20, pause, cadre jusqu'à ~11:20, skills, signature avant le dîner. Tout l'après-midi pour Canva Code.</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Repères pour moi&nbsp;: prompt jusqu'à la pause (~10:30), usages jusqu'à ~11:10, images jusqu'à ~11:45, cadre avant le dîner. Skills et signature jusqu'à 14:00, puis Canva Code.</li></ul>
     </aside>
   </article>
 
@@ -1474,58 +1474,556 @@
 </section>
 
 <!-- ===================== PARTIE 6 · L'ART DU PROMPT ===================== -->
-<section class="part" data-num="6" data-label="Rappel et usages de direction">
+<section class="part" data-num="6" data-label="L'art du prompt et usages de direction">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  <article class="slide t-paper" id="s-rappel-prompt" data-title="Rappel : un bon prompt, bien rangé">
-    <div class="pad">
-      <h2 class="title" style="color:var(--teal);margin-bottom:8px">Rappel&nbsp;: un bon prompt, bien rangé</h2>
-      <p style="margin:0 0 22px;font-size:23px">Quatre ingrédients, et le Markdown pour ranger.</p>
-      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;align-items:start">
-        <div class="ptcf4">
-          <div class="pc p"><b>Persona</b>Qui l'IA doit être</div>
-          <div class="pc t"><b>Tâche</b>Ce qu'elle doit faire</div>
-          <div class="pc c"><b>Contraintes</b>Public, longueur, ton</div>
-          <div class="pc f"><b>Format</b>Liste, tableau, mail…</div>
-        </div>
-        <div>
-<pre class="mega-tpl" id="rappel-md" style="font-size:19px"># Rôle
-Tu es [qui].
-# Contexte
-[ce que l'IA doit savoir]
-# Tâche
-[ce que j'attends]
-# Contraintes
-- [public, longueur, ton]
-# Format
-[liste, tableau, mail…]</pre>
-          <div class="row" style="gap:10px;margin-top:10px"><button type="button" class="btn sm" data-copy-from="rappel-md">Copier le modèle</button><a href="#" class="btn sm white" data-goto="s-div6">Revoir toute la partie</a></div>
-        </div>
-      </div>
-      <p class="boxed fragment" style="margin-top:22px;display:block;width:fit-content;font-size:23px">Un prompt qui marche, <b>je le garde</b> et je le réutilise.</p>
-    </div>
+  <article class="slide t-teal divider" id="s-div6" data-title="L'art du prompt">
+    <div class="num" aria-hidden="true">6</div>
+    <div class="deco-bl"><div class="hex navy h1"></div><div class="hex white h2"></div><div class="hex gold h3"></div></div>
+    <h2>L'art du prompt</h2>
     <aside class="notes">
-      <div class="nt-key"><span class="nt-time">5 min</span><span>Un rappel express, pas un cours.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je montre les quatre ingrédients, puis le modèle Markdown.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Ce modèle, copiez-le. Vous le remplirez cet après-midi pour votre app.&nbsp;»</li><li>«&nbsp;Un prompt qui marche, on le garde.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Le bouton «&nbsp;Revoir toute la partie&nbsp;» mène au bloc complet, rangé dans l'annexe.</li></ul>
+      <div class="nt-key"><span>On attaque le gros morceau de la matinée.</span></div>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Ce matin, on apprend à bien parler à l'IA. Tout le reste de la journée s'appuie là-dessus.&nbsp;»</li></ul>
     </aside>
   </article>
+
+  <article class="slide t-paper" id="s-exercices" data-title="Exemple&nbsp;: un courrier aux parents" data-active="1">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Exemple&nbsp;: un courrier aux parents</h2>
+      <div class="cols" style="grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start">
+        <div>
+        <ul class="bullets">
+          <li>L'IA rédige vite un courrier <b>adapté au destinataire</b>.</li>
+          <li>Tu précises le <b>contexte</b>&nbsp;: public, objet, dates, ton.</li>
+          <li>Elle propose un <b>brouillon</b>… à relire&nbsp;!</li>
+          <li>Tu gagnes du temps, tu restes <b>responsable</b> de ce que tu signes.</li>
+        </ul>
+        <div class="tokbox">
+          <p class="tok-h">Un <b>token</b>&nbsp;?</p>
+          <p class="tok-line" aria-label="Exemple de découpage en tokens : Les planètes tournent"><span>Les</span><span>&nbsp;plan</span><span>ètes</span><span>&nbsp;tourn</span><span>ent</span><span class="tok-next">…&nbsp;?</span></p>
+          <p class="tok-txt">L'IA découpe le texte en petits morceaux&nbsp;: un mot ou un bout de mot. Puis elle <b>prédit le token suivant</b>, un à la fois.</p>
+          <a class="btn sm" href="https://fr.vittascience.com/ia/text" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Voir les tokens en direct</a>
+        </div>
+        </div>
+        <div id="ex-wrap">
+          <div class="bubble prompt">
+            <p id="ex-prompt"><mark data-k="persona">Tu es directeur d'une école secondaire en Belgique francophone.</mark> <mark data-k="tache">Rédige un courrier aux parents des élèves de 3<sup>e</sup> pour annoncer la journée pédagogique du vendredi 22 janvier</mark>, <mark data-k="contraintes">jour sans cours. L'accueil reste possible de 8&nbsp;h à 16&nbsp;h, sur inscription.</mark> <mark data-k="format">Un courrier de 120 mots maximum, avec un objet, une formule d'appel et la signature «&nbsp;La direction&nbsp;».</mark> <mark data-k="contraintes">Ton cordial, phrases courtes, compréhensible par des parents qui maîtrisent peu le français.</mark></p>
+          </div>
+          <div class="row" style="gap:12px;margin-top:14px;flex-wrap:wrap">
+            <button type="button" class="btn sm" data-copy-from="ex-prompt">Copier le prompt</button>
+            <button type="button" class="btn sm ghost" data-highlight="ex-wrap">Révéler la structure</button>
+          </div>
+          <div class="legend pl">
+            <span style="background:#ffe58a">Persona</span><span style="background:#b9f3df">Tâche</span><span style="background:#ffd0c7">Contraintes</span><span style="background:#cfe0ff">Format</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">5 min</span><span>Un premier prompt structuré, testé en direct.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je teste le prompt devant eux, puis je clique sur «&nbsp;Révéler la structure&nbsp;».</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Il a respecté les 120 mots&nbsp;? Il a inventé un détail&nbsp;?&nbsp;»</li><li>«&nbsp;L'IA ne comprend pas, elle enchaîne le morceau de mot le plus probable.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-ingredients" data-title="Les ingrédients d'un bon prompt" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Réflexion en groupe</div>
+    <div class="timer slide-timer" data-minutes="5"></div>
+    <div class="pad">
+      <p class="kicker">Écrire un bon prompt</p>
+      <h2 class="title" style="margin-bottom:14px">Les ingrédients d'un bon prompt</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Par groupe</span>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <div class="tagbox consigne">
+            <span class="tag">Question</span>
+            <span class="boxed">Que faut-il mettre dans un prompt pour obtenir un résultat pertinent&nbsp;?</span>
+          </div>
+          <ol class="steps" style="margin-top:14px">
+            <li>Ouvrez le fichier Google Slides de votre groupe.</li>
+            <li>Discutez et notez vos idées d'ingrédients.</li>
+            <li>On analyse vos réponses ensemble.</li>
+          </ol>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">miniurl.be/r-6x5q</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/prompt-ingredients.svg" alt="QR code vers le fichier Google Slides de réflexion"></div>
+          <a class="linkpill qr-link" href="https://miniurl.be/r-6x5q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir le fichier</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">5 min</span><span>Je les fais réfléchir avant de donner la réponse.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Par table, à l'oral&nbsp;: «&nbsp;Qu'est-ce qu'il faut mettre dans un prompt&nbsp;?&nbsp;»</li><li>Je note leurs idées au tableau.</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Le Google Slides, seulement si on a de l'avance.</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-analyse-prompt" data-title="Analyse collective d'un prompt" data-active="1">
+    <div class="pad" id="ap-wrap">
+      <div class="row" style="justify-content:space-between;margin-bottom:12px">
+        <h2 class="title" style="color:var(--teal);margin:0">Un prompt à la loupe</h2>
+        <button type="button" class="btn" data-highlight="ap-wrap">Colorier les ingrédients</button>
+      </div>
+      <p style="margin:0 0 16px;font-size:24px"><b>Tous ensemble&nbsp;:</b> quels ingrédients reconnais-tu dans ce prompt&nbsp;?</p>
+      <div class="bubble prompt big-prompt">
+        <p id="ap-prompt"><mark data-k="contraintes">Tu t'adresses aux enseignants de mon école, qui reçoivent beaucoup de mails et ont peu de temps pour les lire.</mark><br><br><mark data-k="persona">Je suis directeur d'une école secondaire de 600 élèves.</mark><br><br><mark data-k="tache">Afin de préparer la concertation du 15 mars, rédige un message qui annonce les trois points à l'ordre du jour&nbsp;: le bilan du premier trimestre, l'organisation des examens de juin et une proposition de charte sur l'usage de l'IA.</mark><br><br><mark data-k="format">Présente le message ainsi&nbsp;: un objet de mail de moins de 10 mots, deux phrases d'introduction, les trois points en liste avec, pour chacun, ce que j'attends des enseignants, et une phrase de conclusion avec [heure] et [local] à compléter.</mark></p>
+      </div>
+      <div class="row" style="gap:12px;margin-top:14px;align-items:center">
+        <button type="button" class="btn sm" data-copy-from="ap-prompt">Copier le prompt</button>
+        <div class="legend pl" style="margin:0">
+          <span style="background:#ffe58a">Rôle (persona)</span><span style="background:#b9f3df">Tâche</span><span style="background:#ffd0c7">Contraintes et contexte</span><span style="background:#cfe0ff">Format</span>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">5 min</span><span>On cherche les ingrédients dans un vrai prompt.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je lis, je les laisse chercher, puis je clique sur «&nbsp;Colorier&nbsp;».</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;L'ordre importe peu. Ce qui compte, c'est que tout y soit.&nbsp;»</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>«&nbsp;Je suis directeur…&nbsp;» lance souvent un petit débat&nbsp;: c'est ton rôle, pas celui de l'IA.</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-ptcf" data-title="La structure de base d'un prompt">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:22px">La structure de base d'un prompt</h2>
+      <div class="ptcf">
+        <div class="ph-h"></div><div class="ph-h">Ce que c'est</div><div class="ph-h fragment">Exemple</div>
+        <div class="pk k-persona">Persona</div><div class="pv">Le <b>rôle</b> joué par l'IA&nbsp;: identité, discipline, expertise…</div><div class="pv ex fragment">Direction d'école secondaire expérimentée.</div>
+        <div class="pk k-tache">Tâche</div><div class="pv">Ce que l'IA doit <b>faire</b>&nbsp;: objectif, action, question…</div><div class="pv ex fragment">Préparer le programme d'une journée pédagogique sur l'IA.</div>
+        <div class="pk k-contraintes">Contraintes</div><div class="pv">Le <b>cadre</b>&nbsp;: public, durée, niveau, mots-clés, programme…</div><div class="pv ex fragment">6 heures, 45 enseignants, niveau débutant. Parler des données et des bonnes pratiques.</div>
+        <div class="pk k-format">Format</div><div class="pv">La <b>forme</b> de la réponse&nbsp;: tableau, liste, longueur, ton…</div><div class="pv ex fragment">Un tableau&nbsp;: horaire, activité, animateur, matériel à prévoir.</div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">4 min</span><span>Persona, tâche, contraintes, format.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je relie chaque ligne à ce qu'ils ont dit, puis je fais apparaître l'exemple.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Si on enlève une ligne, qu'est-ce qui manque&nbsp;?&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-atelier-prompt" data-title="L'atelier du prompt" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Entraînement</div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">L'atelier du prompt</h2>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <p style="margin:0 0 14px">J'ai créé cet outil avec Claude pour s'entraîner à écrire une bonne requête. Il est encore en test&nbsp;: on l'essaie ensemble.</p>
+          <ol class="steps">
+            <li>Observer une demande vague.</li>
+            <li>Construire un prompt, pas à pas.</li>
+            <li>Améliorer un prompt.</li>
+            <li>Réutiliser et garder un regard critique.</li>
+          </ol>
+          <p class="small" style="margin-top:10px"><em>Une erreur, une idée d'amélioration&nbsp;? Dis-le-moi&nbsp;: on améliore l'outil ensemble.</em></p>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">miniurl.be/r-6x6q</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/atelier-prompt.svg" alt="QR code vers L'atelier du prompt"></div>
+          <a class="linkpill qr-link" href="https://miniurl.be/r-6x6q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir l'atelier</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">10 min</span><span>L'atelier du prompt.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>QR code, chacun s'entraîne à son rythme.</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Option&nbsp;: si je suis en retard, je le laisse pour chez eux.</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-techniques" data-title="Trois techniques de prompting">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Trois techniques à connaître</h2>
+      <div class="daytabs" role="tablist" aria-label="Choisir une technique">
+        <button type="button" role="tab" id="tab-zero" aria-controls="panel-zero" aria-selected="true">Zero-shot</button>
+        <button type="button" role="tab" id="tab-few" aria-controls="panel-few">Few-shot</button>
+        <button type="button" role="tab" id="tab-cot" aria-controls="panel-cot">Étape par étape</button>
+      </div>
+      <div class="daypanel tech" role="tabpanel" id="panel-zero" aria-labelledby="tab-zero">
+        <div class="tech-def"><p><b>Une instruction claire, sans exemple.</b></p><span class="pro">Simple et rapide</span><span class="con">Moins précis si la tâche est complexe</span></div>
+        <div class="tech-ex"><p id="t-zero">Rédige une annonce de 5 phrases pour le site de l'école&nbsp;: la bibliothèque ouvre désormais le mercredi après-midi.</p><button type="button" class="btn sm" data-copy-from="t-zero">Copier</button></div>
+      </div>
+      <div class="daypanel tech" role="tabpanel" id="panel-few" aria-labelledby="tab-few" hidden>
+        <div class="tech-def"><p><b>Des exemples d'abord, puis la demande.</b></p><span class="pro">L'IA comprend le format attendu</span><span class="con">Il faut préparer de bons exemples</span></div>
+        <div class="tech-ex"><p id="t-few">Exemple 1. Règle&nbsp;: «&nbsp;Tout élève arrivant après 8&nbsp;h&nbsp;25 se présente à l'accueil.&nbsp;» Pour les élèves&nbsp;: «&nbsp;En retard&nbsp;? Passe d'abord à l'accueil.&nbsp;»<br>Exemple 2. Règle&nbsp;: «&nbsp;L'usage du téléphone portable est proscrit dans l'enceinte de l'établissement.&nbsp;» Pour les élèves&nbsp;: «&nbsp;Ton téléphone reste rangé à l'école.&nbsp;»<br>Maintenant, reformule de la même façon&nbsp;: «&nbsp;Toute absence doit être justifiée par écrit au plus tard le lendemain du retour de l'élève.&nbsp;»</p><button type="button" class="btn sm" data-copy-from="t-few">Copier</button></div>
+      </div>
+      <div class="daypanel tech" role="tabpanel" id="panel-cot" aria-labelledby="tab-cot" hidden>
+        <div class="tech-def"><p><b>Demander de raisonner étape par étape</b> (en anglais&nbsp;: <i>chain-of-thought</i>).</p><span class="pro">Utile pour les problèmes à contraintes</span><span class="con">Réponses plus longues</span></div>
+        <div class="tech-ex"><p id="t-cot">Mardi matin (quatre périodes), les classes 3A, 3B et 3C passent chacune une période au local informatique, une classe à la fois. La 3B a gym en 2<sup>e</sup> période, la 3C a sciences en 1<sup>re</sup> période. Propose une répartition. Réfléchis étape par étape.</p><button type="button" class="btn sm" data-copy-from="t-cot">Copier</button></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">8 min</span><span>Trois façons de guider l'IA.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Un onglet à la fois&nbsp;: je copie l'exemple et je le teste en direct.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Donnez-lui deux exemples, elle copie le ton et la longueur.&nbsp;»</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Pressé&nbsp;? Je ne montre que «&nbsp;étape par étape&nbsp;», avec l'horaire.</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-outils" data-title="Quel outil pour aujourd'hui&nbsp;?">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:10px">Quel outil pour aujourd'hui&nbsp;?</h2>
+      <p style="margin:0 0 28px;font-size:25px">Utilise l'outil qui te paraît le plus efficace, intéressant et accessible.</p>
+      <div class="toolgrid">
+        <div class="tool"><b>ChatGPT</b><span>OpenAI</span></div>
+        <div class="tool edu"><b>Gemini</b><span>Google</span></div>
+        <div class="tool edu"><b>Copilot</b><span>Microsoft</span></div>
+        <div class="tool"><b>Claude</b><span>Anthropic</span></div>
+        <div class="tool"><b>Vibe</b><span>Mistral AI</span></div>
+        <div class="tool"><b>Duck.ai</b><span>DuckDuckGo</span></div>
+        <div class="tool warn"><b>DeepSeek</b><span>DeepSeek</span></div>
+      </div>
+      <div class="toollegend">
+        <span><i class="sw edu"></i>Existe avec un compte scolaire, souvent plus protecteur pour les données (selon le contrat de ton école).</span>
+        <span><i class="sw warn"></i>À connaître, avec prudence (voir la carte des assistants).</span>
+      </div>
+      <p class="small" style="margin-top:22px">Pour comparer leurs conditions&nbsp;: <a href="#" data-goto="s-carte-assistants" class="inline-link">la carte des assistants IA</a>.</p>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">2 min</span><span>Quel assistant choisir.</span></div>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Avec le compte de l'école, vos données sont en général mieux protégées. Vérifiez avec votre PO.&nbsp;»</li><li>«&nbsp;Duck.ai&nbsp;: plusieurs modèles, sans compte.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-comparia" data-title="compar:IA, c'est quoi&nbsp;?">
+    <div class="pad">
+      <p class="kicker" style="color:var(--teal)">Testons un même prompt sur plusieurs modèles</p>
+      <h2 class="title" style="color:var(--teal);margin-bottom:22px">compar:IA, c'est quoi&nbsp;?</h2>
+      <p style="margin:0 0 22px;font-size:25px">Un outil <b>gratuit</b> du gouvernement français, pour découvrir l'IA générative et ses enjeux.</p>
+      <div class="cmp3">
+        <div class="card"><h3>Comparer</h3><p>Deux modèles anonymes répondent à la même question. Tu donnes ta préférence, puis tu découvres qui ils sont.</p></div>
+        <div class="card"><h3>Tester</h3><p>Des modèles récents, propriétaires ou ouverts («&nbsp;open weights&nbsp;»), petits ou grands.</p></div>
+        <div class="card"><h3>Mesurer</h3><p>L'impact énergétique estimé de chaque discussion.</p></div>
+      </div>
+      <p class="tiny-title">Les enjeux visés</p>
+      <div class="chips4"><span>Biais culturels et linguistiques</span><span>Impact environnemental</span><span>Pluralisme des modèles</span><span>Esprit critique</span></div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">2 min</span><span>Je présente compar:IA avant l'atelier.</span></div>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Deux IA anonymes répondent, vous choisissez, puis vous découvrez qui c'était.&nbsp;»</li><li>«&nbsp;C'est un projet public&nbsp;: rien de personnel là-dedans.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-local" data-title="Une IA en local">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:10px">Une IA en local&nbsp;?</h2>
+      <p style="margin:0 0 22px;font-size:25px">Le modèle tourne <b>sur ton ordinateur</b>, sans connexion. Exemple&nbsp;: Jan (dans la carte des assistants).</p>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:28px">
+        <div class="card procon pro">
+          <h3>Avantages</h3>
+          <ul>
+            <li><b>Confidentialité</b>&nbsp;: les données ne quittent pas l'ordinateur.</li>
+            <li><b>Hors ligne</b>&nbsp;: aucune connexion requise.</li>
+            <li><b>Contrôle</b> des données et des modèles.</li>
+            <li><b>Indépendance</b>&nbsp;: ni abonnement, ni collecte.</li>
+          </ul>
+        </div>
+        <div class="card procon con">
+          <h3>Inconvénients</h3>
+          <ul>
+            <li><b>Performances</b> limitées par ton matériel.</li>
+            <li><b>Modèles</b> moins puissants que les grands modèles en ligne.</li>
+            <li><b>Installation</b> et mises à jour plus techniques.</li>
+            <li><b>Moins d'intégrations</b> avec les outils en ligne.</li>
+          </ul>
+        </div>
+      </div>
+      <a class="linkpill" style="margin-top:22px" href="https://www.lesnumeriques.com/intelligence-artificielle/j-ai-installe-une-ia-en-local-pour-reduire-mon-impact-ecologique-n237922.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Lire l'article (Les Numériques)</a>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">2 min</span><span>Une IA sur son ordinateur.</span></div>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Les données ne quittent pas l'ordinateur. Par contre, c'est plus lent et moins puissant.&nbsp;»</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Option&nbsp;: je passe vite si le temps file.</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-comparer-ia" data-title="Un prompt, deux IA" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
+    <div class="timer slide-timer" data-minutes="15"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Un prompt, deux IA</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="3"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5M15 14.6c3.5 0 6.5 1.6 6.5 5"/></svg>Seul·e, puis à deux</span>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
+        <div>
+          <ol class="steps cmp-steps">
+            <li><b>Choisis une tâche</b> de ta semaine&nbsp;: un mail délicat, une note à l'équipe, un ordre du jour.</li>
+            <li><b>Écris ton prompt</b> : rôle, tâche, contraintes, format.</li>
+            <li><b>Teste-le dans compar:IA</b> (deux modèles anonymes) ou dans deux assistants différents.</li>
+            <li><b>Compare</b> : quelle réponse est la plus utile&nbsp;? Laquelle invente un détail&nbsp;? Combien consomme chaque modèle&nbsp;?</li>
+            <li><b>Change une ligne</b> du prompt, relance, et garde la meilleure version.</li>
+          </ol>
+        </div>
+        <div class="qr-card">
+          <span class="qr-label">comparia.beta.gouv.fr</span>
+          <div class="qr-frame"><img class="qr" src="assets/qr/comparia.svg" alt="QR code vers compar:IA"></div>
+          <a class="linkpill qr-link" href="https://comparia.beta.gouv.fr/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir compar:IA</a>
+          <p class="credit">Aucun compte nécessaire. Rien de personnel.</p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">15 min</span><span>Ils comparent deux IA sur une tâche à eux.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>8 min seul&nbsp;: un prompt, un test dans compar:IA.</li><li>5 min à deux&nbsp;: quelle réponse est la plus utile&nbsp;? Combien d'énergie&nbsp;?</li><li>2 min ensemble&nbsp;: «&nbsp;Quelle différence vous a marqués&nbsp;?&nbsp;»</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Le plus gros modèle n'est pas toujours le meilleur.&nbsp;»</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Quelqu'un sèche&nbsp;? «&nbsp;L'ordre du jour de votre prochaine concertation.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-sobriete" data-title="Pistes pour un usage plus sobre" data-active="1">
+    <div class="pad">
+      <h2 class="title" style="color:var(--teal);margin-bottom:10px">Cinq pistes pour un usage plus sobre</h2>
+      <p style="margin:0 0 22px;font-size:25px">Laquelle appliques-tu déjà&nbsp;? Laquelle vas-tu essayer&nbsp;? <span class="muted">(clique pour marquer)</span></p>
+      <div class="eco5">
+        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l4-4 4 4-4 4M18 2v0M3 21l9-9M14.5 9.5l-5 5"/><path d="M4 4l6 6M4 4h3M4 4v3"/></svg></span><h3>Choisir l'outil adapté</h3><p>Pas de très grand modèle pour une tâche simple.</p></button>
+        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9a3 3 0 1 1 4 2.8c-.8.4-1 1-1 2.2M12 17.5v.5"/><circle cx="12" cy="12" r="9"/></svg></span><h3>Clarifier sa demande</h3><p>Réfléchir à son objectif et structurer sa question avant d'écrire.</p></button>
+        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg></span><h3>Penser avant de cliquer</h3><p>Une recherche classique suffit-elle&nbsp;?</p></button>
+        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20c0-3 2-5 5-5s5 2 5 5M12 20c0-3 2-5 5-5s5 2 5 5"/></svg></span><h3>Mutualiser</h3><p>Partager ses prompts efficaces et les résultats utiles.</p></button>
+        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6-9 6z"/><path d="M7 12.5V17c3 2 7 2 10 0v-4.5"/></svg></span><h3>Sensibiliser l'équipe</h3><p>Expliquer ces gestes et les inscrire dans le cadre de l'école.</p></button>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">3 min</span><span>Quelques réflexes sobres.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Chacun me cite une piste qu'il applique déjà et une qu'il va essayer.</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-markdown" data-title="Le Markdown, c'est quoi ?">
+    <div class="pad">
+      <p class="kicker" style="color:var(--teal)">Méga prompt</p>
+      <h2 class="title" style="color:var(--teal);margin-bottom:14px">Le Markdown, c'est quoi&nbsp;?</h2>
+      <p class="md-def">Un <b>langage de balisage simple</b> pour structurer un texte (titres, listes, gras, liens…) avec quelques symboles faciles&nbsp;: <code>#</code>, <code>*</code> ou <code>-</code>.</p>
+      <div class="cols" style="grid-template-columns:470px 1fr;gap:40px;align-items:start">
+        <div>
+          <h3 class="md-h3">Pourquoi l'utiliser&nbsp;?</h3>
+          <ul class="md-why">
+            <li class="fragment">Une structure plus claire, <b>pour les humains et pour l'IA</b>.</li>
+            <li class="fragment">L'IA repère mieux les <b>informations clés</b>.</li>
+            <li class="fragment">Un prompt <b>réutilisable</b>&nbsp;: un modèle à adapter.</li>
+          </ul>
+          <a class="btn sm white md-digi" href="https://digipage.app/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Rédiger en Markdown avec Digipage</a>
+        </div>
+        <div>
+          <div class="daytabs" role="tablist" aria-label="Voir le Markdown brut ou mis en forme">
+            <button type="button" role="tab" id="tab-md-brut" aria-controls="panel-md-brut" aria-selected="true">Ce que j'écris</button>
+            <button type="button" role="tab" id="tab-md-rendu" aria-controls="panel-md-rendu">Ce que je vois</button>
+          </div>
+          <div class="daypanel md-panel" role="tabpanel" id="panel-md-brut" aria-labelledby="tab-md-brut">
+<pre class="md-raw"><span class="s"># </span>Réunion de parents
+<span class="s">## </span>Objectif
+Présenter le <span class="s">**</span>bulletin<span class="s">**</span> de Noël.
+<span class="s">## </span>À prévoir
+<span class="s">- </span>la liste des locaux
+<span class="s">- </span>un mot d'accueil
+<span class="s">- </span>un horaire <span class="s">_</span>par classe<span class="s">_</span></pre>
+          </div>
+          <div class="daypanel md-panel" role="tabpanel" id="panel-md-rendu" aria-labelledby="tab-md-rendu" hidden>
+            <div class="md-render">
+              <h4 class="r1">Réunion de parents</h4>
+              <h5 class="r2">Objectif</h5>
+              <p>Présenter le <b>bulletin</b> de Noël.</p>
+              <h5 class="r2">À prévoir</h5>
+              <ul><li>la liste des locaux</li><li>un mot d'accueil</li><li>un horaire <i>par classe</i></li></ul>
+            </div>
+          </div>
+          <p class="md-legend"><code>#</code> titre · <code>##</code> sous-titre · <code>-</code> ou <code>*</code> liste · <code>**gras**</code> · <code>_italique_</code> · <code>---</code> séparateur</p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">5 min</span><span>Le Markdown, ça range un texte.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je bascule entre «&nbsp;ce que j'écris&nbsp;» et «&nbsp;ce que je vois&nbsp;».</li><li>Je leur fais deviner à quoi sert chaque symbole.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;L'IA lit très bien ça. D'ailleurs, elle vous répond souvent en Markdown.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-mega-prompt" data-title="Un modèle de méga prompt en Markdown">
+    <div class="pad" id="mp-wrap">
+      <div class="row" style="justify-content:space-between;margin-bottom:12px">
+        <h2 class="title" style="margin:0">Un modèle de méga prompt</h2>
+        <div class="row" style="gap:12px">
+          <button type="button" class="btn white sm" data-highlight="mp-wrap">Retrouver les ingrédients</button>
+          <button type="button" class="btn sm" data-copy-from="mp-tpl">Copier le modèle</button>
+        </div>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 400px;gap:34px;align-items:start">
+<pre class="mega-tpl" id="mp-tpl"># Méga prompt : note à l'équipe
+<mark data-k="persona">## Rôle
+Tu es une direction d'école secondaire, claire et bienveillante.</mark>
+<mark data-k="contraintes">## Contexte
+- Sujet : nouvelle procédure pour signaler les absences.
+- Public : 60 enseignants, dont 8 nouveaux cette année.
+- Les anciens trouvent les notes souvent trop longues.</mark>
+<mark data-k="tache">## Tâche
+Rédige la note qui présente la procédure à l'équipe.</mark>
+<mark data-k="contraintes">## Contraintes
+- Phrases courtes, aucun jargon.
+- Ce qui change, en premier.
+- Une page maximum.</mark>
+<mark data-k="format">## Format
+1. Objet en une ligne
+2. Ce qui change
+3. Les étapes numérotées
+4. À qui poser ses questions
+5. Une phrase de remerciement</mark>
+---
+Si une information te manque, pose-moi tes questions avant de commencer.</pre>
+        <div class="mp-side">
+          <p>Les <b>quatre ingrédients</b> deviennent des <b>sous-titres</b>. Le contexte est rangé en liste, le format est numéroté.</p>
+          <p class="small">La dernière ligne invite l'IA à poser ses questions&nbsp;: un réflexe qui évite bien des réponses à côté de la plaque.</p>
+          <a class="btn white sm" href="https://drive.google.com/file/d/1b1lrrt1GEbf-mqZfTfr7cHdO6D0o3s5F/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Exemple complet «&nbsp;FakeXpert&nbsp;»</a>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">5 min</span><span>Un prompt complet, bien rangé.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je clique sur «&nbsp;Retrouver les ingrédients&nbsp;», puis je teste le modèle.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Le Markdown ne change pas le fond, il range.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-markitdown" data-title="Du document au Markdown : trois convertisseurs">
+    <div class="pad">
+      <p class="kicker" style="color:var(--teal)">Des outils pour la suite</p>
+      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Du document au Markdown</h2>
+      <div class="doc2md">
+        <div class="docmock" aria-label="Exemple de document PDF : une circulaire">
+          <div class="dt">Circulaire · Journée pédagogique</div>
+          <div class="ln" style="width:92%"></div><div class="ln" style="width:80%"></div>
+          <b style="font-size:14px">Horaire</b>
+          <table><tr><th>Heure</th><th>Activité</th></tr><tr><td>8 h 30</td><td>Accueil</td></tr><tr><td>9 h 00</td><td>Ateliers</td></tr></table>
+          <div class="ln" style="width:70%;margin-top:10px"></div>
+        </div>
+        <div class="d2m-arrow"><span>→</span>convertisseur<br>en ligne</div>
+<pre class="md-out"><span class="s"># </span>Circulaire · Journée pédagogique
+Les cours sont suspendus le vendredi 22 janvier…
+
+<span class="s">## </span>Horaire
+<span class="s">| </span>Heure <span class="s">|</span> Activité <span class="s">|</span>
+<span class="s">|---|---|</span>
+<span class="s">| </span>8 h 30 <span class="s">|</span> Accueil <span class="s">|</span>
+<span class="s">| </span>9 h 00 <span class="s">|</span> Ateliers <span class="s">|</span></pre>
+      </div>
+      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;margin-top:24px;align-items:start">
+        <ul class="md-why" style="font-size:22px;margin:0">
+          <li>Mes <b>circulaires, règlements, PV</b> deviennent du <b>contexte</b> pour l'IA.</li>
+          <li>Titres et tableaux <b>gardent leur structure</b>, et je vois exactement ce que je donne.</li>
+        </ul>
+        <div>
+          <div class="row" style="gap:10px;flex-wrap:wrap">
+            <a class="btn sm" href="https://markitdown.online/fr" target="_blank" rel="noopener">markitdown.online</a>
+            <a class="btn sm" href="https://cloudconvert.com/pdf-to-md" target="_blank" rel="noopener">CloudConvert</a>
+            <a class="btn sm" href="https://www.ilovepdf.com/pdf-to-markdown" target="_blank" rel="noopener">iLovePDF</a>
+          </div>
+          <p class="small" style="margin:10px 0 0">Documents <b>publics</b> uniquement&nbsp;: CloudConvert et iLovePDF envoient le fichier sur leurs serveurs.</p>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">4 min</span><span>Transformer un document en contexte pour l'IA.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Démo rapide avec une circulaire&nbsp;: je dépose, je relis, je copie.</li><li>Je colle le résultat sous «&nbsp;## Contexte&nbsp;» du méga prompt.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Uniquement des documents publics&nbsp;: certains sites gardent vos fichiers.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-navy" id="s-atelier-markitdown" data-title="Mon méga prompt, à partir de mon document" data-active="1">
+    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
+    <div class="timer slide-timer" data-minutes="15"></div>
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:14px">Mon méga prompt, à partir de mon document</h2>
+      <div class="meta">
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min</span>
+        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>En binôme</span>
+      </div>
+      <div class="tagbox consigne" style="margin-bottom:14px">
+        <span class="tag">Objectif</span>
+        <span class="boxed" style="font-size:24px">Un méga prompt pour une tâche qui revient, à garder et réutiliser.</span>
+      </div>
+      <ol class="steps cmp-steps big-steps">
+        <li><b>Choisis</b> une tâche qui revient (note à l'équipe, FAQ, ordre du jour) et un document lié&nbsp;: circulaire, règlement. <b>Aucune donnée personnelle.</b></li>
+        <li><b>Convertis</b> le document en Markdown (markitdown.online, CloudConvert ou iLovePDF), puis vérifie titres et tableaux.</li>
+        <li><b>Complète</b> le modèle&nbsp;: rôle, contexte (ton document), tâche, contraintes, format.</li>
+        <li><b>Teste</b>, ajuste… et garde ton méga prompt.</li>
+      </ol>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">15 min</span><span>Ils fabriquent leur méga prompt à partir d'un document.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>En binôme, un document public, un ordinateur.</li><li>Ils convertissent, complètent le modèle et testent.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Gardez votre prompt&nbsp;: on le range juste après dans le carnet.&nbsp;»</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Pas de document sous la main&nbsp;? Une circulaire sur enseignement.be.</li><li>En retard&nbsp;? Je fais la conversion en démo et ils testent plus tard.</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-paper" id="s-carnet-prompts" data-title="Mon carnet de prompts">
+    <div class="pad">
+      <p class="kicker" style="color:var(--teal)">Garder, documenter, réutiliser</p>
+      <h2 class="title" style="color:var(--teal);margin-bottom:16px">Un bon prompt, ça se garde</h2>
+      <div class="carnet">
+        <div>
+          <div class="versions">
+            <div class="vcard fragment"><span class="v">v1</span>Écris une note à l'équipe sur la nouvelle procédure d'absence.<small>Résultat&nbsp;: deux pages, trop générales.</small></div>
+            <div class="vcard fragment"><span class="v">v2</span>… <ins>pour 60 enseignants, dont 8 nouveaux</ins>. <ins>Une page maximum, ce qui change en premier.</ins><small>Résultat&nbsp;: plus court, mais il invente une date.</small></div>
+            <div class="vcard fragment"><span class="v">v3</span>… <ins>structuré en Markdown</ins> (rôle, contexte, tâche, format) <ins>+ «&nbsp;pose-moi tes questions avant de commencer&nbsp;»</ins>.<small>Résultat&nbsp;: utilisable après relecture. Je garde cette version.</small></div>
+          </div>
+          <div class="reuse-strip fragment">
+            <span>Cet après-midi, ce carnet devient…</span>
+            <span><b>9</b> une skill</span>
+            <span><b>★</b> le cahier des charges de ton app</span>
+          </div>
+        </div>
+        <div>
+          <div class="row" style="justify-content:space-between;margin-bottom:8px">
+            <b style="font:800 20px var(--font-title);color:var(--teal)">Ma fiche prompt</b>
+            <div class="row" style="gap:8px"><button type="button" class="btn sm" data-copy-from="carnet-tpl">Copier</button><button type="button" class="btn sm ghost" data-download-from="carnet-tpl" data-filename="fiche-prompt.md">Télécharger</button></div>
+          </div>
+<pre class="mega-tpl" id="carnet-tpl"># Fiche prompt : [nom court]
+- **Tâche** : [ce que le prompt produit]
+- **Quand l'utiliser** : [la situation qui revient]
+- **Outil testé** : [assistant, compte de l'école ou non]
+- **Ce que je colle** : [document public, notes… rien de personnel]
+
+## Prompt (version 3)
+[le prompt complet, en Markdown]
+
+## Historique
+- v1 [date] : première version, trop vague.
+- v2 [date] : ajout du public et de la longueur.
+- v3 [date] : structure Markdown + « pose-moi tes questions ».
+
+## À vérifier dans chaque réponse
+- [dates, lieux, montants, noms de services…]</pre>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">3 min</span><span>Un bon prompt, ça se garde.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je fais apparaître v1, v2, v3&nbsp;: «&nbsp;Qu'est-ce qui a changé&nbsp;?&nbsp;»</li><li>Ils rangent tout de suite leur méga prompt dans un document.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Cet après-midi, ce carnet devient le cahier des charges de votre app.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
+  <article class="slide t-teal" id="s-retenir-b2" data-title="Ce que l'on retient : écrire un bon prompt">
+    <div class="pad">
+      <h2 class="title" style="margin-bottom:22px">Ce que l'on retient</h2>
+      <div class="takeaways" style="max-width:1260px">
+        <div class="takeaway fragment"><span class="k">1</span><span>Un bon prompt réunit <b>rôle, tâche, contraintes et format</b>.</span></div>
+        <div class="takeaway fragment"><span class="k">2</span><span>On <b>compare</b> et on <b>itère</b> : la première réponse est un brouillon.</span></div>
+        <div class="takeaway fragment"><span class="k">3</span><span>Le <b>Markdown</b> range une demande complexe, et mes documents (publics) deviennent du contexte.</span></div>
+        <div class="takeaway fragment"><span class="k">4</span><span>Un prompt qui marche se <b>garde</b> dans un carnet&nbsp;: versions, date, ce qui a changé.</span></div>
+        <div class="takeaway fragment"><span class="k">5</span><span>Le bon outil pour la bonne tâche&nbsp;: c'est aussi ça, la <b>sobriété</b>.</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="nt-key"><span class="nt-time">2 min</span><span>On résume avant la pause.</span></div>
+      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je fais apparaître les cinq points.</li></ul>
+      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Après la pause&nbsp;: deux démos, puis on change complètement de registre.&nbsp;»</li></ul>
+    </aside>
+  </article>
+
   <article class="slide t-paper" id="s-usages-familles" data-title="Cinq familles d'usages pour la direction">
     <div class="pad">
       <h2 class="title" style="color:var(--teal);margin-bottom:16px">Cinq familles d'usages pour la direction</h2>
@@ -3058,16 +3556,13 @@ Aucun nom n'est demandé : l'app ne manipule que des nombres. Rien n'est enregis
         <a href="#" data-goto="s-digistorm"><small>Organiser</small>Trois prompts à garder</a>
         <a href="#" data-goto="s-atelier-notebooklm"><small>Synthétiser</small>Ma circulaire, mes réponses</a>
         <a href="#" data-goto="s-ressources-prompts"><small>Ressources</small>Banques de prompts</a>
-        <a href="#" data-goto="s-atelier-prompt"><small>S'entraîner</small>L'atelier du prompt</a>
-        <a href="#" data-goto="s-local"><small>Données</small>Une IA en local</a>
         <a href="#" data-goto="s-say-what"><small>Communiquer</small>Newsletter, affiche, présentation</a>
-        <a href="#" data-goto="s-div6"><small>Prompter</small>L'art du prompt, version complète</a>
       </div>
     </div>
     <aside class="notes">
       <div class="nt-key"><span>L'annexe&nbsp;: tout ce qui n'entre pas dans la journée.</span></div>
       <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Ici, il y a tous les autres usages. Un clic, et vous y êtes.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Pratique pour les groupes qui ont de l'avance. Le bloc complet sur le prompt y est aussi.</li></ul>
+      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Pratique pour les groupes qui ont de l'avance.</li></ul>
     </aside>
   </article>
 
@@ -3304,66 +3799,6 @@ Propose une structure de plan individualisé et des aménagements raisonnables, 
     </aside>
   </article>
 
-  <article class="slide t-navy" id="s-atelier-prompt" data-title="L'atelier du prompt" data-active="1">
-    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Entraînement</div>
-    <div class="pad">
-      <h2 class="title" style="margin-bottom:14px">L'atelier du prompt</h2>
-      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
-        <div>
-          <p style="margin:0 0 14px">J'ai créé cet outil avec Claude pour s'entraîner à écrire une bonne requête. Il est encore en test&nbsp;: on l'essaie ensemble.</p>
-          <ol class="steps">
-            <li>Observer une demande vague.</li>
-            <li>Construire un prompt, pas à pas.</li>
-            <li>Améliorer un prompt.</li>
-            <li>Réutiliser et garder un regard critique.</li>
-          </ol>
-          <p class="small" style="margin-top:10px"><em>Une erreur, une idée d'amélioration&nbsp;? Dis-le-moi&nbsp;: on améliore l'outil ensemble.</em></p>
-        </div>
-        <div class="qr-card">
-          <span class="qr-label">miniurl.be/r-6x6q</span>
-          <div class="qr-frame"><img class="qr" src="assets/qr/atelier-prompt.svg" alt="QR code vers L'atelier du prompt"></div>
-          <a class="linkpill qr-link" href="https://miniurl.be/r-6x6q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir l'atelier</a>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">10 min</span><span>L'atelier du prompt.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>QR code, chacun s'entraîne à son rythme.</li></ul>
-    </aside>
-  </article>
-
-  <article class="slide t-paper" id="s-local" data-title="Une IA en local">
-    <div class="pad">
-      <h2 class="title" style="color:var(--teal);margin-bottom:10px">Une IA en local&nbsp;?</h2>
-      <p style="margin:0 0 22px;font-size:25px">Le modèle tourne <b>sur ton ordinateur</b>, sans connexion. Exemple&nbsp;: Jan (dans la carte des assistants).</p>
-      <div class="cols" style="grid-template-columns:1fr 1fr;gap:28px">
-        <div class="card procon pro">
-          <h3>Avantages</h3>
-          <ul>
-            <li><b>Confidentialité</b>&nbsp;: les données ne quittent pas l'ordinateur.</li>
-            <li><b>Hors ligne</b>&nbsp;: aucune connexion requise.</li>
-            <li><b>Contrôle</b> des données et des modèles.</li>
-            <li><b>Indépendance</b>&nbsp;: ni abonnement, ni collecte.</li>
-          </ul>
-        </div>
-        <div class="card procon con">
-          <h3>Inconvénients</h3>
-          <ul>
-            <li><b>Performances</b> limitées par ton matériel.</li>
-            <li><b>Modèles</b> moins puissants que les grands modèles en ligne.</li>
-            <li><b>Installation</b> et mises à jour plus techniques.</li>
-            <li><b>Moins d'intégrations</b> avec les outils en ligne.</li>
-          </ul>
-        </div>
-      </div>
-      <a class="linkpill" style="margin-top:22px" href="https://www.lesnumeriques.com/intelligence-artificielle/j-ai-installe-une-ia-en-local-pour-reduire-mon-impact-ecologique-n237922.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Lire l'article (Les Numériques)</a>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">2 min</span><span>Une IA sur son ordinateur.</span></div>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Les données ne quittent pas l'ordinateur. Par contre, c'est plus lent et moins puissant.&nbsp;»</li></ul>
-    </aside>
-  </article>
-
   <article class="slide t-navy" id="s-say-what" data-title="Newsletter, affiche et présentation" data-active="1">
     <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 14h9"/></svg>Atelier</div>
     <div class="timer slide-timer" data-minutes="15"></div>
@@ -3388,477 +3823,6 @@ Propose une structure de plan individualisé et des aménagements raisonnables, 
       <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Un visuel généré, ça se relit comme un texte.&nbsp;»</li></ul>
     </aside>
   </article>
-  <article class="slide t-teal divider" id="s-div6" data-title="L'art du prompt (version complète)">
-    <div class="num" aria-hidden="true">+</div>
-    <div class="deco-bl"><div class="hex navy h1"></div><div class="hex white h2"></div><div class="hex gold h3"></div></div>
-    <h2>L'art du prompt</h2>
-    <aside class="notes">
-      <div class="nt-key"><span>Le bloc complet sur le prompt, gardé pour qui veut revoir.</span></div>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Tout ce qu'on a résumé ce matin est ici, en détail.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-exercices" data-title="Exemple&nbsp;: un courrier aux parents" data-active="1">
-    <div class="pad">
-      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Exemple&nbsp;: un courrier aux parents</h2>
-      <div class="cols" style="grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start">
-        <div>
-        <ul class="bullets">
-          <li>L'IA rédige vite un courrier <b>adapté au destinataire</b>.</li>
-          <li>Tu précises le <b>contexte</b>&nbsp;: public, objet, dates, ton.</li>
-          <li>Elle propose un <b>brouillon</b>… à relire&nbsp;!</li>
-          <li>Tu gagnes du temps, tu restes <b>responsable</b> de ce que tu signes.</li>
-        </ul>
-        <div class="tokbox">
-          <p class="tok-h">Un <b>token</b>&nbsp;?</p>
-          <p class="tok-line" aria-label="Exemple de découpage en tokens : Les planètes tournent"><span>Les</span><span>&nbsp;plan</span><span>ètes</span><span>&nbsp;tourn</span><span>ent</span><span class="tok-next">…&nbsp;?</span></p>
-          <p class="tok-txt">L'IA découpe le texte en petits morceaux&nbsp;: un mot ou un bout de mot. Puis elle <b>prédit le token suivant</b>, un à la fois.</p>
-          <a class="btn sm" href="https://fr.vittascience.com/ia/text" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Voir les tokens en direct</a>
-        </div>
-        </div>
-        <div id="ex-wrap">
-          <div class="bubble prompt">
-            <p id="ex-prompt"><mark data-k="persona">Tu es directeur d'une école secondaire en Belgique francophone.</mark> <mark data-k="tache">Rédige un courrier aux parents des élèves de 3<sup>e</sup> pour annoncer la journée pédagogique du vendredi 22 janvier</mark>, <mark data-k="contraintes">jour sans cours. L'accueil reste possible de 8&nbsp;h à 16&nbsp;h, sur inscription.</mark> <mark data-k="format">Un courrier de 120 mots maximum, avec un objet, une formule d'appel et la signature «&nbsp;La direction&nbsp;».</mark> <mark data-k="contraintes">Ton cordial, phrases courtes, compréhensible par des parents qui maîtrisent peu le français.</mark></p>
-          </div>
-          <div class="row" style="gap:12px;margin-top:14px;flex-wrap:wrap">
-            <button type="button" class="btn sm" data-copy-from="ex-prompt">Copier le prompt</button>
-            <button type="button" class="btn sm ghost" data-highlight="ex-wrap">Révéler la structure</button>
-          </div>
-          <div class="legend pl">
-            <span style="background:#ffe58a">Persona</span><span style="background:#b9f3df">Tâche</span><span style="background:#ffd0c7">Contraintes</span><span style="background:#cfe0ff">Format</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">5 min</span><span>Un premier prompt structuré, testé en direct.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je teste le prompt devant eux, puis je clique sur «&nbsp;Révéler la structure&nbsp;».</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Il a respecté les 120 mots&nbsp;? Il a inventé un détail&nbsp;?&nbsp;»</li><li>«&nbsp;L'IA ne comprend pas, elle enchaîne le morceau de mot le plus probable.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-navy" id="s-ingredients" data-title="Les ingrédients d'un bon prompt" data-active="1">
-    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Réflexion en groupe</div>
-    <div class="timer slide-timer" data-minutes="5"></div>
-    <div class="pad">
-      <p class="kicker">Écrire un bon prompt</p>
-      <h2 class="title" style="margin-bottom:14px">Les ingrédients d'un bon prompt</h2>
-      <div class="meta">
-        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 min</span>
-        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>Par groupe</span>
-      </div>
-      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
-        <div>
-          <div class="tagbox consigne">
-            <span class="tag">Question</span>
-            <span class="boxed">Que faut-il mettre dans un prompt pour obtenir un résultat pertinent&nbsp;?</span>
-          </div>
-          <ol class="steps" style="margin-top:14px">
-            <li>Ouvrez le fichier Google Slides de votre groupe.</li>
-            <li>Discutez et notez vos idées d'ingrédients.</li>
-            <li>On analyse vos réponses ensemble.</li>
-          </ol>
-        </div>
-        <div class="qr-card">
-          <span class="qr-label">miniurl.be/r-6x5q</span>
-          <div class="qr-frame"><img class="qr" src="assets/qr/prompt-ingredients.svg" alt="QR code vers le fichier Google Slides de réflexion"></div>
-          <a class="linkpill qr-link" href="https://miniurl.be/r-6x5q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir le fichier</a>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">5 min</span><span>Je les fais réfléchir avant de donner la réponse.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Par table, à l'oral&nbsp;: «&nbsp;Qu'est-ce qu'il faut mettre dans un prompt&nbsp;?&nbsp;»</li><li>Je note leurs idées au tableau.</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Le Google Slides, seulement si on a de l'avance.</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-analyse-prompt" data-title="Analyse collective d'un prompt" data-active="1">
-    <div class="pad" id="ap-wrap">
-      <div class="row" style="justify-content:space-between;margin-bottom:12px">
-        <h2 class="title" style="color:var(--teal);margin:0">Un prompt à la loupe</h2>
-        <button type="button" class="btn" data-highlight="ap-wrap">Colorier les ingrédients</button>
-      </div>
-      <p style="margin:0 0 16px;font-size:24px"><b>Tous ensemble&nbsp;:</b> quels ingrédients reconnais-tu dans ce prompt&nbsp;?</p>
-      <div class="bubble prompt big-prompt">
-        <p id="ap-prompt"><mark data-k="contraintes">Tu t'adresses aux enseignants de mon école, qui reçoivent beaucoup de mails et ont peu de temps pour les lire.</mark><br><br><mark data-k="persona">Je suis directeur d'une école secondaire de 600 élèves.</mark><br><br><mark data-k="tache">Afin de préparer la concertation du 15 mars, rédige un message qui annonce les trois points à l'ordre du jour&nbsp;: le bilan du premier trimestre, l'organisation des examens de juin et une proposition de charte sur l'usage de l'IA.</mark><br><br><mark data-k="format">Présente le message ainsi&nbsp;: un objet de mail de moins de 10 mots, deux phrases d'introduction, les trois points en liste avec, pour chacun, ce que j'attends des enseignants, et une phrase de conclusion avec [heure] et [local] à compléter.</mark></p>
-      </div>
-      <div class="row" style="gap:12px;margin-top:14px;align-items:center">
-        <button type="button" class="btn sm" data-copy-from="ap-prompt">Copier le prompt</button>
-        <div class="legend pl" style="margin:0">
-          <span style="background:#ffe58a">Rôle (persona)</span><span style="background:#b9f3df">Tâche</span><span style="background:#ffd0c7">Contraintes et contexte</span><span style="background:#cfe0ff">Format</span>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">5 min</span><span>On cherche les ingrédients dans un vrai prompt.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je lis, je les laisse chercher, puis je clique sur «&nbsp;Colorier&nbsp;».</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;L'ordre importe peu. Ce qui compte, c'est que tout y soit.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>«&nbsp;Je suis directeur…&nbsp;» lance souvent un petit débat&nbsp;: c'est ton rôle, pas celui de l'IA.</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-ptcf" data-title="La structure de base d'un prompt">
-    <div class="pad">
-      <h2 class="title" style="color:var(--teal);margin-bottom:22px">La structure de base d'un prompt</h2>
-      <div class="ptcf">
-        <div class="ph-h"></div><div class="ph-h">Ce que c'est</div><div class="ph-h fragment">Exemple</div>
-        <div class="pk k-persona">Persona</div><div class="pv">Le <b>rôle</b> joué par l'IA&nbsp;: identité, discipline, expertise…</div><div class="pv ex fragment">Direction d'école secondaire expérimentée.</div>
-        <div class="pk k-tache">Tâche</div><div class="pv">Ce que l'IA doit <b>faire</b>&nbsp;: objectif, action, question…</div><div class="pv ex fragment">Préparer le programme d'une journée pédagogique sur l'IA.</div>
-        <div class="pk k-contraintes">Contraintes</div><div class="pv">Le <b>cadre</b>&nbsp;: public, durée, niveau, mots-clés, programme…</div><div class="pv ex fragment">6 heures, 45 enseignants, niveau débutant. Parler des données et des bonnes pratiques.</div>
-        <div class="pk k-format">Format</div><div class="pv">La <b>forme</b> de la réponse&nbsp;: tableau, liste, longueur, ton…</div><div class="pv ex fragment">Un tableau&nbsp;: horaire, activité, animateur, matériel à prévoir.</div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">4 min</span><span>Persona, tâche, contraintes, format.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je relie chaque ligne à ce qu'ils ont dit, puis je fais apparaître l'exemple.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Si on enlève une ligne, qu'est-ce qui manque&nbsp;?&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-teal" id="s-techniques" data-title="Trois techniques de prompting">
-    <div class="pad">
-      <h2 class="title" style="margin-bottom:14px">Trois techniques à connaître</h2>
-      <div class="daytabs" role="tablist" aria-label="Choisir une technique">
-        <button type="button" role="tab" id="tab-zero" aria-controls="panel-zero" aria-selected="true">Zero-shot</button>
-        <button type="button" role="tab" id="tab-few" aria-controls="panel-few">Few-shot</button>
-        <button type="button" role="tab" id="tab-cot" aria-controls="panel-cot">Étape par étape</button>
-      </div>
-      <div class="daypanel tech" role="tabpanel" id="panel-zero" aria-labelledby="tab-zero">
-        <div class="tech-def"><p><b>Une instruction claire, sans exemple.</b></p><span class="pro">Simple et rapide</span><span class="con">Moins précis si la tâche est complexe</span></div>
-        <div class="tech-ex"><p id="t-zero">Rédige une annonce de 5 phrases pour le site de l'école&nbsp;: la bibliothèque ouvre désormais le mercredi après-midi.</p><button type="button" class="btn sm" data-copy-from="t-zero">Copier</button></div>
-      </div>
-      <div class="daypanel tech" role="tabpanel" id="panel-few" aria-labelledby="tab-few" hidden>
-        <div class="tech-def"><p><b>Des exemples d'abord, puis la demande.</b></p><span class="pro">L'IA comprend le format attendu</span><span class="con">Il faut préparer de bons exemples</span></div>
-        <div class="tech-ex"><p id="t-few">Exemple 1. Règle&nbsp;: «&nbsp;Tout élève arrivant après 8&nbsp;h&nbsp;25 se présente à l'accueil.&nbsp;» Pour les élèves&nbsp;: «&nbsp;En retard&nbsp;? Passe d'abord à l'accueil.&nbsp;»<br>Exemple 2. Règle&nbsp;: «&nbsp;L'usage du téléphone portable est proscrit dans l'enceinte de l'établissement.&nbsp;» Pour les élèves&nbsp;: «&nbsp;Ton téléphone reste rangé à l'école.&nbsp;»<br>Maintenant, reformule de la même façon&nbsp;: «&nbsp;Toute absence doit être justifiée par écrit au plus tard le lendemain du retour de l'élève.&nbsp;»</p><button type="button" class="btn sm" data-copy-from="t-few">Copier</button></div>
-      </div>
-      <div class="daypanel tech" role="tabpanel" id="panel-cot" aria-labelledby="tab-cot" hidden>
-        <div class="tech-def"><p><b>Demander de raisonner étape par étape</b> (en anglais&nbsp;: <i>chain-of-thought</i>).</p><span class="pro">Utile pour les problèmes à contraintes</span><span class="con">Réponses plus longues</span></div>
-        <div class="tech-ex"><p id="t-cot">Mardi matin (quatre périodes), les classes 3A, 3B et 3C passent chacune une période au local informatique, une classe à la fois. La 3B a gym en 2<sup>e</sup> période, la 3C a sciences en 1<sup>re</sup> période. Propose une répartition. Réfléchis étape par étape.</p><button type="button" class="btn sm" data-copy-from="t-cot">Copier</button></div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">8 min</span><span>Trois façons de guider l'IA.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Un onglet à la fois&nbsp;: je copie l'exemple et je le teste en direct.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Donnez-lui deux exemples, elle copie le ton et la longueur.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Pressé&nbsp;? Je ne montre que «&nbsp;étape par étape&nbsp;», avec l'horaire.</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-navy" id="s-outils" data-title="Quel outil pour aujourd'hui&nbsp;?">
-    <div class="pad">
-      <h2 class="title" style="margin-bottom:10px">Quel outil pour aujourd'hui&nbsp;?</h2>
-      <p style="margin:0 0 28px;font-size:25px">Utilise l'outil qui te paraît le plus efficace, intéressant et accessible.</p>
-      <div class="toolgrid">
-        <div class="tool"><b>ChatGPT</b><span>OpenAI</span></div>
-        <div class="tool edu"><b>Gemini</b><span>Google</span></div>
-        <div class="tool edu"><b>Copilot</b><span>Microsoft</span></div>
-        <div class="tool"><b>Claude</b><span>Anthropic</span></div>
-        <div class="tool"><b>Vibe</b><span>Mistral AI</span></div>
-        <div class="tool"><b>Duck.ai</b><span>DuckDuckGo</span></div>
-        <div class="tool warn"><b>DeepSeek</b><span>DeepSeek</span></div>
-      </div>
-      <div class="toollegend">
-        <span><i class="sw edu"></i>Existe avec un compte scolaire, souvent plus protecteur pour les données (selon le contrat de ton école).</span>
-        <span><i class="sw warn"></i>À connaître, avec prudence (voir la carte des assistants).</span>
-      </div>
-      <p class="small" style="margin-top:22px">Pour comparer leurs conditions&nbsp;: <a href="#" data-goto="s-carte-assistants" class="inline-link">la carte des assistants IA</a>.</p>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">2 min</span><span>Quel assistant choisir.</span></div>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Avec le compte de l'école, vos données sont en général mieux protégées. Vérifiez avec votre PO.&nbsp;»</li><li>«&nbsp;Duck.ai&nbsp;: plusieurs modèles, sans compte.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-comparia" data-title="compar:IA, c'est quoi&nbsp;?">
-    <div class="pad">
-      <p class="kicker" style="color:var(--teal)">Testons un même prompt sur plusieurs modèles</p>
-      <h2 class="title" style="color:var(--teal);margin-bottom:22px">compar:IA, c'est quoi&nbsp;?</h2>
-      <p style="margin:0 0 22px;font-size:25px">Un outil <b>gratuit</b> du gouvernement français, pour découvrir l'IA générative et ses enjeux.</p>
-      <div class="cmp3">
-        <div class="card"><h3>Comparer</h3><p>Deux modèles anonymes répondent à la même question. Tu donnes ta préférence, puis tu découvres qui ils sont.</p></div>
-        <div class="card"><h3>Tester</h3><p>Des modèles récents, propriétaires ou ouverts («&nbsp;open weights&nbsp;»), petits ou grands.</p></div>
-        <div class="card"><h3>Mesurer</h3><p>L'impact énergétique estimé de chaque discussion.</p></div>
-      </div>
-      <p class="tiny-title">Les enjeux visés</p>
-      <div class="chips4"><span>Biais culturels et linguistiques</span><span>Impact environnemental</span><span>Pluralisme des modèles</span><span>Esprit critique</span></div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">2 min</span><span>Je présente compar:IA avant l'atelier.</span></div>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Deux IA anonymes répondent, vous choisissez, puis vous découvrez qui c'était.&nbsp;»</li><li>«&nbsp;C'est un projet public&nbsp;: rien de personnel là-dedans.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-navy" id="s-comparer-ia" data-title="Un prompt, deux IA" data-active="1">
-    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
-    <div class="timer slide-timer" data-minutes="15"></div>
-    <div class="pad">
-      <h2 class="title" style="margin-bottom:14px">Un prompt, deux IA</h2>
-      <div class="meta">
-        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min</span>
-        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="3"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5M15 14.6c3.5 0 6.5 1.6 6.5 5"/></svg>Seul·e, puis à deux</span>
-      </div>
-      <div class="cols" style="grid-template-columns:1fr 340px;gap:50px">
-        <div>
-          <ol class="steps cmp-steps">
-            <li><b>Choisis une tâche</b> de ta semaine&nbsp;: un mail délicat, une note à l'équipe, un ordre du jour.</li>
-            <li><b>Écris ton prompt</b> : rôle, tâche, contraintes, format.</li>
-            <li><b>Teste-le dans compar:IA</b> (deux modèles anonymes) ou dans deux assistants différents.</li>
-            <li><b>Compare</b> : quelle réponse est la plus utile&nbsp;? Laquelle invente un détail&nbsp;? Combien consomme chaque modèle&nbsp;?</li>
-            <li><b>Change une ligne</b> du prompt, relance, et garde la meilleure version.</li>
-          </ol>
-        </div>
-        <div class="qr-card">
-          <span class="qr-label">comparia.beta.gouv.fr</span>
-          <div class="qr-frame"><img class="qr" src="assets/qr/comparia.svg" alt="QR code vers compar:IA"></div>
-          <a class="linkpill qr-link" href="https://comparia.beta.gouv.fr/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Ouvrir compar:IA</a>
-          <p class="credit">Aucun compte nécessaire. Rien de personnel.</p>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">15 min</span><span>Ils comparent deux IA sur une tâche à eux.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>8 min seul&nbsp;: un prompt, un test dans compar:IA.</li><li>5 min à deux&nbsp;: quelle réponse est la plus utile&nbsp;? Combien d'énergie&nbsp;?</li><li>2 min ensemble&nbsp;: «&nbsp;Quelle différence vous a marqués&nbsp;?&nbsp;»</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Le plus gros modèle n'est pas toujours le meilleur.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Quelqu'un sèche&nbsp;? «&nbsp;L'ordre du jour de votre prochaine concertation.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-sobriete" data-title="Pistes pour un usage plus sobre" data-active="1">
-    <div class="pad">
-      <h2 class="title" style="color:var(--teal);margin-bottom:10px">Cinq pistes pour un usage plus sobre</h2>
-      <p style="margin:0 0 22px;font-size:25px">Laquelle appliques-tu déjà&nbsp;? Laquelle vas-tu essayer&nbsp;? <span class="muted">(clique pour marquer)</span></p>
-      <div class="eco5">
-        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l4-4 4 4-4 4M18 2v0M3 21l9-9M14.5 9.5l-5 5"/><path d="M4 4l6 6M4 4h3M4 4v3"/></svg></span><h3>Choisir l'outil adapté</h3><p>Pas de très grand modèle pour une tâche simple.</p></button>
-        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9a3 3 0 1 1 4 2.8c-.8.4-1 1-1 2.2M12 17.5v.5"/><circle cx="12" cy="12" r="9"/></svg></span><h3>Clarifier sa demande</h3><p>Réfléchir à son objectif et structurer sa question avant d'écrire.</p></button>
-        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg></span><h3>Penser avant de cliquer</h3><p>Une recherche classique suffit-elle&nbsp;?</p></button>
-        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20c0-3 2-5 5-5s5 2 5 5M12 20c0-3 2-5 5-5s5 2 5 5"/></svg></span><h3>Mutualiser</h3><p>Partager ses prompts efficaces et les résultats utiles.</p></button>
-        <button type="button" class="ecocard" data-toggle><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6-9 6z"/><path d="M7 12.5V17c3 2 7 2 10 0v-4.5"/></svg></span><h3>Sensibiliser l'équipe</h3><p>Expliquer ces gestes et les inscrire dans le cadre de l'école.</p></button>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">3 min</span><span>Quelques réflexes sobres.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Chacun me cite une piste qu'il applique déjà et une qu'il va essayer.</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-markdown" data-title="Le Markdown, c'est quoi ?">
-    <div class="pad">
-      <p class="kicker" style="color:var(--teal)">Méga prompt</p>
-      <h2 class="title" style="color:var(--teal);margin-bottom:14px">Le Markdown, c'est quoi&nbsp;?</h2>
-      <p class="md-def">Un <b>langage de balisage simple</b> pour structurer un texte (titres, listes, gras, liens…) avec quelques symboles faciles&nbsp;: <code>#</code>, <code>*</code> ou <code>-</code>.</p>
-      <div class="cols" style="grid-template-columns:470px 1fr;gap:40px;align-items:start">
-        <div>
-          <h3 class="md-h3">Pourquoi l'utiliser&nbsp;?</h3>
-          <ul class="md-why">
-            <li class="fragment">Une structure plus claire, <b>pour les humains et pour l'IA</b>.</li>
-            <li class="fragment">L'IA repère mieux les <b>informations clés</b>.</li>
-            <li class="fragment">Un prompt <b>réutilisable</b>&nbsp;: un modèle à adapter.</li>
-          </ul>
-          <a class="btn sm white md-digi" href="https://digipage.app/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Rédiger en Markdown avec Digipage</a>
-        </div>
-        <div>
-          <div class="daytabs" role="tablist" aria-label="Voir le Markdown brut ou mis en forme">
-            <button type="button" role="tab" id="tab-md-brut" aria-controls="panel-md-brut" aria-selected="true">Ce que j'écris</button>
-            <button type="button" role="tab" id="tab-md-rendu" aria-controls="panel-md-rendu">Ce que je vois</button>
-          </div>
-          <div class="daypanel md-panel" role="tabpanel" id="panel-md-brut" aria-labelledby="tab-md-brut">
-<pre class="md-raw"><span class="s"># </span>Réunion de parents
-<span class="s">## </span>Objectif
-Présenter le <span class="s">**</span>bulletin<span class="s">**</span> de Noël.
-<span class="s">## </span>À prévoir
-<span class="s">- </span>la liste des locaux
-<span class="s">- </span>un mot d'accueil
-<span class="s">- </span>un horaire <span class="s">_</span>par classe<span class="s">_</span></pre>
-          </div>
-          <div class="daypanel md-panel" role="tabpanel" id="panel-md-rendu" aria-labelledby="tab-md-rendu" hidden>
-            <div class="md-render">
-              <h4 class="r1">Réunion de parents</h4>
-              <h5 class="r2">Objectif</h5>
-              <p>Présenter le <b>bulletin</b> de Noël.</p>
-              <h5 class="r2">À prévoir</h5>
-              <ul><li>la liste des locaux</li><li>un mot d'accueil</li><li>un horaire <i>par classe</i></li></ul>
-            </div>
-          </div>
-          <p class="md-legend"><code>#</code> titre · <code>##</code> sous-titre · <code>-</code> ou <code>*</code> liste · <code>**gras**</code> · <code>_italique_</code> · <code>---</code> séparateur</p>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">5 min</span><span>Le Markdown, ça range un texte.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je bascule entre «&nbsp;ce que j'écris&nbsp;» et «&nbsp;ce que je vois&nbsp;».</li><li>Je leur fais deviner à quoi sert chaque symbole.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;L'IA lit très bien ça. D'ailleurs, elle vous répond souvent en Markdown.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-navy" id="s-mega-prompt" data-title="Un modèle de méga prompt en Markdown">
-    <div class="pad" id="mp-wrap">
-      <div class="row" style="justify-content:space-between;margin-bottom:12px">
-        <h2 class="title" style="margin:0">Un modèle de méga prompt</h2>
-        <div class="row" style="gap:12px">
-          <button type="button" class="btn white sm" data-highlight="mp-wrap">Retrouver les ingrédients</button>
-          <button type="button" class="btn sm" data-copy-from="mp-tpl">Copier le modèle</button>
-        </div>
-      </div>
-      <div class="cols" style="grid-template-columns:1fr 400px;gap:34px;align-items:start">
-<pre class="mega-tpl" id="mp-tpl"># Méga prompt : note à l'équipe
-<mark data-k="persona">## Rôle
-Tu es une direction d'école secondaire, claire et bienveillante.</mark>
-<mark data-k="contraintes">## Contexte
-- Sujet : nouvelle procédure pour signaler les absences.
-- Public : 60 enseignants, dont 8 nouveaux cette année.
-- Les anciens trouvent les notes souvent trop longues.</mark>
-<mark data-k="tache">## Tâche
-Rédige la note qui présente la procédure à l'équipe.</mark>
-<mark data-k="contraintes">## Contraintes
-- Phrases courtes, aucun jargon.
-- Ce qui change, en premier.
-- Une page maximum.</mark>
-<mark data-k="format">## Format
-1. Objet en une ligne
-2. Ce qui change
-3. Les étapes numérotées
-4. À qui poser ses questions
-5. Une phrase de remerciement</mark>
----
-Si une information te manque, pose-moi tes questions avant de commencer.</pre>
-        <div class="mp-side">
-          <p>Les <b>quatre ingrédients</b> deviennent des <b>sous-titres</b>. Le contexte est rangé en liste, le format est numéroté.</p>
-          <p class="small">La dernière ligne invite l'IA à poser ses questions&nbsp;: un réflexe qui évite bien des réponses à côté de la plaque.</p>
-          <a class="btn white sm" href="https://drive.google.com/file/d/1b1lrrt1GEbf-mqZfTfr7cHdO6D0o3s5F/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Exemple complet «&nbsp;FakeXpert&nbsp;»</a>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">5 min</span><span>Un prompt complet, bien rangé.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je clique sur «&nbsp;Retrouver les ingrédients&nbsp;», puis je teste le modèle.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Le Markdown ne change pas le fond, il range.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-markitdown" data-title="Du document au Markdown : trois convertisseurs">
-    <div class="pad">
-      <p class="kicker" style="color:var(--teal)">Des outils pour la suite</p>
-      <h2 class="title" style="color:var(--teal);margin-bottom:18px">Du document au Markdown</h2>
-      <div class="doc2md">
-        <div class="docmock" aria-label="Exemple de document PDF : une circulaire">
-          <div class="dt">Circulaire · Journée pédagogique</div>
-          <div class="ln" style="width:92%"></div><div class="ln" style="width:80%"></div>
-          <b style="font-size:14px">Horaire</b>
-          <table><tr><th>Heure</th><th>Activité</th></tr><tr><td>8 h 30</td><td>Accueil</td></tr><tr><td>9 h 00</td><td>Ateliers</td></tr></table>
-          <div class="ln" style="width:70%;margin-top:10px"></div>
-        </div>
-        <div class="d2m-arrow"><span>→</span>convertisseur<br>en ligne</div>
-<pre class="md-out"><span class="s"># </span>Circulaire · Journée pédagogique
-Les cours sont suspendus le vendredi 22 janvier…
-
-<span class="s">## </span>Horaire
-<span class="s">| </span>Heure <span class="s">|</span> Activité <span class="s">|</span>
-<span class="s">|---|---|</span>
-<span class="s">| </span>8 h 30 <span class="s">|</span> Accueil <span class="s">|</span>
-<span class="s">| </span>9 h 00 <span class="s">|</span> Ateliers <span class="s">|</span></pre>
-      </div>
-      <div class="cols" style="grid-template-columns:1fr 1fr;gap:40px;margin-top:24px;align-items:start">
-        <ul class="md-why" style="font-size:22px;margin:0">
-          <li>Mes <b>circulaires, règlements, PV</b> deviennent du <b>contexte</b> pour l'IA.</li>
-          <li>Titres et tableaux <b>gardent leur structure</b>, et je vois exactement ce que je donne.</li>
-        </ul>
-        <div>
-          <div class="row" style="gap:10px;flex-wrap:wrap">
-            <a class="btn sm" href="https://markitdown.online/fr" target="_blank" rel="noopener">markitdown.online</a>
-            <a class="btn sm" href="https://cloudconvert.com/pdf-to-md" target="_blank" rel="noopener">CloudConvert</a>
-            <a class="btn sm" href="https://www.ilovepdf.com/pdf-to-markdown" target="_blank" rel="noopener">iLovePDF</a>
-          </div>
-          <p class="small" style="margin:10px 0 0">Documents <b>publics</b> uniquement&nbsp;: CloudConvert et iLovePDF envoient le fichier sur leurs serveurs.</p>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">4 min</span><span>Transformer un document en contexte pour l'IA.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Démo rapide avec une circulaire&nbsp;: je dépose, je relis, je copie.</li><li>Je colle le résultat sous «&nbsp;## Contexte&nbsp;» du méga prompt.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Uniquement des documents publics&nbsp;: certains sites gardent vos fichiers.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-navy" id="s-atelier-markitdown" data-title="Mon méga prompt, à partir de mon document" data-active="1">
-    <div class="active-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg>Atelier</div>
-    <div class="timer slide-timer" data-minutes="15"></div>
-    <div class="pad">
-      <h2 class="title" style="margin-bottom:14px">Mon méga prompt, à partir de mon document</h2>
-      <div class="meta">
-        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min</span>
-        <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="3"/><path d="M17 13.5c3 0 5 1.6 5 4.5"/></svg>En binôme</span>
-      </div>
-      <div class="tagbox consigne" style="margin-bottom:14px">
-        <span class="tag">Objectif</span>
-        <span class="boxed" style="font-size:24px">Un méga prompt pour une tâche qui revient, à garder et réutiliser.</span>
-      </div>
-      <ol class="steps cmp-steps big-steps">
-        <li><b>Choisis</b> une tâche qui revient (note à l'équipe, FAQ, ordre du jour) et un document lié&nbsp;: circulaire, règlement. <b>Aucune donnée personnelle.</b></li>
-        <li><b>Convertis</b> le document en Markdown (markitdown.online, CloudConvert ou iLovePDF), puis vérifie titres et tableaux.</li>
-        <li><b>Complète</b> le modèle&nbsp;: rôle, contexte (ton document), tâche, contraintes, format.</li>
-        <li><b>Teste</b>, ajuste… et garde ton méga prompt.</li>
-      </ol>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">15 min</span><span>Ils fabriquent leur méga prompt à partir d'un document.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>En binôme, un document public, un ordinateur.</li><li>Ils convertissent, complètent le modèle et testent.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Gardez votre prompt&nbsp;: on le range juste après dans le carnet.&nbsp;»</li></ul>
-      <h3 class="nt-tip">Tips</h3><ul class="nt-tip"><li>Pas de document sous la main&nbsp;? Une circulaire sur enseignement.be.</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-paper" id="s-carnet-prompts" data-title="Mon carnet de prompts">
-    <div class="pad">
-      <p class="kicker" style="color:var(--teal)">Garder, documenter, réutiliser</p>
-      <h2 class="title" style="color:var(--teal);margin-bottom:16px">Un bon prompt, ça se garde</h2>
-      <div class="carnet">
-        <div>
-          <div class="versions">
-            <div class="vcard fragment"><span class="v">v1</span>Écris une note à l'équipe sur la nouvelle procédure d'absence.<small>Résultat&nbsp;: deux pages, trop générales.</small></div>
-            <div class="vcard fragment"><span class="v">v2</span>… <ins>pour 60 enseignants, dont 8 nouveaux</ins>. <ins>Une page maximum, ce qui change en premier.</ins><small>Résultat&nbsp;: plus court, mais il invente une date.</small></div>
-            <div class="vcard fragment"><span class="v">v3</span>… <ins>structuré en Markdown</ins> (rôle, contexte, tâche, format) <ins>+ «&nbsp;pose-moi tes questions avant de commencer&nbsp;»</ins>.<small>Résultat&nbsp;: utilisable après relecture. Je garde cette version.</small></div>
-          </div>
-          <div class="reuse-strip fragment">
-            <span>Cet après-midi, ce carnet devient…</span>
-            <span><b>9</b> une skill</span>
-            <span><b>★</b> le cahier des charges de ton app</span>
-          </div>
-        </div>
-        <div>
-          <div class="row" style="justify-content:space-between;margin-bottom:8px">
-            <b style="font:800 20px var(--font-title);color:var(--teal)">Ma fiche prompt</b>
-            <div class="row" style="gap:8px"><button type="button" class="btn sm" data-copy-from="carnet-tpl">Copier</button><button type="button" class="btn sm ghost" data-download-from="carnet-tpl" data-filename="fiche-prompt.md">Télécharger</button></div>
-          </div>
-<pre class="mega-tpl" id="carnet-tpl"># Fiche prompt : [nom court]
-- **Tâche** : [ce que le prompt produit]
-- **Quand l'utiliser** : [la situation qui revient]
-- **Outil testé** : [assistant, compte de l'école ou non]
-- **Ce que je colle** : [document public, notes… rien de personnel]
-
-## Prompt (version 3)
-[le prompt complet, en Markdown]
-
-## Historique
-- v1 [date] : première version, trop vague.
-- v2 [date] : ajout du public et de la longueur.
-- v3 [date] : structure Markdown + « pose-moi tes questions ».
-
-## À vérifier dans chaque réponse
-- [dates, lieux, montants, noms de services…]</pre>
-        </div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">3 min</span><span>Un bon prompt, ça se garde.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je fais apparaître v1, v2, v3&nbsp;: «&nbsp;Qu'est-ce qui a changé&nbsp;?&nbsp;»</li><li>Ils rangent tout de suite leur méga prompt dans un document.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Cet après-midi, ce carnet devient le cahier des charges de votre app.&nbsp;»</li></ul>
-    </aside>
-  </article>
-  <article class="slide t-teal" id="s-retenir-b2" data-title="Ce que l'on retient : écrire un bon prompt">
-    <div class="pad">
-      <h2 class="title" style="margin-bottom:22px">Ce que l'on retient</h2>
-      <div class="takeaways" style="max-width:1260px">
-        <div class="takeaway fragment"><span class="k">1</span><span>Un bon prompt réunit <b>rôle, tâche, contraintes et format</b>.</span></div>
-        <div class="takeaway fragment"><span class="k">2</span><span>On <b>compare</b> et on <b>itère</b> : la première réponse est un brouillon.</span></div>
-        <div class="takeaway fragment"><span class="k">3</span><span>Le <b>Markdown</b> range une demande complexe, et mes documents (publics) deviennent du contexte.</span></div>
-        <div class="takeaway fragment"><span class="k">4</span><span>Un prompt qui marche se <b>garde</b> dans un carnet&nbsp;: versions, date, ce qui a changé.</span></div>
-        <div class="takeaway fragment"><span class="k">5</span><span>Le bon outil pour la bonne tâche&nbsp;: c'est aussi ça, la <b>sobriété</b>.</span></div>
-      </div>
-    </div>
-    <aside class="notes">
-      <div class="nt-key"><span class="nt-time">2 min</span><span>On résume avant la pause.</span></div>
-      <h3 class="nt-do">Je leur fais faire</h3><ul class="nt-do"><li>Je fais apparaître les cinq points.</li></ul>
-      <h3 class="nt-say">Je leur dis</h3><ul class="nt-say"><li>«&nbsp;Après la pause&nbsp;: deux démos, puis on change complètement de registre.&nbsp;»</li></ul>
-    </aside>
-  </article>
-
 </section>
 
 
@@ -3909,7 +3873,7 @@ Les cours sont suspendus le vendredi 22 janvier…
     <span><kbd>Échap</kbd></span><span>Fermer les panneaux</span>
   </div>
   <p class="hint" style="margin-top:18px">Sur tablette&nbsp;: balaie la diapositive vers la gauche ou la droite. Les cases cochées et les réponses données restent dans ton navigateur&nbsp;: rien n'est envoyé.</p>
-  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 21h13</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
+  <p class="hint">Version affichée&nbsp;: <b id="version-label">mise en ligne le 13/12/2026 à 21h42</b>. Le bouton ↻ de la barre (ou la touche R) recharge la dernière version mise en ligne.</p>
 </aside>
 
 <aside id="notes-drawer" aria-label="Notes formateur">
@@ -3918,8 +3882,8 @@ Les cours sont suspendus le vendredi 22 janvier…
   <div class="notes-body" id="notes-body"></div>
 </aside>
 
-<script src="js/components.js?v=202612132113"></script>
-<script src="js/jour2.js?v=202612132113"></script>
-<script src="js/deck.js?v=202612132113"></script>
+<script src="js/components.js?v=202612132142"></script>
+<script src="js/jour2.js?v=202612132142"></script>
+<script src="js/deck.js?v=202612132142"></script>
 </body>
 </html>
