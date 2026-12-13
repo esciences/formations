@@ -171,3 +171,7 @@ body.presenter #viewport { position: static; display: block; }
 .notes-body details.nt-more { margin-top: 16px; border-top: 1px dashed #b9c7c7; padding-top: 8px; font-size: .9em; color: #445; }
 .notes-body details.nt-more > summary { cursor: pointer; font-weight: 800; color: var(--teal); }
 .notes-body .nt-more h4 { font: 800 13px var(--font-title); color: #567; margin: 12px 0 4px; text-transform: uppercase; letter-spacing: .04em; }
+.notes-body h3.nt-tip { color: #8a6d00; }
+.notes-body ul.nt-tip li::marker { color: #e0a800; }
+.notes-body h3.nt-ref { color: #567; }
+.notes-body ul.nt-ref { font-size: .9em; color: #445; }
